@@ -1,0 +1,60 @@
+# Postprocesamiento
+
+Lo primero que se ha realizado es un estudio previo de los datos que recibimos. En concreto se hace la llamada al post procesamiento en la clase [models.py](https://github.com/egc-articuno/decide/blob/master/decide/voting/models.py) del modulo de Voting, en un primer momento recibimos unos datos que siguen la siguen la siguiente estructura:
+
+```json
+{
+    "type":"identity",
+    "options":[
+        {
+            "option": "option1",
+            "number": 1,
+            "votes": 100,
+        },
+        {
+            "option": "option2",
+            "number": 2,
+            "votes": 14,
+        }]
+}
+```
+Donde _type_ es el tipo de post procesamiento, _options_ son las diferentes opciones de la votación. Cada opción tiene los siguientes campos:
+* option: Nombre de la opción
+* number: El número de la opción (Independiente del número de votos, se trata de una especie de ID)
+* votes: El número de votos
+
+Dado que entre todos quedamos en integrarnos con el código postal, decidimos diseñar algún tipo de post procesamiento al rededor del código postal. Lo primero que se nos ocurrió fue mapear el número de votos, de tal forma que la clave fuera el código postal y el valor fuera el número de votos de ese código postal. Pero dado que no disponemos de nadie en el modulo de Mixnet, que es el modulo que se encarga de contar los votos, sería complicar mucho la situación dado que alguien tendría que meterse alguien de lleno en ese modulo. Por lo tanto hemos considerado tener en cuenta, no el CP del votante, si no del candidato y el género, de esta forma el JSON que recibimos tendría una forma parecida a esta:
+```json
+{
+    "type":"parity",
+    "options":[
+        {
+            "option": "Hermione",
+            "number": 1,
+            "votes": 100,
+            "gender": true,
+            "cp": "11170"
+        },
+    ]
+```
+Igualmente, vamos a simular mediante un mock unos datos concretos para poder desarrollar otras funcionalidades, el mock contiene el mapa antes mencionado y algunos campos mas:
+```json
+{
+    "tpye":"paridad",
+    "options":[
+        {
+            "option": "Hermione",
+            "number": 1,
+            "votes": {
+               "41950": 30,
+               "21002": 20,
+               "06005": 10,
+               "41930": 30
+            },
+            "gender": true,
+            "votesFemale": 40,
+            "votesMale": 60,
+            "cp": "41059",
+            "age": 40
+        }
+```
