@@ -1,3 +1,10 @@
+##Decide-Articuno-Postprocesamiento
+..*Grupo 1
+..*ID de opera: 142
+..*Curso escolar: 2019/2020
+..*Asignatura: Evolución y gestión de la configuración
+..*Milestone en el que se entrega la documentación: M3
+
 # Postprocesamiento
 
 Lo primero que se ha realizado es un estudio previo de los datos que recibimos. En concreto se hace la llamada al post procesamiento en la clase [models.py](https://github.com/egc-articuno/decide/blob/master/decide/voting/models.py) del modulo de Voting, en un primer momento recibimos unos datos que siguen la siguen la siguiente estructura:
