@@ -6,15 +6,43 @@
 * Milestone en el que se entrega la documentación: M3
 
 ## Miembros del equipo
-* Ordoño Caro, Martín
-* Negrón Fernández, Daniel
-* Hernández Domínguez, Jesus
-* Pan Collantes, Rubén
-* Gonzalez Gonzalez, Jose Miguel
-* Hermoso Núñez, Roberto
+* [Ordoño Caro, Martín](https://github.com/MartinOrdonoCaro)
+* [Negrón Fernández, Daniel](https://github.com/daniarcaa)
+* [Hernández Domínguez, Jesus](https://github.com/jesushd103)
+* [Pan Collantes, Rubén](https://github.com/rubendpan)
+* [Gonzalez Gonzalez, Jose Miguel](https://github.com/josgongon9)
+* [Hermoso Núñez, Roberto](https://github.com/RobertoHermoso)
 
-# Postprocesamiento
+## Enlaces de interes
+* Repositorio de código
+* Sistema desplegado
+* Otros enlaces de interes...
 
+# Diario del equipo
+* Total de reuniones: TR
+* Total de reuniones presenciales: TRP
+* Total de reuniones virtuales: TRV
+* Total de tiempo empleado en reuniones presenciales: TTRP
+* Total de tiempo empleado en reuniones virtuales: TTRP
+
+## Actas de reuniones importantes
+### ACTA 2019-01
+* Asistentes:
+  * Ordoño Caro, Martín
+  * Negrón Fernández, Daniel
+  * Hernández Domínguez, Jesus
+  * Pan Collantes, Rubén
+  * Gonzalez Gonzalez, Jose Miguel
+  * Hermoso Núñez, Roberto
+
+* Acuerdos tomados:
+  * Acuerdo 2019-01-01: Fundación del equipo
+# Documento del proyecto
+## Resumen ejecutivo
+
+### Indicadores del proyecto
+### Integración con otros equipos
+## Descripción del sistema
 Lo primero que se ha realizado es un estudio previo de los datos que recibimos. En concreto se hace la llamada al post procesamiento en la clase [models.py](https://github.com/egc-articuno/decide/blob/master/decide/voting/models.py) del modulo de Voting, en un primer momento recibimos unos datos que siguen la siguen la siguiente estructura:
 
 ```json
@@ -73,3 +101,18 @@ Igualmente, vamos a simular mediante un mock unos datos concretos para poder des
             "age": 40
         }
 ```
+## Visión global del proceso de desarrollo
+
+## Entorno de desarrollo
+
+## Gestión de incidencias
+
+## Gestión del código fuente
+
+## Gestión de la construcción e integración continua
+
+## Gestión de liberaciones, despliegue y entregas
+
+## Ejercicio de propuesta de cambio
+
+## Conclusiones y trabajo futuro
