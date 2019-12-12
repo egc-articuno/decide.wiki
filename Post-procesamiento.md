@@ -1,5 +1,5 @@
 ## Decide-Articuno-Postprocesamiento
-..* Grupo 1
+..* Grupo 1.
 ..* ID de opera: 142
 ..* Curso escolar: 2019/2020
 ..* Asignatura: Evolución y gestión de la configuración
