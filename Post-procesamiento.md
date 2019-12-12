@@ -26,7 +26,7 @@
 * Total de tiempo empleado en reuniones virtuales: TTRP
 
 ## Actas de reuniones importantes
-### ACTA 2019-01
+### ACTA 2019-10
 * Asistentes:
   * Ordoño Caro, Martín
   * Negrón Fernández, Daniel
@@ -36,7 +36,32 @@
   * Hermoso Núñez, Roberto
 
 * Acuerdos tomados:
-  * Acuerdo 2019-01-01: Fundación del equipo
+  * Acuerdo 2019-10-02: Fundación del equipo
+
+### ACTA 2019-11
+* Asistentes:
+  * Ordoño Caro, Martín
+  * Negrón Fernández, Daniel
+  * Hernández Domínguez, Jesus
+  * Pan Collantes, Rubén
+  * Gonzalez Gonzalez, Jose Miguel
+  * Hermoso Núñez, Roberto
+
+* Acuerdos tomados:
+  * Acuerdo 2019-11-26:
+
+### ACTA 2019-12
+* Asistentes:
+  * Ordoño Caro, Martín
+  * Negrón Fernández, Daniel
+  * Hernández Domínguez, Jesus
+  * Pan Collantes, Rubén
+  * Gonzalez Gonzalez, Jose Miguel
+  * Hermoso Núñez, Roberto
+
+* Acuerdos tomados:
+  * Acuerdo 2019-12-12: Issues, distribucción de funcionalidades, tests, 
+ 
 # Documento del proyecto
 ## Resumen ejecutivo
 
