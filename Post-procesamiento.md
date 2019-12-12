@@ -1,4 +1,4 @@
-## Decide-Articuno-Postprocesamiento
+# Decide-Articuno-Postprocesamiento
 * Grupo 1
 * ID de opera: 142
 * Curso escolar: 2019/2020
