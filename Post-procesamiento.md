@@ -1,9 +1,9 @@
-##Decide-Articuno-Postprocesamiento
-..*Grupo 1
-..*ID de opera: 142
-..*Curso escolar: 2019/2020
-..*Asignatura: Evolución y gestión de la configuración
-..*Milestone en el que se entrega la documentación: M3
+## Decide-Articuno-Postprocesamiento
+..* Grupo 1
+..* ID de opera: 142
+..* Curso escolar: 2019/2020
+..* Asignatura: Evolución y gestión de la configuración
+..* Milestone en el que se entrega la documentación: M3
 
 # Postprocesamiento
 
