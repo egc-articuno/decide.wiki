@@ -126,6 +126,46 @@ Igualmente, vamos a simular mediante un mock unos datos concretos para poder des
             "age": 40
         }
 ```
+
+### Método de EqualityProvince
+Este método es el que se ha pensado para ser integrado con el resto de módulos, consiste en dar mas peso a los candidatos que pertenezcan a una provincia menos poblada, es decir que cuanto menos población mas peso tendrán los votos de ese candidato. 
+Primero el método obtiene un mapa dónde la clave es el nombre de la provincia y el valor es la posición que ocupa en el ranking las provincias mas pobladas:
+```python
+
+    def get_map(self):
+        res = {}
+
+        dir_path = os.path.dirname(os.path.realpath(__file__))
+        f=open(dir_path+"/provincias", "r", encoding="utf-8") #Lo extrae de un fichero
+        lines = f.readlines()
+        for line in lines:
+            provincia = line.split(",")
+            res[provincia[1].rstrip().strip()]=provincia[0]
+        return res
+```
+El método principal usa la librería pgeocode, para obtener la provincia dado un código postal, tal y como se acordó con el resto de modulo para integrarnos, una vez que obtenemos el nombre de la provincia, usando el mapa multiplicamos por 0.01 la posición en la se encuentra la provincia, de tal forma que tendrán mas peso las provincias menos pobladas:
+
+``` python
+    def equalityProvince(self, options):
+        out = []
+        county_votes = {}
+        nomi = pgeocode.Nominatim('ES')
+
+        mapping = self.get_map()
+        for opt in options:
+            print(opt)
+            votes = opt['votes'] 
+            coef = float(0.01)
+            position = float((mapping[nomi.query_postal_code(opt['postal_code'])['county_name']]))
+            votes = float(votes) + float(votes)*coef*position
+            votes = int(votes)
+            out.append({
+                **opt,
+                'postproc': votes,
+            })
+        out.sort(key=lambda x: -x['postproc'])
+        return Response(out)
+```
 ## Visión global del proceso de desarrollo
 
 ## Entorno de desarrollo
