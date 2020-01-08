@@ -67,7 +67,7 @@
 
 ### Indicadores del proyecto
 ### Integración con otros equipos
-Se ha realizado un acuerdo de integración con los equipos de Censo, Votación y Cabina. Se ha decidido usar el código postal del candidato como elemento común a integrar por todos los equipos. En el acuerdo se recogen todos los detalles técnicos sobre la integración.
+Se ha realizado un [acuerdo de integración](#anexo-i-acuerdo-de-integración) con los equipos de Censo, Votación y Cabina. Se ha decidido usar el código postal del candidato como elemento común a integrar por todos los equipos. En el acuerdo se recogen todos los detalles técnicos sobre la integración.
 * Articuno-Booth: Grupo 5.
 * Articuno-Voting: Grupo 6.
 * Articuno-Census: Grupo 11.
@@ -189,7 +189,7 @@ El método principal usa la librería pgeocode, para obtener la provincia dado u
 
 ## Conclusiones y trabajo futuro
 
-# ANEXO I - Acuerdo de integracióN
+# ANEXO I Acuerdo de integración
 
 Fecha: 26 de Noviembre de 2019
 
