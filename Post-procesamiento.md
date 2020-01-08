@@ -389,6 +389,9 @@ Para finalizar es importante documentar en el apartado de **Descripción del sis
 
 ## Gestión de liberaciones, despliegue y entregas
 
+En este apartado trataremos la gestión de los procesos de despliegue y entrega realizados, además de las pautas seguidas a la hora de nombrar cada entregable y cómo y por qué hemos escogido una licencia u otra de distribución del software.
+En cuanto a despliegue, a la hora de desarrollar nuestra aplicación para probarla funcionalmente y realizar los test se ha utilizado los conocidos _entornos virtuales_ de Python, los cuales te otorgan la capacidad de generar un espacio aislado en el cuál poder probar acciones sobre el proyecto sin que este se vea afectado de forma directa. A la hora de llegar a la recta final de la entrega, al estar usando una política de ramas basada en _GitFlow_ (como se ha especificado en el apartado _"Visión global del proceso de desarrollo"_) y querer desplegar nuestro módulo en concreto además del proyecto global junto al resto de equipos de trabajo, hemos creado una nueva rama denominada _"postproc-deployment"_ en la cual se va actualizando el proyecto de nuestro módulo y será el que se vaya desplegando automáticamente en _Heroku_ gracias a la integración continua. En lo referente al proyecto general junto a los demás módulos se ha decidido subir a _Heroku_ la propia rama _"master"_.
+
 ## Ejercicio de propuesta de cambio
 
 ## Conclusiones y trabajo futuro
