@@ -175,6 +175,42 @@ El método principal usa la librería pgeocode, para obtener la provincia dado u
 ```
 ## Visión global del proceso de desarrollo
 
+Lo primero y lo mas importante es analizar si es posible integrarlo con el resto de los módulos y si además se puede integrar la propuesta sin necesidad de tocar Mixnet, ya que no hay nadie a cargo de ese módulo. Por ejemplo, para el método de County, que hace un recuento de los votos según el código postal de los votantes, fue de hecho la primera opción para integrarnos como grupo, pero finalmente tuvimos que seleccionar otro método para integrarnos debido a que para hacer dicho post procesamiento sería necesario modificar el módulo de Mixnet, y no hay nadie en ese módulo, pero igualmente se implementó.
+
+En el caso de se pueda integrar directamente se plantea, se asigna y se implementa. Pero en el caso de que se quiera implementar algo que no es posible integrar directamente, sería necesario simular los datos de entrada mediante un JSON, para al menos poder probar que funcione, es decir, forzar datos de entrada como si recibiéramos realmente lo que esperamos. Por ejemplo:
+
+``` python
+        data = {
+            'type': 'COUNTY_EQUALITY',
+            'options': [
+                { 'option': 'Option 1', 'number': 1, 'votes': {'41927': 1, '21002': 5} },
+                { 'option': 'Option 2', 'number': 2, 'votes': {'41927': 20, '21002': 1} },
+                { 'option': 'Option 3', 'number': 3, 'votes': {'41927': 15, '21002': 1} },
+                { 'option': 'Option 4', 'number': 4, 'votes': {'41927': 25, '21002': 1} },
+                { 'option': 'Option 5', 'number': 5, 'votes': {'41927': 30, '21002': 1} },
+                { 'option': 'Option 6', 'number': 6, 'votes': {'41927': 9, '21002': 1} },
+            ]
+        }
+```
+
+
+Una vez definido los datos requeridos para la implementación del nuevo post procesamiento habría que diseñar el propio método al mismo tiempo que se plantea un posible test principal para comprobar que se hace correctamente el post procesamiento, es decir, poner unos datos de entrada y esperar unos datos concreto de salida. Por ejemplo:
+
+``` python
+expected_result = [
+            { 'option': 'Option 1', 'number': 1, 'votes': {'41927': 1, '21002': 5}, 'postproc': 51 },
+            { 'option': 'Option 5', 'number': 5, 'votes': {'41927': 30, '21002': 1}, 'postproc': 40 },
+            { 'option': 'Option 4', 'number': 4, 'votes': {'41927': 25, '21002': 1}, 'postproc': 35 },
+            { 'option': 'Option 2', 'number': 2, 'votes': {'41927': 20, '21002': 1}, 'postproc': 30 },
+            { 'option': 'Option 3', 'number': 3, 'votes': {'41927': 15, '21002': 1}, 'postproc': 25 },
+            { 'option': 'Option 6', 'number': 6, 'votes': {'41927': 9, '21002': 1}, 'postproc': 19 },
+        ]
+
+```
+
+Después es importante saber a quien asignárselo, para no hacer una carga excesiva de trabajo a algún miembro del equipo, de modo que dependiendo de la complejidad que requiera se le asignará a un miembro o a otro. Una vez decidido se creará la issue correspondiente a la implementación y se asignará al miembro correspondiente.
+
+
 ## Entorno de desarrollo
 
 ## Gestión de incidencias
