@@ -277,6 +277,23 @@ El método principal usa la librería pgeocode, para obtener la provincia dado u
         out.sort(key=lambda x: -x['postproc'])
         return Response(out)
 ```
+
+### Método de weigth_per_gender
+Este método es un algoritmo pensado para ser implementado internamente en nuestro equipo de trabajo sin necesidad de estar integrado con otros módulos de Decide. Para conseguir esto, se ha utilizado un archivo comúnmente llamado _mock_ en el que se especifican una serie de datos los cuales vamos a procesar como si nos llegasen desde otro equipo de trabajo. 
+Es un método bastante simple en el cual dependiendo del género del votante, se le otorga un peso u otro al voto. Estos pesos vienen como parámetros en el anteriormente citado _mock_. El método es el siguiente:
+```python
+
+    def weigth_per_gender(self, options):
+        out = []    # JSON esperado en la salida
+        votesFinal = 0  # Acumulador donde se guardará el recuento de los votos tras la ponderación por género
+
+        for opt in options:
+            votesFinal = (opt['votesFemale'] * opt['pondFemale']) + (opt['votesMale'] * opt['pondMale'])
+            out.append({**opt, 'postproc': votesFinal })
+
+        return Response(out)
+```
+
 ## Visión global del proceso de desarrollo
 
 Lo primero y lo mas importante es analizar si es posible integrarlo con el resto de los módulos y si además se puede integrar la propuesta sin necesidad de tocar Mixnet, ya que no hay nadie a cargo de ese módulo. Por ejemplo, para el método de County, que hace un recuento de los votos según el código postal de los votantes, fue de hecho la primera opción para integrarnos como grupo, pero finalmente tuvimos que seleccionar otro método para integrarnos debido a que para hacer dicho post procesamiento sería necesario modificar el módulo de Mixnet, y no hay nadie en ese módulo, pero igualmente se implementó.
