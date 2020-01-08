@@ -26,7 +26,7 @@
 * Total de tiempo empleado en reuniones virtuales: TTRP
 
 ## Actas de reuniones importantes
-### ACTA 2019-10
+### ACTA 2019-01
 * Asistentes:
   * Ordoño Caro, Martín
   * Negrón Fernández, Daniel
@@ -36,9 +36,9 @@
   * Hermoso Núñez, Roberto
 
 * Acuerdos tomados:
-  * Acuerdo 2019-10-02: Fundación del equipo
+  * Acuerdo 2019-10-01: Fundación del equipo
 
-### ACTA 2019-11
+### ACTA 2019-02
 * Asistentes:
   * Ordoño Caro, Martín
   * Negrón Fernández, Daniel
@@ -46,9 +46,43 @@
   * Pan Collantes, Rubén
   * Gonzalez Gonzalez, Jose Miguel
   * Hermoso Núñez, Roberto
-
+* Fecha:19/11/2019 18:30 hasta las 20:00
+* Puntos del día:
+  * Seguimiento del proyecto
+  * Investigación conjunta del proyecto Decide
 * Acuerdos tomados:
-  * Acuerdo 2019-11-26:
+  * Acuerdo 2019-02-01: concretar tutoria con nuestro tutor del proyecto para obtener un apoyo sobre el proyecto.
+  * Acuerdo 2019-02-02: fijar los martes por la tarde de forma semanal como reuniones de todo el equipo.
+
+### ACTA 2019-03
+* Asistentes:
+  * Ordoño Caro, Martín
+  * Negrón Fernández, Daniel
+  * Hernández Domínguez, Jesus
+  * Pan Collantes, Rubén
+  * Gonzalez Gonzalez, Jose Miguel
+  * Hermoso Núñez, Roberto
+  * Galindo Duarte, José Ángel 
+* Fecha:21/11/2019 13:30 hasta las 14:00
+* Puntos del día:
+  * Tutoria con nuestro profesor asignado al proyecto.
+* Acuerdos tomados:
+  * No procede
+
+
+### ACTA 2019-04
+* Asistentes:
+  * Ordoño Caro, Martín
+  * Negrón Fernández, Daniel
+  * Hernández Domínguez, Jesus
+  * Pan Collantes, Rubén
+  * Gonzalez Gonzalez, Jose Miguel
+  * Hermoso Núñez, Roberto
+* Fecha:26/11/2019 16:00 hasta las 19:00
+* Puntos del día:
+  * 
+* Acuerdos tomados:
+  * Acuerdo 2019-04-01:
 
 ### ACTA 2019-12
 * Asistentes:
@@ -61,7 +95,58 @@
 
 * Acuerdos tomados:
   * Acuerdo 2019-12-12: Issues, distribucción de funcionalidades, tests, 
+
+### ACTA 2019-
+* Asistentes:
+  * Ordoño Caro, Martín
+  * Negrón Fernández, Daniel
+  * Hernández Domínguez, Jesus
+  * Pan Collantes, Rubén
+  * Gonzalez Gonzalez, Jose Miguel
+  * Hermoso Núñez, Roberto
+* Fecha:03/12/2019 16:00 hasta las 20:00
+* Puntos del día:
+  *
+* Acuerdos tomados:
+  * Acuerdo 2019-12-03:
  
+
+### ACTA 2019-
+* Asistentes:
+  * Ordoño Caro, Martín
+  * Negrón Fernández, Daniel
+  * Hernández Domínguez, Jesus
+  * Pan Collantes, Rubén
+  * Gonzalez Gonzalez, Jose Miguel
+  * Hermoso Núñez, Roberto
+* Fecha:04/12/2019 8:30 A 10:30
+* Puntos del día:
+  * Seguimiento durante el horario de clase del proyecto
+* Acuerdos tomados:
+  * Seguimos unas serie de orientaciones dadas por el profesor Andrés
+  * Se establecio con el grupo Articuno el formato de datos .json para integrarnos
+  * Se resolvieron una serie de malentendidos con el grupo Articuno y se aclararon algunos 
+  puntos.
+  * Se decidio para nuestro grupo Articuno-postproc las funcionalidades que cada miembro 
+  implementaria y,se indicó la fecha de la semana del 9 de diciembre como fecha estimada para 
+  tener las funcionalidades con los test correspondientes.
+
+### ACTA 2019-
+* Asistentes:
+  * Ordoño Caro, Martín
+  * Negrón Fernández, Daniel
+  * Hernández Domínguez, Jesus
+  * Pan Collantes, Rubén
+  * Gonzalez Gonzalez, Jose Miguel
+  * Hermoso Núñez, Roberto
+* Fecha:07/01/2020 16:00 hasta las 18:00
+* Puntos del día:
+  * Seguimiento del proyecto tras las vacaciones
+  * Ver lo acabado, lo que queda y los problemas que puedan surgir
+  * Solucionar problemas que hayan surgido
+* Acuerdos tomados:
+  * Acuerdo 2020--01:
+
 # Documento del proyecto
 ## Resumen ejecutivo
 
