@@ -34,9 +34,14 @@
   * Pan Collantes, Rubén
   * Gonzalez Gonzalez, Jose Miguel
   * Hermoso Núñez, Roberto
-
+* Fecha:10/10/2019 18:00 hasta las 20:00
+* Puntos del día:
+  * Primero reunión formal del equipo de trabajo
+  *Primer contacto como grupo con el proyecto
 * Acuerdos tomados:
-  * Acuerdo 2019-10-01: Fundación del equipo
+  * Acuerdo 2019-01-01: Fundación del equipo
+  * Acuerdo 2019-01-02: Definición de roles
+  * Acuerdo 2019-01-03: Elaboración acta de constitución
 
 ### ACTA 2019-02
 * Asistentes:
@@ -50,8 +55,9 @@
 * Puntos del día:
   * Seguimiento del proyecto
   * Investigación conjunta del proyecto Decide
+  * Proponer primeros incrementos funcionales
 * Acuerdos tomados:
-  * Acuerdo 2019-02-01: concretar tutoria con nuestro tutor del proyecto para obtener un apoyo sobre el proyecto.
+  * Acuerdo 2019-02-01: concretar tutoría con nuestro tutor del proyecto para obtener un apoyo sobre el proyecto.
   * Acuerdo 2019-02-02: fijar los martes por la tarde de forma semanal como reuniones de todo el equipo.
 
 ### ACTA 2019-03
@@ -80,9 +86,12 @@
   * Hermoso Núñez, Roberto
 * Fecha:26/11/2019 16:00 hasta las 19:00
 * Puntos del día:
-  * 
+  * Seguimiento del proyecto
+  * Revisar de forma conjunta el funcionamiento completo de la aplicación de voto electrónico
 * Acuerdos tomados:
-  * Acuerdo 2019-04-01:
+  * Acuerdo 2019-04-01: reparto inicial de funcionalidades a realizar por cada miembro
+  * Acuerdo 2019-04-02: reparto inicial de tests para cada miembro
+
 
 ### ACTA 2019-05
 * Asistentes:
@@ -94,9 +103,10 @@
   * Hermoso Núñez, Roberto
 * Fecha:03/12/2019 16:00 hasta las 20:00
 * Puntos del día:
-  *
+  * Seguimiento del proyecto
+  * Apoyo entre el equipo para completar funcionalidades
 * Acuerdos tomados:
-  * Acuerdo 2019-12-03:
+  * Acuerdo 2019-05-01: fijar la semana próxima como limite interno de nuestro grupo para tener las funcionalidades y tests correspondientes listos.
 
 ### ACTA 2019-06
 * Asistentes:
@@ -119,7 +129,6 @@
   tener las funcionalidades con los test correspondientes.
 
  
-
 ### ACTA 2019-07
 * Asistentes:
   * Ordoño Caro, Martín
@@ -130,10 +139,9 @@
   * Hermoso Núñez, Roberto
 * Fecha:12/12/2019 16:00 hasta las 19:00
 * Puntos del día:
-  * 
+  * Preparación del M2 previsto para el lunes 16 de 09:20 a 09:45
 * Acuerdos tomados:
-  * Acuerdo 2019-05-01: Issues, distribucción de funcionalidades, tests, 
-
+  * Acuerdo 2019-07-01: Lista de dudas preparada para el M2
 
 
 ### ACTA 2019-08
@@ -150,7 +158,10 @@
   * Ver lo acabado, lo que queda y los problemas que puedan surgir
   * Solucionar problemas que hayan surgido
 * Acuerdos tomados:
-  * Acuerdo 2020-08-01:
+  * Acuerdo 2020-08-01: división de las tareas de documentación entre todos los miembros del grupo
+  * Acuerdo 2020-08-02: designación a Martín la tarea de comunicación con el resto de grupos para la integración.
+
+
 
 ### ACTA 2019-09
 * Asistentes:
