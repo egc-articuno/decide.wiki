@@ -210,7 +210,34 @@ expected_result = [
 
 Después es importante saber a quién asignárselo, para no hacer una carga excesiva de trabajo a algún miembro del equipo, de modo que dependiendo de la complejidad que requiera se le asignará a un miembro o a otro, normalmente se trata de decidir entre todos y si no se llega a ningún acuerdo el Project Manager decidirá quién se encarga de la tarea. Una vez decidido se creará la issue correspondiente a la implementación y se asignará al miembro correspondiente.
 
-Cabe destacar que nuestro equipo se ha organizado de la siguiente manera en GiHub: Cada miembro del equipo tiene su rama concreta, llamada postproc-[nombre], y ahí cada uno va desarrollando su tarea correspondiente, por lo que se irán subiendo los push a esas ramas, y una vez que la tarea se finalice junto con al menos un test básico, se mergeará con la rama principal de postproc. Por lo tanto, es importante que cada uno tenga configurado su archivo de travis y su propio travis en cada rama, para comprobar al 100% de que no deja ningún test sin que funcione correctamente y que lógicamente, se mergee a la rama principal de postproc, y por ende a la develop con algún test sin funcionar. Por lo tanto, antes de mergear cada miembro del equipo debe revisar que los tests corran correctamente y que travis por lo tanto pase las pruebas automáticas. 
+Cabe destacar que nuestro equipo se ha organizado de la siguiente manera en GiHub: Cada miembro del equipo tiene su rama concreta, llamada postproc-[nombre], y ahí cada uno va desarrollando su tarea correspondiente, por lo que se irán subiendo los push a esas ramas, y una vez que la tarea se finalice junto con al menos un test básico, se mergeará con la rama principal de postproc. Por lo tanto, es importante que cada uno tenga configurado su archivo de travis y su propio travis en cada rama, para comprobar al 100% de que no deja ningún test sin que funcione correctamente y que lógicamente, se mergee a la rama principal de postproc, y por ende a la develop con algún test sin funcionar. Por lo tanto, antes de mergear cada miembro del equipo debe revisar que los tests corran correctamente y que travis por lo tanto pase las pruebas automáticas.
+
+Una vez hecho esto, en el caso de se detecten bugs será conveniente arreglarlo cuanto antes, por lo tanto, se creará una issue definiendo el problema y asignando dicha issue al responsable de la función en dónde se encuentre dicho bug. También es conveniente es conveniente crear un test para forzar el método implementado, es decir, si por ejemplo el método requiere de un campo llamado “postal_code” quitárselo de los datos de entrada, de esta forma nos aseguramos de que controlamos posibles excepciones que puedan saltar. Por ejemplo, para el método de equalityProvince se realizó un test para asegurar que la excepción está controlada y al menos se muestre una traza de error legible y clara para localizar el error:
+
+```python
+ def test_equalityProvince_bad_data(self):
+        data = {
+            'type': 'EQUALITY_PROVINCE',
+            'options': [
+                { 'option': 'Option 1', 'number': 1, 'votes': '50' },
+                { 'option': 'Option 2', 'number': 2, 'votes': '60' },
+                { 'option': 'Option 3', 'number': 3, 'votes': '50' },
+                { 'option': 'Option 4', 'number': 4, 'votes': '50' },
+                { 'option': 'Option 5', 'number': 5, 'votes': '40' },
+                { 'option': 'Option 6', 'number': 6, 'votes': '30' },
+            ]
+        }
+
+        expected_result = [{'error': 'An exception occurred with equality province method'}]
+
+
+        response = self.client.post('/postproc/', data, format='json')
+        self.assertEqual(response.status_code, 200)
+
+        values = response.json()
+        self.assertEqual(values, expected_result)
+
+```
 
 
 ## Entorno de desarrollo
