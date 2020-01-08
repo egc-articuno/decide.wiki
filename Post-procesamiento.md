@@ -84,19 +84,7 @@
 * Acuerdos tomados:
   * Acuerdo 2019-04-01:
 
-### ACTA 2019-12
-* Asistentes:
-  * Ordoño Caro, Martín
-  * Negrón Fernández, Daniel
-  * Hernández Domínguez, Jesus
-  * Pan Collantes, Rubén
-  * Gonzalez Gonzalez, Jose Miguel
-  * Hermoso Núñez, Roberto
-
-* Acuerdos tomados:
-  * Acuerdo 2019-12-12: Issues, distribucción de funcionalidades, tests, 
-
-### ACTA 2019-
+### ACTA 2019-05
 * Asistentes:
   * Ordoño Caro, Martín
   * Negrón Fernández, Daniel
@@ -109,9 +97,8 @@
   *
 * Acuerdos tomados:
   * Acuerdo 2019-12-03:
- 
 
-### ACTA 2019-
+### ACTA 2019-06
 * Asistentes:
   * Ordoño Caro, Martín
   * Negrón Fernández, Daniel
@@ -123,15 +110,33 @@
 * Puntos del día:
   * Seguimiento durante el horario de clase del proyecto
 * Acuerdos tomados:
-  * Seguimos unas serie de orientaciones dadas por el profesor Andrés
-  * Se establecio con el grupo Articuno el formato de datos .json para integrarnos
-  * Se resolvieron una serie de malentendidos con el grupo Articuno y se aclararon algunos 
+  * Acuerdo 2019-05-01: Seguimos unas serie de orientaciones dadas por el profesor Andrés
+  * Acuerdo 2019-05-02 Se establecio con el grupo Articuno el formato de datos .json para integrarnos
+  * Acuerdo 2019-05-03 Se resolvieron una serie de malentendidos con el grupo Articuno y se aclararon algunos 
   puntos.
-  * Se decidio para nuestro grupo Articuno-postproc las funcionalidades que cada miembro 
+  * Acuerdo 2019-05-04 Se decidio para nuestro grupo Articuno-postproc las funcionalidades que cada miembro 
   implementaria y,se indicó la fecha de la semana del 9 de diciembre como fecha estimada para 
   tener las funcionalidades con los test correspondientes.
 
-### ACTA 2019-
+ 
+
+### ACTA 2019-07
+* Asistentes:
+  * Ordoño Caro, Martín
+  * Negrón Fernández, Daniel
+  * Hernández Domínguez, Jesus
+  * Pan Collantes, Rubén
+  * Gonzalez Gonzalez, Jose Miguel
+  * Hermoso Núñez, Roberto
+* Fecha:12/12/2019 16:00 hasta las 19:00
+* Puntos del día:
+  * 
+* Acuerdos tomados:
+  * Acuerdo 2019-05-01: Issues, distribucción de funcionalidades, tests, 
+
+
+
+### ACTA 2019-08
 * Asistentes:
   * Ordoño Caro, Martín
   * Negrón Fernández, Daniel
@@ -145,7 +150,21 @@
   * Ver lo acabado, lo que queda y los problemas que puedan surgir
   * Solucionar problemas que hayan surgido
 * Acuerdos tomados:
-  * Acuerdo 2020--01:
+  * Acuerdo 2020-08-01:
+
+### ACTA 2019-09
+* Asistentes:
+  * Ordoño Caro, Martín
+  * Negrón Fernández, Daniel
+  * Hernández Domínguez, Jesus
+  * Pan Collantes, Rubén
+  * Gonzalez Gonzalez, Jose Miguel
+  * Hermoso Núñez, Roberto
+* Fecha:08/01/2020 18:00 hasta las20:00
+* Puntos del día:
+  *
+* Acuerdos tomados:
+  * Acuerdo 2020-0-01:
 
 # Documento del proyecto
 ## Resumen ejecutivo
