@@ -208,7 +208,7 @@ expected_result = [
 
 ```
 
-Después es importante saber a quién asignárselo, para no hacer una carga excesiva de trabajo a algún miembro del equipo, de modo que dependiendo de la complejidad que requiera se le asignará a un miembro o a otro, normalmente se trata de decidir entre todos y si no se llega a ningún acuerdo el Project Manager decidirá quién se encarga de la tarea. Una vez decidido se creará la issue correspondiente a la implementación y se asignará al miembro correspondiente.
+Después es importante saber a quién asignárselo, para no hacer una carga excesiva de trabajo a algún miembro del equipo, de modo que dependiendo de la complejidad que requiera se le asignará a un miembro o a otro, normalmente se decide entre todos y si no se llega a ningún acuerdo el Project Manager decidirá quién se encarga de la tarea. Una vez decidido se creará la issue correspondiente a la implementación y se asignará al miembro correspondiente.
 
 Cabe destacar que nuestro equipo se ha organizado de la siguiente manera en GiHub: Cada miembro del equipo tiene su rama concreta, llamada postproc-[uvus], y ahí cada uno va desarrollando su tarea correspondiente, por lo que se irán subiendo los push a esas ramas, y una vez que la tarea se finalice junto con al menos un test básico, se mergeará con la rama principal de postproc. Por lo tanto, es importante que cada uno tenga configurado su archivo de travis y su propio travis en cada rama, para comprobar al 100% de que no deja ningún test sin que funcione correctamente y que lógicamente, se mergee a la rama principal de postproc, y por ende a la develop con algún test sin funcionar. Por lo tanto, antes de mergear cada miembro del equipo debe revisar que los tests corran correctamente y que travis por lo tanto pase las pruebas automáticas.
 Se sigue una organización de trabajo muy parecida a GitFlow realmente:
@@ -243,6 +243,8 @@ En el caso de se detecten bugs será conveniente arreglarlo cuanto antes, por lo
         self.assertEqual(values, expected_result)
 
 ```
+
+Para finalizar es importante documentar en el apartado de **Descripción del sistema** como funciona el método, para tener un código bien documentado y fácil de depurar en el caso de que sea necesario que otro usuario ajeno tenga que modificar dicho código por alguna razón en un futuro, o incluso otro miembro del equipo.
 
 
 ## Entorno de desarrollo
