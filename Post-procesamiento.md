@@ -188,6 +188,8 @@
 | Pan Collantes, Rubén     | Contenido de la celda  |
 | González González, José Miguel     | Contenido de la celda  |
 | Hermoso Núñez, Roberto      | Contenido de la celda  |
+| ------------- | ------------- |
+| Total | horas |
 
 
 
