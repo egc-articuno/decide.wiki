@@ -345,7 +345,7 @@ Este método es un algoritmo aislado del proyecto de Decide. Dicho método aplic
 
 ## Visión global del proceso de desarrollo
 
-Lo primero y lo mas importante es analizar si es posible integrarlo con el resto de los módulos y si además se puede integrar la propuesta sin necesidad de tocar Mixnet, ya que no hay nadie a cargo de ese módulo. Por ejemplo, para el método de County, que hace un recuento de los votos según el código postal de los votantes, fue de hecho la primera opción para integrarnos como grupo, pero finalmente tuvimos que seleccionar otro método para integrarnos debido a que para hacer dicho post procesamiento sería necesario modificar el módulo de Mixnet, y no hay nadie en ese módulo, pero igualmente se implementó.
+Lo primero y lo mas importante es analizar si es posible integrarlo con el resto de los módulos y si además se puede integrar la propuesta sin necesidad de modificar Mixnet, ya que no hay nadie a cargo de ese módulo. Por ejemplo, para el método de County, que hace un recuento de los votos según el código postal de los votantes, fue de hecho la primera opción para integrarnos como grupo, pero finalmente tuvimos que seleccionar otro método para integrarnos debido a que para hacer dicho post procesamiento sería necesario modificar el módulo de Mixnet, y no hay nadie en ese módulo, pero igualmente se implementó.
 
 En el caso de se pueda integrar directamente se plantea, se asigna y se implementa. Pero en el caso de que se quiera implementar algo que no es posible integrar directamente, sería necesario simular los datos de entrada mediante un JSON, para al menos poder probar que funcione, es decir, forzar datos de entrada como si recibiéramos realmente lo que esperamos. Por ejemplo:
 
@@ -363,7 +363,6 @@ En el caso de se pueda integrar directamente se plantea, se asigna y se implemen
         }
 ```
 
-
 Una vez definido los datos requeridos para la implementación del nuevo post procesamiento habría que diseñar el propio método al mismo tiempo que se plantea un posible test principal para comprobar que se hace correctamente el post procesamiento, es decir, poner unos datos de entrada y esperar unos datos concreto de salida. Por ejemplo:
 
 ``` python
@@ -376,6 +375,23 @@ expected_result = [
             { 'option': 'Option 6', 'number': 6, 'votes': {'41927': 9, '21002': 1}, 'postproc': 19 },
         ]
 
+```
+Una vez simulados los datos de entrada y de salida es importante conocer sobre lo que se trabaja, por la misma razón que tuvimos la necesidad de usar la librería pgeocode para extraer la provincia u otros datos a partir del código postal, habrá que realizar una búsqueda por las librerías de Python en el caso de que se necesite hacer un procesado intermedio si se necesita algo concreto. En caso de que no haya ninguna librería que sirva, habrá que sumar la dificultad entonces de que posiblemente sea necesario hacer un método auxiliar, como en el método de equalityProvince, que se necesitaba un top de las provincias más pobladas de España y finalmente se realizó un archivo auxiliar junto a un método auxiliar que extrae la información de dicho archivo:
+
+``` python
+    def get_map(self):
+        res = {}
+
+        try:
+            dir_path = os.path.dirname(os.path.realpath(__file__))
+            f=open(dir_path+"/provincias", "r", encoding="utf-8") #Archivo auxiliar con el top de las provincias, de mayor a menor pobladas
+            lines = f.readlines()
+            for line in lines:
+                provincia = line.split(",")
+                res[provincia[1].rstrip().strip()]=provincia[0]
+        except:
+            print('An except ocurred reading the province list file')
+        return res
 ```
 
 Después es importante saber a quién asignárselo, para no hacer una carga excesiva de trabajo a algún miembro del equipo, de modo que dependiendo de la complejidad que requiera se le asignará a un miembro o a otro, normalmente se decide entre todos y si no se llega a ningún acuerdo el Project Manager decidirá quién se encarga de la tarea. Una vez decidido se creará la issue correspondiente a la implementación y se asignará al miembro correspondiente.
