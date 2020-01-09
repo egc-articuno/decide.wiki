@@ -179,6 +179,7 @@
 
 # Documento del proyecto
 ## Resumen ejecutivo
+### Indicadores del proyecto
 
 | Miembros del Equipo | Horas  |Commits | LoC | Test | Issues | Incremento
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
@@ -192,7 +193,6 @@
 
 
 
-### Indicadores del proyecto
 ### Integración con otros equipos
 Se ha realizado un [acuerdo de integración](#anexo-i-acuerdo-de-integración) con los equipos de Censo, Votación y Cabina. Se ha decidido usar el código postal del candidato como elemento común a integrar por todos los equipos. En el acuerdo se recogen todos los detalles técnicos sobre la integración.
 * Articuno-Booth: Grupo 5.
