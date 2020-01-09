@@ -1,4 +1,4 @@
-# Decide-Articuno-Postprocesamiento
+# Decide-Articuno-Cabina
 * Grupo 5
 * ID de opera: 153
 * Curso escolar: 2019/2020
