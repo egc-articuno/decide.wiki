@@ -171,11 +171,14 @@
   * Pan Collantes, Rubén
   * Gonzalez Gonzalez, Jose Miguel
   * Hermoso Núñez, Roberto
-* Fecha:08/01/2020 18:00 hasta las20:00
+* Fecha:09/01/2020 18:00 hasta las20:00
 * Puntos del día:
-  *
+  * Solucionar mostrado de datos
+  * Licencias Software
+  
 * Acuerdos tomados:
-  * Acuerdo 2020-0-01:
+  * Acuerdo 2020-09-01: mostrado de datos en una vista simple logrado
+  * Acuerdo 2020-09-01: elección de licencia software GPLv3
 
 # Documento del proyecto
 ## Resumen ejecutivo
