@@ -1,1 +1,0 @@
-https://github.com/egc-articuno/decide/wiki/Cabina
