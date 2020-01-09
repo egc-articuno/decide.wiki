@@ -180,16 +180,15 @@
 # Documento del proyecto
 ## Resumen ejecutivo
 
-| Miembros del Equipo | Horas  |
-| ------------- | ------------- |
-| Ordoño Caro, Martín    | Contenido de la celda  |
-| Negrón Fernández, Daniel    | Contenido de la celda  |
-| Hernández Domínguez, Jesús     | Contenido de la celda  |
-| Pan Collantes, Rubén     | Contenido de la celda  |
-| González González, José Miguel     | Contenido de la celda  |
-| Hermoso Núñez, Roberto      | Contenido de la celda  |
-| ------------- | ------------- |
-| Total | horas |
+| Miembros del Equipo | Horas  |Commits | LoC | Test | Issues | Incremento
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
+| Ordoño Caro, Martín    | Contenido de la celda  | Contenido | Contenido |Contenido | Contenido | Contenido |
+| Negrón Fernández, Daniel    | Contenido de la celda  | Contenido | Contenido |Contenido | Contenido | Contenido |
+| Hernández Domínguez, Jesús     | Contenido de la celda  | Contenido | Contenido |Contenido | Contenido | Contenido |
+| Pan Collantes, Rubén     | Contenido de la celda  | Contenido | Contenido |Contenido | Contenido | Contenido |
+| González González, José Miguel     | Contenido de la celda  | Contenido | Contenido |Contenido | Contenido | Contenido |
+| Hermoso Núñez, Roberto      | Contenido de la celda  | Contenido | Contenido |Contenido | Contenido | Contenido |
+| Total | horas | Contenido | Contenido |Contenido | Contenido | Contenido |
 
 
 
