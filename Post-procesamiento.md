@@ -179,6 +179,15 @@
 
 # Documento del proyecto
 ## Resumen ejecutivo
+| Miembros del Equipo | Horas | Commits | LoC | Test | Issues | Incremento
+| ------------- | ------------- |------------- |------------- |------------- |------------- |
+| Ordoño Caro, Martín  | Contenido de la celda  | | | | |
+| Negrón Fernández, Daniel  | Contenido de la celda  | | | | |
+| Hernández Domínguez, Jesús | Contenido de la celda  | | | | |
+| Pan Collantes, Rubén | Contenido de la celda  | | | | |
+| González González, José Miguel | Contenido de la celda  | | | | |
+| Hermoso Núñez, Roberto | Contenido de la celda  | | | | |
+| Total | Contenido de la celda  | | | | |
 
 ### Indicadores del proyecto
 ### Integración con otros equipos
