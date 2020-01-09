@@ -182,12 +182,12 @@
 
 | Miembros del Equipo | Horas  |Commits | LoC | Test | Issues | Incremento
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
-| Ordoño Caro, Martín    | Contenido de la celda  | Contenido | Contenido |Contenido | Contenido | Contenido |
-| Negrón Fernández, Daniel    | Contenido de la celda  | Contenido | Contenido |Contenido | Contenido | Contenido |
-| Hernández Domínguez, Jesús     | Contenido de la celda  | Contenido | Contenido |Contenido | Contenido | Contenido |
-| Pan Collantes, Rubén     | Contenido de la celda  | Contenido | Contenido |Contenido | Contenido | Contenido |
-| González González, José Miguel     | Contenido de la celda  | Contenido | Contenido |Contenido | Contenido | Contenido |
-| Hermoso Núñez, Roberto      | Contenido de la celda  | Contenido | Contenido |Contenido | Contenido | Contenido |
+| Ordoño Caro, Martín    | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
+| Negrón Fernández, Daniel    | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
+| Hernández Domínguez, Jesús     | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
+| Pan Collantes, Rubén     | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
+| González González, José Miguel     | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
+| Hermoso Núñez, Roberto      | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
 | Total | horas | Contenido | Contenido |Contenido | Contenido | Contenido |
 
 
