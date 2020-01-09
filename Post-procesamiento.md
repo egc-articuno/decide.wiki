@@ -304,6 +304,44 @@ Es un método bastante simple en el cual dependiendo del género del votante, se
 
         return Response(out)
 ```
+### Método de Ley de Hondt
+Este método es un algoritmo aislado del proyecto de Decide. Dicho método aplica la Ley de Hondt que es un sistema electoral de cálculo proporcional que divide el número de votos emitidos para cada partido entre el número de cargos electos con los que cuenta cada circunscripción. El método es el siguiente:
+```python
+
+     def hondt(self, options, nSeats):
+        parties = [] 
+        points = [] 
+        seats = [] 
+        out = [] 
+
+        for i in options:
+            esc = 0
+            seats.append(esc)
+
+
+        for opt in options:
+            parties.append(opt['votes']) 
+            out.append({
+                **opt,
+                'seats': 0,
+                })
+        points = parties
+        seatsToDistribution = nSeats 
+        
+        def giveASeat():
+            biggest = max(points)
+            index = points.index(biggest)
+            if biggest != 0:
+                seats[index] += 1 
+                out[index]['seats'] += 1 
+                points[index] = parties[index] / (seats[index]+1) 
+
+        for i in range(0,seatsToDistribution):
+            giveASeat()
+            
+        out.sort(key=lambda x: -x['seats'])
+        return Response(out)
+```
 
 ## Visión global del proceso de desarrollo
 
