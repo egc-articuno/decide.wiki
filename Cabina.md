@@ -13,3 +13,7 @@
 * [Pérez Dominguez, José Andrés](https://github.com/josperdom1)
 * [De Motta Cabello, Javier](https://github.com/javdc)
 * [Martin Falcón, José María](https://github.com/Chemita)
+
+## Documentation
+
+* [Translation of the booth](https://github.com/egc-articuno/decide/wiki/Documentation-of-the-booth-translation)
