@@ -29,13 +29,13 @@ Por lo que corresponde a nuestro módulo (votación) el cambio realizado ha cons
 
 **1. Pregunta**
 
-1. 1. Enunciado: ¿Cuál es su equipo favorito?
-1. 1. Descripción: Seleccione su equipo favorito de entre las siguientes opciones.
+a. Enunciado: ¿Cuál es su equipo favorito?
+b. Descripción: Seleccione su equipo favorito de entre las siguientes opciones.
 
 **2. Opciones:**
 
-2. 1. Opción 1: Real Betis Balompié.
-2. 2. Opción 2: Sevilla Futbol Club.
+a. Opción 1: Real Betis Balompié.
+b. Opción 2: Sevilla Futbol Club.
 
 Como queda mostrado en el ejemplo anterior el usuario solo podría seleccionar su opción de una única pregunta formulada en ese bloque.
 
