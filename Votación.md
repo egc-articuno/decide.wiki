@@ -61,12 +61,17 @@ Posteriormente se crearán cada uno de los partidos políticos, uno a uno. Para 
 
 **Candidatos a presidencia**
 > Álvaro de la Flor Bonilla
+
 > Miguel Toro Bonilla
 
 **Candidatos al congreso**
 > Carmen Fernández Benjumea
+
 > Antonio Sánchez Hipona
+
 > Antonio Manuel Salvat Pérez
+
+El usuario tendrá que elegir entre todos los candidatos electos que conforman una votación. Se debe recordar que una votación estará compuesta por más de un partido político.
 
 ### Indicadores del proyecto
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
