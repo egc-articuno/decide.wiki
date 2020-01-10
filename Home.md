@@ -6,3 +6,4 @@
 
 * [Post procesamiento](https://github.com/egc-articuno/decide/wiki/Post-procesamiento)
 * [Cabina](https://github.com/egc-articuno/decide/wiki/Cabina)
+* [Votación](https://github.com/egc-articuno/decide/wiki/Votación)
