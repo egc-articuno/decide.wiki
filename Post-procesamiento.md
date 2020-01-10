@@ -357,7 +357,65 @@ Este método es un algoritmo aislado del proyecto de Decide. Dicho método aplic
         out.sort(key=lambda x: -x['seats'])
         return Response(out)
 ```
+### Método de parity
 
+Este método recoge candidatos con un genero determinado y le aplica a los resultados de la votación el criterio de paridad. De esta forma, los resultados guardarán una proporción de 60/40% entre hombres y mujeres como mucho. En la práctica, esto significa que para cada grupo de cinco, tiene que haber o bien tres mujeres y dos hombres o dos mujeres y tres hombres, siempre que sea posible.
+
+El método consigue dicho resultado de esta forma:
+    
+- Se crean dos sub-listas, una para hombres y otra para mujeres, y se ordenan por número de votos
+- Se cogen los tres primeros de cada lista y se añaden a otra lista auxiliar, y vuelven a ordenarse por número de votos. Esto nos deja con una lista de tres hombres y tres mujeres, ordenada por votos.
+- Se elimina el último elemento de la lista, por lo que la lista auxiliar contendría a cinco candidatos, que guardarían la proporción adecuada.
+- Se eliminan estos candidatos de las sublistas iniciales y se añaden a la lista donde se guardará el resultado final.
+- Repetimos estos pasos hasta que alguna de las sub-listas tenga menos de tres elementos. Una vez se de esta situación añadiriamos todos los restantes a la lista final, ordenandolos previamente por votos.
+
+El código del método es el siguiente:
+
+```python
+
+    def parity(self, options):
+        out = []
+     
+        outMale = []
+        outFemale = []
+
+        
+        for opt in options:
+            if (opt['gender'] == 'F'):
+                outFemale.append(opt)
+
+            elif(opt['gender'] == 'M'):
+                outMale.append(opt)
+
+       
+        outMale.sort(key=lambda x: -x['votes'])
+        outFemale.sort(key=lambda x: -x['votes'])
+
+       
+        while len(outMale) > 2 and len(outFemale) > 2:
+            aux = []
+            for i in range(0, 3):
+                aux.append(outMale[i])
+                aux.append(outFemale[i])
+            aux.sort(key=lambda x: -x['votes'])
+            aux.remove(aux[5])
+            for a in aux:
+                out.append(a)
+                if a in outMale:
+                    outMale.remove(a)
+                if a in outFemale:
+                    outFemale.remove(a)
+       
+        aux = []
+        for o in outMale:
+            aux.append(o)
+        for o in outFemale:
+            aux.append(o)
+        aux.sort(key=lambda x: -x['votes'])
+        for a in aux:
+            out.append(a)
+        return Response(out)
+```
 ## Visión global del proceso de desarrollo
 
 Lo primero y lo mas importante es analizar si es posible integrarlo con el resto de los módulos y si además se puede integrar la propuesta sin necesidad de modificar Mixnet, ya que no hay nadie a cargo de ese módulo. Por ejemplo, para el método de County, que hace un recuento de los votos según el código postal de los votantes, fue de hecho la primera opción para integrarnos como grupo, pero finalmente tuvimos que seleccionar otro método para integrarnos debido a que para hacer dicho post procesamiento sería necesario modificar el módulo de Mixnet, y no hay nadie en ese módulo, pero igualmente se implementó.
