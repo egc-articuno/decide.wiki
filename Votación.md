@@ -18,7 +18,7 @@
 ### Indicadores del proyecto
 | Miembros del Equipo | Horas  |Commits | LoC | Test | Issues | Incremento
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
-| Álvaro de la Flor Bonilla    | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
+|[Álvaro de la Flor Bonilla (alvdebon)](https://github.com/alvar017)| Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
 | Carmen Fernández Benjumea    | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
 | Antonio Sánchez Hipona     | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
 | Antonio Manuel Salvat Pérez     | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
