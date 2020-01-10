@@ -42,6 +42,10 @@ Descripción: Seleccione su equipo favorito de entre las siguientes opciones.
 
 Como queda mostrado en el ejemplo anterior el usuario solo podría seleccionar su opción de una única pregunta formulada en ese bloque.
 
+Con la evolución realizada se ha modificado el modelo anterior por completo. “Question”, que era la entidad de pregunta en sí ha cambiado por “Voting” la cual generación la votación en sí, en la que los partidos políticos se podrán inscribir.
+Por otro lado, la entidad “QuestionOption” se ha fisionado en dos nuevos modelos diferenciados pertenecientes a una misma agrupación que se le a designado como “PoliticalParty”. 
+En primer lugar, se ha creado la entidad modelo “PartyPresidentCandidate” la cual agrupará a todos los miembros pertenecientes a un partido político que optan a ser electos como presidentes en la convocatoria de la consulta electoral.
+Por otro lado, también ha sido creada la entidad “PartyCongressCandidate” en la que se integraran todos aquellos candidatos a ser diputados en el congreso, también pertenecientes al mismo partido en el que el/los anterior/res candidato/s postula su candidatura a la presidencia.
 
 ### Indicadores del proyecto
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
