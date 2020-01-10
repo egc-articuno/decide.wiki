@@ -19,17 +19,17 @@ _Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales.
 
 El objetivo del proyecto que hemos desarrollado durante el curso ha sido el de poner en práctica los conceptos teóricos vistos en clase, así como hacer uso de igual forma de todos los ejercicios que desarrollamos en las prácticas de la asignatura.
 
-En concreto, para poder ejecutar todo lo propuesto anteriormente se ha realizado un incremento de funcionalidad sobre el proyecto de plataforma de voto “Decide” desarrollado por Wadobo (poner hiperenlace). En concreto se ha constituido un equipo compuesto a su vez por 5 submódulos diferenciados de la aplicación (autentificación, cabina, censo, postprocesado y votación). 
+En concreto, para poder ejecutar todo lo propuesto anteriormente se ha realizado un incremento de funcionalidad sobre el proyecto de plataforma de voto “_Decide_” desarrollado por Wadobo (poner hiperenlace). En concreto se ha constituido un equipo compuesto a su vez por 5 submódulos diferenciados de la aplicación (autentificación, cabina, censo, postprocesado y votación). 
 
 En concreto nuestro grupo ha sido el encargado de realizar toda la funcionalidad referente a submódulo de votación.
 
-El incremento que ha sido seleccionado en nuestro grupo (nombrado con la designación “Articuno”) es el de “Votaciones para el congreso y la presidencia”. Como anteriormente se ha dicho este incremento ha sido elegido para nuestro grupo al completo, lo cual lleva intrínseco que afecta a los 5 submódulos al completo, por lo que cada uno de ellos se han tenido que adaptar a la normativa de requisitos establecida en los términos que quedan detallados en el correspondiente apartado de la Wiki de la asignatura accesible a través del siguiente [enlace](https://1984.lsi.us.es/wiki-egc/index.php/Pliego_de_condiciones_del_proyecto_19-20).
+El incremento que ha sido seleccionado en nuestro grupo (nombrado con la designación “_[Articuno](https://github.com/egc-articuno)_”) es el de “_Votaciones para el congreso y la presidencia_”. Como anteriormente se ha dicho este incremento ha sido elegido para nuestro grupo al completo, lo cual lleva intrínseco que afecta a los [5 submódulos](https://github.com/orgs/egc-articuno/teams) al completo, por lo que cada uno de ellos se han tenido que adaptar a la normativa de requisitos establecida en los términos que quedan detallados en el correspondiente apartado de la Wiki de la asignatura accesible a través del siguiente [enlace](https://1984.lsi.us.es/wiki-egc/index.php/Pliego_de_condiciones_del_proyecto_19-20).
 
 Por lo que corresponde a nuestro módulo (votación) el cambio realizado ha consistido en evolucionar el tipo de formulación del formulario de preguntas que se establecía hasta el momento. El sistema actual solo permitía la construcción de una única pregunta en la que se permitía construir diversas opciones para responder a la misma pudiendo ser el siguiente ejemplo un reflejo de esta:
-1. Pregunta: 
+**1. Pregunta: **
 1. 1. Enunciado: ¿Cuál es su equipo favorito?
 1. 1. Descripción: Seleccione su equipo favorito de entre las siguientes opciones.
-2. Opciones:
+**2. Opciones:**
 2. 1. Opción 1: Real Betis Balompié.
 2. 2. Opción 2: Sevilla Futbol Club.
 
