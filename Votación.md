@@ -77,6 +77,7 @@ Cabe destacar que el proceso de la realización de la votación en sí es realiz
 
 A su vez, la votación resultante realizada en la vista anteriormente descrita pasa al modulo “**_Almacenamiento_**” el cual, **al no ser escogido por ningún otro subgrupo ha sido modificado por nuestro equipo** en cierta manera para poder **posibilitar la consistencia de los datos generados**. Siendo así un **trabajo extra realizado por nuestra parte** a pesar de no ser requerido en los estatus del proyecto.
 
+Por otro lado han sido reformulado todos y cada uno de los test que formaban parte del proyecto tanto del submodulo “_Votación_”, por razones obvias, como del submódulo “_Almacenamiento_” (todo ello por parte exclusiva de nuestro grupo) para posibilitar así la integración continua mediante el uso de “_Travis_” a partir de la comprobación de tests.
 
 ### Indicadores del proyecto
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
