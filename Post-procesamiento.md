@@ -538,8 +538,70 @@ En cuanto a las herramientas usadas para la subida del código han variado segú
 
 
 
+### Gestión de la construcción e integración continua 
 
-## Gestión de la construcción e integración continua
+Herramientas usadas para la construcción e integración continua:
+	
+* [Travis Site] - Servicio de integración continua alojado que se utiliza para construir y probar proyectos de software alojados en GitHub
+* [Heroku Site] - Plataforma como servicio de computación en la Nube que soporta distintos lenguajes de programación
+* [Codacy Site] - Herramienta de analisis de código y de obteción de métricas
+
+Nuestro proceso de Integración continua de forma conjunta con el grupo Articuno ha sido:
+1. Mantener un único repositorio de código de GitHub
+
+2. Automatizar los build mediante travis. Siempre que se commitea se prepara una build que puede estar Passed o Broken. Dicha Build pasa todos los test que contenga dicha rama, es decir, las build son auto-testeables
+
+Para nuestro caso particular de Articuno-PostProc:
+[FOTO]
+
+3. Todos los commits deben lanzar un trabajo de integración en una máquina de integración.
+
+4. Todo el mundo puede ver lo que está pasando.
+[FOTO]
+5. Automatizar los despliegues en la plataforma Heroku.
+6. Automatizar el análisis del código en la plataforma Codacy para obtener indicadores de calidad de las builds
+
+Tras que una build haya logrado el estado de ``Passed`` se automatiza el proceso de despliegue en la plataforma Heroku.
+
+De forma paralela tenemos dos despligues:
+
+1. El primero es un despligue en https://decide-articuno.herokuapp.com/ , que concierne a la aplicación totalmente integrada. Este despligue tiene el proceso automatizado configurado para la rama develop.
+
+2. Despliegue del sistema de forma aislada. Como subgrupo dentro de Articuno, también hemos realizado un despligue en: [https://articuno-postproc.herokuapp.com/](https://articuno-postproc.herokuapp.com/) , esta automatización se realiza bajo la misma configuración de Travis para el proyecto Articuno. Este aislamiento se plasma en la rama postproc-deployment , la cual tiene los cambios oportunos para que se despliega la App de forma aislada en la dirección anteriormente indicada. Igualmente, si la Build no ha sido pasada (Passed), no se despliegua la aplicación.
+
+Todo esto está configurado en el archivo ``.travis.yml`` donde indicada todas las acciones a realizar para poder lograr todo lo comentado anteriormente.
+
+``` dist: xenial
+services:
+- postgresql
+addons:
+postgresql: '9.4'
+before_script:
+- psql -U postgres -c "create user decide password 'decide'"
+- psql -U postgres -c "create database test_decide owner decide"
+- psql -U postgres -c "ALTER USER decide CREATEDB"
+language: python
+python:
+- '3.6'
+install:
+- pip install -r requirements.txt
+script:
+- cd decide
+- cp travis_local_settings.py local_settings.py
+- python ./manage.py test --keepdb
+- rm local_settings.py
+deploy:
+provider: heroku
+app: decide-articuno
+strategy: git
+on: develop
+api_key:
+secure: XXXXX (OCULTO) XXX
+ ```
+
+ [Travis Site]: <https://travis-ci.org/](https://travis-ci.org/>
+ [Codacy Site]: <https://app.codacy.com/>
+ [Heroku Site]: <https://www.heroku.com/>
 
 ## Gestión de liberaciones, despliegue y entregas
 
