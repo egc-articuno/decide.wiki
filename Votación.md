@@ -37,6 +37,7 @@ Descripción: Seleccione su equipo favorito de entre las siguientes opciones.
 **2. Opciones:**
 
 > Opción 1: Real Betis Balompié.
+
 > Opción 2: Sevilla Futbol Club.
 
 Como queda mostrado en el ejemplo anterior el usuario solo podría seleccionar su opción de una única pregunta formulada en ese bloque.
