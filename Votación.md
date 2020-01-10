@@ -16,7 +16,7 @@
 **TODO -> 800 PALABRAS**
 
 ### Indicadores del proyecto
-| Miembros del Equipo | Horas  |Commits | LoC | Test | Issues | Incremento
+| Miembros del Equipo &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| Horas  |Commits | LoC | Test | Issues | Incremento
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
 |[Álvaro de la Flor Bonilla (alvdebon)](https://github.com/alvar017)| Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
 | Carmen Fernández Benjumea    | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
