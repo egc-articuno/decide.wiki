@@ -547,7 +547,7 @@ Herramientas usadas para la construcción e integración continua:
 * [Codacy Site] - Herramienta de analisis de código y de obteción de métricas
 
 Nuestro proceso de Integración continua de forma conjunta con el grupo Articuno ha sido:
-1. Mantener un único repositorio de código de GitHub
+1. Mantener un único repositorio de código de GitHub. Cabe destacar, que al usar un solo repositorio, han surgido problemas a la hora de usar las herramientas anteriormente citadas de integración continua. Estos problemas se deben mayormente a permisos que se deben de conceder a las distintas aplicaciones que necesiten acceder al repositorio. Es por ello, que en la medida de lo posible, se ha intentado realizar los mismos procedimientos de integración continua de forma integrada con el resto de grupo y de forma aislada. Un ejemplo ha sido el hecho de no poder usar la aplicación SonarCloud de medición de calidad del código (similar a Codacy) puesto que carecíamos de permisos en la organización/repositorio y no podían ejecutarse los análisis en nuestra rama principal del submódulo de Post-Procesamiento.
 
 2. Automatizar los build mediante travis. Siempre que se commitea se prepara una build que puede estar Passed o Broken. Dicha Build pasa todos los test que contenga dicha rama, es decir, las build son auto-testeables
 
