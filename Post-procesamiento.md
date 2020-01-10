@@ -558,7 +558,9 @@ Para nuestro caso particular de Articuno-PostProc:
 3. Todos los commits deben lanzar un trabajo de integración en una máquina de integración.
 
 4. Todo el mundo puede ver lo que está pasando.
-![Travis Builds dashboard](https://ibb.co/f9HFwHY)
+
+![Travis Builds dashboard](https://i.ibb.co/cDLcjJz/2.png)
+
 5. Automatizar los despliegues en la plataforma Heroku.
 6. Automatizar el análisis del código en la plataforma Codacy para obtener indicadores de calidad de las builds
 
