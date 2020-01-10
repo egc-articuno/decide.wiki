@@ -71,7 +71,7 @@ Posteriormente se crearán cada uno de los partidos políticos, uno a uno. Para 
 
 > Antonio Manuel Salvat Pérez
 
-El usuario tendrá que elegir entre todos los candidatos electos que conforman una votación. Se debe recordar que una votación estará compuesta por más de un partido político.
+El usuario tendrá que elegir entre todos los candidatos electos que conforman una votación. Se debe recordar que una votación estará compuesta por más de un partido político. En el ejemplo anterior solo se muestra la representación de un único partido político.
 
 ### Indicadores del proyecto
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
