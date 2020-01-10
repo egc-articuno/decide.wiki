@@ -549,24 +549,26 @@ Herramientas usadas para la construcción e integración continua:
 Nuestro proceso de Integración continua de forma conjunta con el grupo Articuno ha sido:
 1. Mantener un único repositorio de código de GitHub. Cabe destacar, que al usar un solo repositorio, han surgido problemas a la hora de usar las herramientas anteriormente citadas de integración continua. Estos problemas se deben mayormente a permisos que se deben de conceder a las distintas aplicaciones que necesiten acceder al repositorio. Es por ello, que en la medida de lo posible, se ha intentado realizar los mismos procedimientos de integración continua de forma integrada con el resto de grupo y de forma aislada. Un ejemplo ha sido el hecho de no poder usar la aplicación SonarCloud de medición de calidad del código (similar a Codacy) puesto que carecíamos de permisos en la organización/repositorio y no podían ejecutarse los análisis en nuestra rama principal del submódulo de Post-Procesamiento.
 
-2. Automatizar los build mediante travis. Siempre que se commitea se prepara una build que puede estar Passed o Broken. Dicha Build pasa todos los test que contenga dicha rama, es decir, las build son auto-testeables
+2. Automatizar los build mediante travis. Siempre que se commitea se prepara una build que puede estar ``Passed`` o ``Broken``. Dicha Build pasa todos los test que contenga dicha rama, es decir, las build son auto-testeables`.
 
 Para nuestro caso particular de Articuno-PostProc:
 
 ![fdfdf](https://i.ibb.co/BK6CWVx/1.png)
+En la anterior imagen podemos observar nuestra rama principal obtenida de Travis. En ella se observa 4 Buils ``Broken`` y una ``Passed``
 
-3. Todos los commits deben lanzar un trabajo de integración en una máquina de integración.
+3. Todos los commits deben lanzar un trabajo de integración en una máquina de integración,en nuestro caso, Travis CI.
 
 4. Todo el mundo puede ver lo que está pasando.
 
 ![Travis Builds dashboard](https://i.ibb.co/cDLcjJz/2.png)
+Todos los integrantes de la organización tiene acceso al panel de travis de las distintas Builds. Como lo comentado anteriormente, podemos consultar todas las ramas de nuestro repositorio y navegar por las distintas Builds consultando los logs de ellas.
 
-5. Automatizar los despliegues en la plataforma Heroku.
-6. Automatizar el análisis del código en la plataforma Codacy para obtener indicadores de calidad de las builds
+5. Automatizar los despliegues en la plataforma Heroku. Cuando una build esta ``Passed`` se automatiza el despliegue en Heroku para la rama Develop. De forma aislada, hemos configurado nuestro proyecto para que cuando la build esta ``Passed`` dentro de la rama postproc-deployment se despliega nuestra app Heroku de forma aislada.[ver a continuación despliegues paralelos]
+6. Automatizar el análisis del código en la plataforma Codacy para obtener indicadores de calidad de las builds. 
 
 Tras que una build haya logrado el estado de ``Passed`` se automatiza el proceso de despliegue en la plataforma Heroku.
 
-De forma paralela tenemos dos despligues:
+De forma paralela tenemos dos despliegues:
 
 1. El primero es un despligue en https://decide-articuno.herokuapp.com/ , que concierne a la aplicación totalmente integrada. Este despligue tiene el proceso automatizado configurado para la rama develop.
 
