@@ -13,7 +13,7 @@
 
 # Documentación del proyecto
 ## Resumen ejecutivo
-**TODO: 800 PALABRAS**
+_**TODO: 800 PALABRAS**_
 
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
 
@@ -36,17 +36,17 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
 ### Visión global del proceso de desarrollo
-**TODO: 1500 PALABRAS**
+_**TODO: 1500 PALABRAS**_
 
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
 
 ### Entorno de desarrollo
-**TODO: 800 PALABRAS**
+_**TODO: 800 PALABRAS**_
 
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
 ### Gestión de incidencias
-**TODO: 1500 PALABRAS**
+_**TODO: 1500 PALABRAS**_
 
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
 
@@ -62,14 +62,14 @@ Céntrese en los aspectos particulares de su proyecto en concreto:
 En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla. 
 
 ### Gestión del código fuente
-**TODO: 1500 PALABRAS**
+_**TODO: 1500 PALABRAS**_
 
 se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
 * _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
 
 ### Gestión de la construcción e integración continua
-**TODO: 1500 PALABRAS**
+_**TODO: 1500 PALABRAS**_
 
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Proceso de integración continua que usa
@@ -77,7 +77,7 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de la con
 * Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto. 
 
 ### Gestión de liberaciones, despliegue y entregas
-**TODO: 1500 PALABRAS**
+_**TODO: 1500 PALABRAS**_
 
 Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
