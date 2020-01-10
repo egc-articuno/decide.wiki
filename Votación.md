@@ -13,7 +13,8 @@
 
 # Documentación del proyecto
 ## Resumen
-**TODO -> 800 PALABRAS** \n
+**TODO -> 800 PALABRAS**
+
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
 
 ### Indicadores del proyecto
