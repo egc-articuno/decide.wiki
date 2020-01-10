@@ -28,14 +28,16 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 
 ### Integración con otros equipos
 * [Postprocedo](https://github.com/orgs/egc-articuno/teams/postprocesado): **breve descripción de la integración** 
-* [Cabina](https://github.com/orgs/egc-articuno/teams/booth): **breve descripción de la integración **
 
+* [Cabina](https://github.com/orgs/egc-articuno/teams/booth):  **breve descripción de la integración** 
 ### Descripción del sistema
 **TODO: 1500 PALABRAS**
 
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+### Visión global del proceso de desarrollo
+**TODO: 1500 PALABRAS**
+
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
 
 ### Entorno de desarrollo
