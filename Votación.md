@@ -15,7 +15,7 @@
 ## Resumen ejecutivo
 _**TODO: 800 PALABRAS**_
 
-_Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado._
+**_Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado._**
 
 El objetivo del proyecto que hemos desarrollado durante el curso ha sido el de poner en práctica los conceptos teóricos vistos en clase, así como hacer uso de igual forma de todos los ejercicios que desarrollamos en las prácticas de la asignatura.
 
