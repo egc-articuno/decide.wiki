@@ -552,7 +552,7 @@ Nuestro proceso de Integración continua de forma conjunta con el grupo Articuno
 2. Automatizar los build mediante travis. Siempre que se commitea se prepara una build que puede estar Passed o Broken. Dicha Build pasa todos los test que contenga dicha rama, es decir, las build son auto-testeables
 
 Para nuestro caso particular de Articuno-PostProc:
-[FOTO]
+![Branch PostProc Travis Builds](https://ibb.co/FzjyTB6)
 
 3. Todos los commits deben lanzar un trabajo de integración en una máquina de integración.
 
