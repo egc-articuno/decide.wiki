@@ -453,6 +453,30 @@ Para finalizar es importante documentar en el apartado de **Descripción del sis
 ## Gestión de incidencias
 
 ## Gestión del código fuente
+A la hora de gestionar el código fuente, hay partes que han sido acordadas por el grupo completo, entre todos los módulos que se van a integrar, como el formato de los commits, partes acordadas por nuestro módulo, y otra serie de cuestiones, como el cliente de Git a usar, que han sido decisión personal de cada miembro. 
+
+La subida del código a la rama 'develop' se realiza en las fechas acordadas por los cordinadores de cada módulo, subiendo cada uno un día de la semana distinto. También se decidió un formato a seguir para todos los commits:
+
+    <type>(<module>): <subject>
+    
+    <body>
+
+    <footer>
+Este formato está explicado con mayor detalle en el README del repositorio en la rama 'develop'. Además de este formato, los commits se realizarían en inglés. Un ejemplo de commit sobre tests para el módulo de postprocesamiento podría ser este: 
+
+    test(posproc): EqualityProvince test added for blank vote
+
+    A Test for the method EqualityProvince was added in order to test if there is a "Blank Vote" option
+
+En los [commits de nuestra rama](https://www.google.com "Commits de articuno-postproc") pueden verse más ejemplos de cómo se ha seguido este formato.
+
+En cuanto a la gestión del código a nivel de módulo, optamos por crear una rama principal para este, que haría las veces de rama 'develop' para nuestro módulo llamada 'articuno-postproc'. A dicha se le irán añadiendo los incrementos realizados por los miembros del grupo en sus propias ramas. Para ello, en vez se seguir git flow estrictamente, y crear una rama para cada issue, creamos una rama para cada miembro, ya que, en principio, cada miembro se encargaría únicamente de un incremento funcional. En cada una de esas ramas es dónde se trabajará y el encargado de esa rama hara merge con la rama principal, 'articuno-postproc', cuando haya hecho algún incremento. A la hora de hacer estos merges, se ha decidido que primero se juntará la rama principal en la del miembro y se resolverán ahi los posibles conflictos, de modo que si algo fuera mal, la rama principal no se vería afectada. Además, de esta forma, se pasarían los test automaticos de Travis al subir la rama personal y podría comprobarse que el codigo a añadir es funcional y no contiene errores antes de juntar dichos cambios con la rama conjunta. Una vez resueltos los conflictos, lanzados los test y comprobado que todo funciona, ya sí se pasarían los cambios a la rama principal. 
+
+A la hora de realizar la integración con el resto de módulos, los encargados serán los coordinadores designados por cada módulo. Para la fecha establecida, se irán juntando los cambios de cada módulo en la rama 'develop' a lo largo de una semana. Para evitar conflictos innecesarios, a cada módulo le será asignado un día en el que podrán hacer el merge.
+
+En cuanto a las herramientas usadas para la subida del código han variado según la preferencia personal de cada miembro. En concreto, se han usado GitKraken y Git Bash para Windows, ademas de la propia terminal de Ubuntu.
+
+
 
 ## Gestión de la construcción e integración continua
 
