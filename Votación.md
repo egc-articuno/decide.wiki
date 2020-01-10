@@ -6,22 +6,22 @@
 * Milestone en el que se entrega la documentación: M3
 
 # Miembros del equipo
-* [Álvaro de la Flor Bonilla (alvdebon)](https://github.com/alvar017)
-* [Carmen Fernández Benjumea (carferben)](https://github.com/carferben)
-* [Antonio Sánchez Hipona (antsanhip)](https://github.com/antonihipona)
-* [Antonio Manuel Salvat Pérez (antsalper4)](https://github.com/antoniosp7)
+* [de la Flor Bonilla, Álvaro (alvdebon)](https://github.com/alvar017)
+* [Fernández Benjumea, Carmen (carferben)](https://github.com/carferben)
+* [Sánchez Hipona, Antonio (antsanhip)](https://github.com/antonihipona)
+* [Salvat Pérez, Antonio Manuel (antsalper4)](https://github.com/antoniosp7)
 
 # Documentación del proyecto
 ## Resumen
 **TODO -> 800 PALABRAS**
 
 ### Indicadores del proyecto
-| Miembros del Equipo |Horas|Commits|LoC|Test|Issues| Incremento
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
-|[de la Flor Bonilla, Álvaro](https://github.com/alvar017)| Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
-| Carmen Fernández Benjumea    | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
-| Antonio Sánchez Hipona     | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
-| Antonio Manuel Salvat Pérez     | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
-| Total | horas | Contenido | Contenido |Contenido | Contenido | Contenido |
+Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
+------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
+[de la Flor Bonilla, Álvaro](https://github.com/alvar017) | HH | XX | YY | ZZ | II | Descripción breve 
+[Fernández Benjumea, Carmen](https://github.com/carferben) | HH | XX | YY | ZZ | II | Descripción breve 
+[Sánchez Hipona, Antonio](https://github.com/antonihipona) HH | XX | YY | ZZ | II | Descripción breve 
+[Salvat Pérez, Antonio Manuel](https://github.com/antoniosp7) HH | XX | YY | ZZ | II | Descripción breve 
+**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 ## Integración con otros equipos
