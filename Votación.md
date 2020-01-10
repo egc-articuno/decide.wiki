@@ -29,9 +29,9 @@ Por lo que corresponde a nuestro módulo (votación) el cambio realizado ha cons
 
 **1. Pregunta**
 
-a. Enunciado: ¿Cuál es su equipo favorito?
+> Enunciado: ¿Cuál es su equipo favorito?
 
-b. Descripción: Seleccione su equipo favorito de entre las siguientes opciones.
+> Descripción: Seleccione su equipo favorito de entre las siguientes opciones.
 
 **2. Opciones:**
 
