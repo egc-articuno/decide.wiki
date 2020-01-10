@@ -73,6 +73,11 @@ Posteriormente se crearán cada uno de los partidos políticos, uno a uno. Para 
 
 El usuario tendrá que elegir entre todos los candidatos electos que conforman una votación. Se debe recordar que una votación estará compuesta por más de un partido político. En el ejemplo anterior solo se muestra la representación de un único partido político.
 
+Cabe destacar que el proceso de la realización de la votación en sí es realizado en la vista desarrollada por el submódulo “_Cabina_” con el cual nos hemos integrado a través de un JSON acordado de forma conjunta, así como por el uso del atributo “Código Postal” como será indicado en un apartado posterior.
+
+A su vez, la votación resultante realizada en la vista anteriormente descrita pasa al modulo “**_Almacenamiento_**” el cual, **al no ser escogido por ningún otro subgrupo ha sido modificado por nuestro equipo** en cierta manera para poder **posibilitar la consistencia de los datos generados**. Siendo así un **trabajo extra realizado por nuestra parte** a pesar de no ser requerido en los estatus del proyecto.
+
+
 ### Indicadores del proyecto
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
