@@ -530,9 +530,12 @@ En los [commits de nuestra rama](https://github.com/egc-articuno/decide/commits/
 
 En cuanto a la gestión del código a nivel de módulo, optamos por crear una rama principal para este, que haría las veces de rama 'develop' para nuestro módulo llamada 'articuno-postproc'. A dicha se le irán añadiendo los incrementos realizados por los miembros del grupo en sus propias ramas. Para ello, en vez se seguir git flow estrictamente, y crear una rama para cada issue, creamos una rama para cada miembro, ya que, en principio, cada miembro se encargaría únicamente de un incremento funcional. En cada una de esas ramas es dónde se trabajará y el encargado de esa rama hara merge con la rama principal, 'articuno-postproc', cuando haya hecho algún incremento. A la hora de hacer estos merges, se ha decidido que primero se juntará la rama principal en la del miembro y se resolverán ahi los posibles conflictos, de modo que si algo fuera mal, la rama principal no se vería afectada. Además, de esta forma, se pasarían los test automaticos de Travis al subir la rama personal y podría comprobarse que el codigo a añadir es funcional y no contiene errores antes de juntar dichos cambios con la rama conjunta. Una vez resueltos los conflictos, lanzados los test y comprobado que todo funciona, ya sí se pasarían los cambios a la rama principal. 
 
-A la hora de realizar la integración con el resto de módulos, los encargados serán los coordinadores designados por cada módulo. Para la fecha establecida, se irán juntando los cambios de cada módulo en la rama 'develop' a lo largo de una semana. Para evitar conflictos innecesarios, a cada módulo le será asignado un día en el que podrán hacer el merge.
+A la hora de realizar la integración con el resto de módulos, los encargados serán los coordinadores designados por cada módulo. Para la fecha establecida, se irán juntando los cambios de cada módulo, ya integrados en su rama correspondiente (articuno-'<nombre_del_modulo>'), en la rama 'develop' a lo largo de una semana. Para evitar conflictos innecesarios, a cada módulo le será asignado un día en el que podrán hacer el merge.
+
+Además de la integración con el resto de módulos en 'develop', se ha creado una rama para liberaciones de nuestro módulo de forma independiente, llamada 'postproc-deployment', en la que realizaremos el despliegue a Heroku. Este punto de explica con más detalle en el apartado "Gestión de liberaciones, despliegue y entregas".
 
 En cuanto a las herramientas usadas para la subida del código han variado según la preferencia personal de cada miembro. En concreto, se han usado GitKraken y Git Bash para Windows, ademas de la propia terminal de Ubuntu.
+
 
 
 
