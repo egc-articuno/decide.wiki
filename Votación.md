@@ -26,8 +26,8 @@ En concreto nuestro grupo ha sido el encargado de realizar toda la funcionalidad
 El incremento que ha sido seleccionado en nuestro grupo (nombrado con la designación “Articuno”) es el de “Votaciones para el congreso y la presidencia”. Como anteriormente se ha dicho este incremento ha sido elegido para nuestro grupo al completo, lo cual lleva intrínseco que afecta a los 5 submódulos al completo, por lo que cada uno de ellos se han tenido que adaptar a la normativa de requisitos establecida en los términos que quedan detallados en el correspondiente apartado de la Wiki de la asignatura accesible a través del siguiente [enlace](https://1984.lsi.us.es/wiki-egc/index.php/Pliego_de_condiciones_del_proyecto_19-20).
 
 Por lo que corresponde a nuestro módulo (votación) el cambio realizado ha consistido en evolucionar el tipo de formulación del formulario de preguntas que se establecía hasta el momento. El sistema actual solo permitía la construcción de una única pregunta en la que se permitía construir diversas opciones para responder a la misma pudiendo ser el siguiente ejemplo un reflejo de esta:
-1. Pregunta: 
-X. 1. Enunciado: ¿Cuál es su equipo favorito?
+1. 0. Pregunta: 
+1. 1. Enunciado: ¿Cuál es su equipo favorito?
 1. 1. Descripción: Seleccione su equipo favorito de entre las siguientes opciones.
 2. Opciones:
 2. 1. Opción 1: Real Betis Balompié.
