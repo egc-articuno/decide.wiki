@@ -553,8 +553,8 @@ Nuestro proceso de Integración continua de forma conjunta con el grupo Articuno
 
 Para nuestro caso particular de Articuno-PostProc:
 
-![Builds Postproc](https://ibb.co/J2hmgqT)
-[[https://ibb.co/J2hmgqT]]
+![image](https://ibb.co/J2hmgqT)
+
 3. Todos los commits deben lanzar un trabajo de integración en una máquina de integración.
 
 4. Todo el mundo puede ver lo que está pasando.
