@@ -20,8 +20,8 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [de la Flor Bonilla, Álvaro](https://github.com/alvar017) | HH | XX | YY | ZZ | II | Descripción breve 
 [Fernández Benjumea, Carmen](https://github.com/carferben) | HH | XX | YY | ZZ | II | Descripción breve 
-[Sánchez Hipona, Antonio](https://github.com/antonihipona) HH | XX | YY | ZZ | II | Descripción breve 
-[Salvat Pérez, Antonio Manuel](https://github.com/antoniosp7) HH | XX | YY | ZZ | II | Descripción breve 
+[Sánchez Hipona, Antonio](https://github.com/antonihipona) | HH | XX | YY | ZZ | II | Descripción breve 
+[Salvat Pérez, Antonio Manuel](https://github.com/antoniosp7) | HH | XX | YY | ZZ | II | Descripción breve 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 ## Integración con otros equipos
