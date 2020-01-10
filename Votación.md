@@ -50,6 +50,24 @@ En primer lugar, se ha creado la entidad modelo “_PartyPresidentCandidate_” 
 
 Por otro lado, también ha sido creada la entidad “_PartyCongressCandidate_” en la que se integraran todos aquellos candidatos a ser diputados en el congreso, también pertenecientes al mismo partido en el que el/los anterior/res candidato/s postula su candidatura a la presidencia.
 
+Tras todo lo expresado anteriormente y en contraste con la formulación anterior. El nuevo esquema de pregunta quedaría compuesto de la siguiente manera:
+
+En primer lugar, se creará la votación:
+```plain
+Enunciado: Elecciones 2021
+Descripción: Selecciones a los candidatos electos
+```
+Posteriormente se crearán cada uno de los partidos políticos, uno a uno. Para cada uno de ellos se establecerán dos bloques a completar. Los electos a presidencia y los electos a la candidatura del congreso.
+
+**Candidatos a presidencia**
+> Álvaro de la Flor Bonilla
+> Miguel Toro Bonilla
+
+**Candidatos al congreso**
+> Carmen Fernández Benjumea
+> Antonio Sánchez Hipona
+> Antonio Manuel Salvat Pérez
+
 ### Indicadores del proyecto
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
