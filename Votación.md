@@ -27,8 +27,8 @@ El incremento que ha sido seleccionado en nuestro grupo (nombrado con la designa
 
 Por lo que corresponde a nuestro módulo (votación) el cambio realizado ha consistido en evolucionar el tipo de formulación del formulario de preguntas que se establecía hasta el momento. El sistema actual solo permitía la construcción de una única pregunta en la que se permitía construir diversas opciones para responder a la misma pudiendo ser el siguiente ejemplo un reflejo de esta:
 1. Pregunta: 
- 1. Enunciado: ¿Cuál es su equipo favorito?
-1. 2. Descripción: Seleccione su equipo favorito de entre las siguientes opciones.
+* Enunciado: ¿Cuál es su equipo favorito?
+* Descripción: Seleccione su equipo favorito de entre las siguientes opciones.
 2. Opciones:
 2. 1. Opción 1: Real Betis Balompié.
 2. 2. Opción 2: Sevilla Futbol Club.
