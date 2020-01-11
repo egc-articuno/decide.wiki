@@ -121,8 +121,16 @@ Céntrese en los aspectos particulares de su proyecto en concreto:
 En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla. 
 
 ### Gestión del código fuente
-_**TODO: 1500 PALABRAS**_
+Para gestionar el código fuente de nuestro proyecto, se llegó a un acuerdo entre todos los módulos que aceptaron integrarse. Por ejemplo, se estipulo un posible formato a la hora de hacer los commits:
 
+    <type>(<module>): <subject>
+    
+    <body>
+
+    <footer>
+
+
+=====================
 se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
 * _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
