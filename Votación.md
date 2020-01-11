@@ -206,7 +206,7 @@ Hora: 17:30
 
 Lugar: Escuela Técnica Superior de Ingeniería Informática
 
-Puntos de día y acuerdos:
+Puntos del día y acuerdos:
 - Días de integración
 - Formato de los commits
 
@@ -223,7 +223,7 @@ Hora: 11:30
 
 Lugar: Escuela Técnica Superior de Ingeniería Informática
 
-Puntos de día y acuerdos:
+Puntos del día y acuerdos:
 - Decidir los roles de cada uno de los miembros de equipo.
 - Investigación conjunta del módulo.
 - Comprobar que todos los miembros del equipo son capaces de desplegar decide.
