@@ -10,7 +10,7 @@
 * [Negrón Fernández, Daniel](https://github.com/daniarcaa)
 * [Hernández Domínguez, Jesus](https://github.com/jesushd103)
 * [Pan Collantes, Rubén](https://github.com/rubendpan)
-* [Gonzalez Gonzalez, Jose Miguel](https://github.com/josgongon9)
+* [González González, José Miguel](https://github.com/josgongon9)
 * [Hermoso Núñez, Roberto](https://github.com/RobertoHermoso)
 
 ## Enlaces de interes
@@ -220,9 +220,9 @@
 
 [Ordoño Caro, Martín]:<https://github.com/MartinOrdonoCaro>
 [Negrón Fernández, Daniel]:<https://github.com/daniarcaa>
-[Hernández Domínguez, Jesus]:<https://github.com/jesushd103>
+[Hernández Domínguez, Jesús]:<https://github.com/jesushd103>
 [Pan Collantes, Rubén]:<https://github.com/rubendpan>
-[Gonzalez Gonzalez, Jose Miguel]:<https://github.com/josgongon9>
+[González González, José Miguel]:<https://github.com/josgongon9>
 [Hermoso Núñez, Roberto]:<https://github.com/RobertoHermoso>
 
 ### Integración con otros equipos<a name="id5"></a>
