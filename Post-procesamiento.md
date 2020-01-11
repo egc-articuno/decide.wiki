@@ -43,9 +43,9 @@
 
 # Diario del equipo<a name="id1"></a>
 * Total de reuniones: TR
-* Total de reuniones presenciales: TRP
+* Total de reuniones presenciales: 9
 * Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
+* Total de tiempo empleado en reuniones presenciales: 20
 * Total de tiempo empleado en reuniones virtuales: TTRP
 
 ## Actas de reuniones importantes<a name="id2"></a>
