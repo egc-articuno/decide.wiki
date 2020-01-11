@@ -12,6 +12,17 @@
 * [Salvat Pérez, Antonio Manuel (antsalper4)](https://github.com/antoniosp7)
 
 # Índice
+1. [Resumen ejecutivo](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#resumen-ejecutivo)
+2. [Indicadores del proyecto](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#indicadores-del-proyecto)
+3. [Integración con otros equipos](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#integraci%C3%B3n-con-otros-equipos)
+4. [Descripción del sistema](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#descripci%C3%B3n-del-sistema)
+5. [Visión global del proceso de desarrollo](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#visi%C3%B3n-global-del-proceso-de-desarrollo)
+6. [Entorno de desarrollo](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#entorno-de-desarrollo)
+7. [Gestión de incidencias](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#gesti%C3%B3n-de-incidencias)
+8. [Gestión del código fuente](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#gesti%C3%B3n-del-c%C3%B3digo-fuente)
+9. [Gestión de la construcción e integración continua](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua)
+10. [Gestión de liberaciones, despliegue y entregas](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#gesti%C3%B3n-de-liberaciones-despliegue-y-entregas)
+11. [Actas de reunión](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#actas-de-reuni%C3%B3n)
 
 # Documentación del proyecto
 ## Resumen ejecutivo
