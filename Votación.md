@@ -11,10 +11,6 @@
 * [Sánchez Hipona, Antonio (antsanhip)](https://github.com/antonihipona)
 * [Salvat Pérez, Antonio Manuel (antsalper4)](https://github.com/antoniosp7)
 
-# Actas de reunión
-## Actas de reunión de todos los módulos
-## Actas de reunión del módulo de votación
-
 # Documentación del proyecto
 ## Resumen ejecutivo
 
@@ -196,3 +192,15 @@ se presentará un ejercicio con una propuesta concreta de cambio en la que a par
 
 ### Conclusiones y trabajo futuro
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+
+# Actas de reunión
+## Actas de reunión de todos los módulos
+**ACTA 14-10-2019**
+
+Asistentes:
+- de la flor Bonilla, Álvaro
+
+Hora: 17:30
+Lugar: Escuela Técnica Superior de Ingeniería Informática 
+
+## Actas de reunión del módulo de votación
