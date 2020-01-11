@@ -329,10 +329,94 @@ Finalmente se comprobará que todo funciona, tanto localmente como de forma desp
 En cuanto a los test de calidad de código debería ser revisado desde su ejecución y *pusheo* en la diversas ramas principales de los distintos submódulos.
 
 ### Entorno de desarrollo
-_**TODO: 800 PALABRAS**_
 
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+Nuestro entorno de desarrollo se ha basado en el uso de un entorno virtual en el cual hemos instalado todos los requisitos previos para el funcionamiento del proyecto.
 
+Para comenzar necesitaremos la instalación de Python que es el lenguaje de programación en el cual se basa nuestra aplicación y a través de este lenguaje crearemos el entorno virtual.
+
+    python3 -m venv yourvirtualenvironmentname
+
+Ya estaría creado por lo que procedemos a activar dicho entorno. Para ello nos situamos dentro del entorno virtual creado y lanzamos:
+
+    source bin/activate
+
+Tras esto ya tendremos nuestro entorno virtual activado. Ahora procederemos a instalar los requisitos necesarios del proyecto, para ello se ha creado un documento txt llamado "requirements.txt" con todos ellos con sus respectivas versiones, para poder instalarlos necesitaremos usar el pip por lo que lo instalaremos con el siguiente comando:
+
+    apt-install python3-pip
+
+Ahora podremos proceder a instalar los requisitos, para ello iremos al directorio donde se encuenta el archivo mencionado anteriormente dentro de decide y lanzaremos el siguiente comando:
+
+    pip install -r requirements.txt
+
+Dentro de este documento se encontrarían los requisitos tecnológicos del proyecto con sus respectivas versiones como dije antes,dicho requisitos serian estos.
+
+- Django==2.0
+- pycryptodome==3.6.6
+- djangorestframework==3.7.7
+- django-cors-headers==2.1.0
+- requests==2.18.4
+- django-filter==1.1.0
+- psycopg2==2.7.4
+- django-rest-swagger==2.2.0
+- coverage==4.5.2
+- django-nose==1.4.6
+- jsonnet==0.12.1
+
+Estos serían los requisitos necesarios para nuestro módulo pero también son necesarios más para la integración con otros módulos, los cuales serían: 
+
+- pgeocode
+- BeautifulSoup4
+
+Tras esto nos quedaría crear la base datos y un superusuario, para la base de datos la crearíamos según nuestro localsettings, en el que tanto el usuario como la base de datos se llama decide como a su vez la contraseña,las credenciales del superusuario serían admin/administrator.
+Lanzaríamos estos comandos:
+
+    sudo su - postgres
+    psql -c "create user decide with password 'decide'"
+    psql -c "create database decide owner decide"
+    psql -c "ALTER ROLE decide CREATEDB"
+    psql -c "ALTER USER decide CREATEDB"
+    exit
+
+Ya estaría la base de datos, ahora para crear el usuario nos iríamos a la carpeta donde se encuentra el archivo manage.py y ejecutaríamos:
+
+    python3 manage.py createsuperuser
+
+Ya solo quedaría realizar las migrations, para ello realizamos:
+
+    python3 manage.py makemigrations
+    python3 manage.py migrate
+
+Ya tendríamos tanto los requisitos como la base de datos lista por lo que ya podríamos lanzar nuestra aplicación con:
+
+        python3 manage.py runserver
+
+Aunque con esto y con un simple editor de texto ya podríamos trabajar los miembros del equipo decidimos el uso de entornos de trabajo, todos los miembros usamos Visual Studio Code como entorno debido a su gran flexibilidad y cantidad de plugins.
+
+Para ello nos bastó con instalarlo y una vez hecho instalar los plugins de python y django, a su vez el miembro del equipo Antonio Manuel Salvat Pérez preparó un launch.json para poder hacer uso de la herramienta debug de este programa, dicho json sería este:
+
+    {
+        // Use IntelliSense to learn about possible attributes.
+        // Hover to view descriptions of existing attributes.
+        // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+        "version": "0.2.0",
+        "configurations": [
+            {
+                "name": "Python: Django",
+                "type": "python",
+                "request": "launch",
+                "pythonPath": "/home/antonio/Documentos/EGC/decidevenv/bin/python3",
+                "program": "${workspaceFolder}/decide/manage.py",
+                "args": [
+                    "runserver",
+                    "--noreload"
+                ],
+                "django": true
+            }
+        ]
+    }
+
+Como podemos ver las rutas de este archivo dependerían del equipo en el que se ejecutase por lo que habría que modificarlas.
+ 
 ### Gestión de incidencias
 _**TODO: 1500 PALABRAS**_
 
