@@ -11,6 +11,8 @@
 * [Sánchez Hipona, Antonio (antsanhip)](https://github.com/antonihipona)
 * [Salvat Pérez, Antonio Manuel (antsalper4)](https://github.com/antoniosp7)
 
+# Índice
+
 # Documentación del proyecto
 ## Resumen ejecutivo
 
@@ -106,8 +108,8 @@ Los cambios implementados en el desarrollo del proyecto son:
    - Modificar la entidad "Question" por "Voting"
    - Modificar la entidad "QuestionOption" por "PoliticalParty".
    - Añadir las entidades “PartyPresidentCandidate” y “PartyCongressCandidate”.
-   - Añadir obpción de voto en blanco.
-    - Modificar el método get_Votes() para mantener la consistencia de los nuevos datos.
+   - Añadir opción de voto en blanco.
+   - Modificar el método get_Votes() para mantener la consistencia de los nuevos datos.
 - Incrementar automáticamente el número de candidato en lugar de insertarlo manualmente. 
 - Validar el código postal
 - En un patido político debe haber como mínimo dos candidatos y como máximo 350 candidatos.
@@ -118,7 +120,18 @@ Los cambios implementados en el desarrollo del proyecto son:
 - Modificar todos los test del módulo de almacenamiento.
 - Realizar test con selenium
 
-El primer cambio que tuvimos que realizar en el proyecto fue modificar por completo el modelo del módulo de votación. Sustituimos la entidad "Question" y "QuestionOption" por "Voting" y "PoliticalParty" respectivamente. Esta última estaba compuesta por dos entidades denominadas “PartyPresidentCandidate” en la que se agrupan todos los candidatos propuesto para la presidencia de ese partido político y por la entidad “PartyCongressCandidate” en la que se agrupan todos los candidatos propuesto para el congreso. En ambas entidades se almacena el nombre del candidato, género y código postal, además del partido al que pertenece. 
+El primer cambio que tuvimos que realizar en el proyecto fue modificar por completo el modelo del módulo de votación. Sustituimos la entidad "Question" y "QuestionOption" por "Voting" y "PoliticalParty" respectivamente. Esta última estaba compuesta por dos entidades denominadas “PartyPresidentCandidate” en la que se agrupan todos los candidatos propuesto para la presidencia de ese partido político y por la entidad “PartyCongressCandidate” en la que se agrupan todos los candidatos propuesto para el congreso. En ambas entidades se almacena el nombre del candidato, género y código postal, además del partido al que pertenece. Por otro lado, también se modifico el método get_Votes() para mantener la consistencia de los nuevos datos y así no tener que tocar el módulo de mixnet, el cual no tenía ningún grupo.
+
+      def get_votes(self, token=''):
+        # gettings votes from store
+        votes = mods.get('store', params={'voting_id': self.id}, HTTP_AUTHORIZATION='Token ' + token)
+        # anon votes
+        print(votes)
+        res = []
+        for vote in votes:
+            for cipher in vote["ciphers"]:
+                res.append([cipher["a"], cipher["b"]])
+        return res
 
 Una vez modificado se creo una issue mencionando al módulo afectado, en este caso [post-procesado](https://github.com/orgs/egc-articuno/teams/postprocesado) y [cabina](https://github.com/orgs/egc-articuno/teams/booth). En estos enlaces se podrá acceder a dichas issues y ver el Json propuesto respectivamente, [issue post-procesado](https://github.com/egc-articuno/decide/issues/22) y [issue cabina](https://github.com/egc-articuno/decide/issues/21).
 
@@ -193,9 +206,7 @@ Además de estas restricciones, se elimino la opción se insertar manualmente el
 
 Como bien se a especifico antes al modificar el modelo de este módulo hemos tenido que modificar también el de almacenamiento debido a que ningun grupo se había echo cargo de él. Por un lado, modificamos el modelo para que dejase seleccionar varias opciones al votar, pues el modelo anterior solo dejaba marcar una y por otro lado, modificamos los archivos “views.py” y “serializers.py” para que dejase guardar y/o modificar un voto. Al tener que modificar ambos módulos (votación y almacenamiento) se han tenido que rehacer los test de ambos para posibilitar así la integración continua mediante el uso de “Travis” a partir de la comprobación de tests.
 
-=============================
-
-se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
+Por último, se han realizado pruebas de vistas mediante la extensión de selenium. Dichos test se encuestran dentro del módulo de votición en la carpeta de [selenium_test](https://github.com/egc-articuno/decide/tree/voting/decide/voting/selenium_test).
 
 ### Visión global del proceso de desarrollo
 
