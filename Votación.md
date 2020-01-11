@@ -222,7 +222,37 @@ Una vez envíados los Json a los módulos especificados se comenzarón a añadir
                 msg = 'The number of women candidates and the number of men candidates must be at least a 40% of the total candidates. Women: {}%, Men:{}%'.format(women_balance*100, men_balance*100)
                 self.message_user(request, msg, messages.WARNING)
 
-Además de estas restricciones, se elimino la opción se insertar manualmente el número del candidato al crear un partido político, pues si se le asignaba a dos candidatos el mismo número creaba conflicto a la hora de votar. Cada canditato insertado en el partido político debe tener un número diferente para evitar este error del proyecto inicial.
+Además de estas restricciones, se elimino la opción se insertar manualmente el número del candidato al crear un partido político, pues si se le asignaba a dos candidatos el mismo número creaba conflicto a la hora de votar. Cada canditato insertado en el partido político debe tener un número diferente para evitar este error del proyecto inicial. Para ello se implemento el siguiente código a la hora de guardar a un candidato.
+
+      def save(self):
+        if not self.number:
+            number = 1
+            president = PartyPresidentCandidate.objects.filter().order_by('-number')
+            candidate = PartyCongressCandidate.objects.filter().order_by('-number')
+
+            if len(president) > 0 and len(candidate) == 0:
+                presidentBiggerNumber = president[0]
+                number = presidentBiggerNumber.number
+           
+            elif len(candidate) > 0 and len(president) == 0:
+                candidateBiggerNumber = candidate[0]
+                number = candidateBiggerNumber.number
+            
+            elif len(candidate) > 0 and len(president) > 0:
+                candidateBiggerNumber = candidate[0]
+                presidentBiggerNumber = president[0]
+                numberCandidate = candidateBiggerNumber.number
+                numberPresident = presidentBiggerNumber.number
+                bigger = numberPresident > numberCandidate
+                if bigger:
+                    number = numberPresident
+                else:
+                    number = numberCandidate
+            else :
+                number = number
+       
+            self.number = number + 1
+        return super().save()
 
 Como bien se a especifico antes al modificar el modelo de este módulo hemos tenido que modificar también el de almacenamiento debido a que ningun grupo se había echo cargo de él. Por un lado, modificamos el modelo para que dejase seleccionar varias opciones al votar, pues el modelo anterior solo dejaba marcar una y por otro lado, modificamos los archivos “views.py” y “serializers.py” para que dejase guardar y/o modificar un voto. Al tener que modificar ambos módulos (votación y almacenamiento) se han tenido que rehacer los test de ambos para posibilitar así la integración continua mediante el uso de “Travis” a partir de la comprobación de tests.
 
