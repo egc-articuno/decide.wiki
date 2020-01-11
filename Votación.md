@@ -198,7 +198,7 @@ se enunciarán algunas conclusiones y se presentará un apartado sobre las mejor
 **ACTA 14-10-2019**
 
 Asistentes:
-- de la flor Bonilla, Álvaro (Coordinador-Votación)
+- de la flor Bonilla, Álvaro (Votación)
 - Salvat Pérez, Antonio Manuel (Votación)
 - 
 
@@ -211,3 +211,20 @@ Puntos de día y acuerdos:
 - Formato de los commits
 
 ## Actas de reunión del módulo de votación
+**ACTA 18-10-2019**
+
+Asistentes:
+- de la flor Bonilla, Álvaro
+- Fernández Benjumea, Carmen
+- Salvat Pérez, Antonio Manuel
+- Sánchez Hipona, Antonio
+
+Hora: 11:30
+
+Lugar: Escuela Técnica Superior de Ingeniería Informática
+
+Puntos de día y acuerdos:
+- Decidir los roles de cada uno de los miembros de equipo.
+- Investigación conjunta del módulo.
+- Comprobar que todos los miembros del equipo son capaces de desplegar decide.
+- Primeras propuestas de mejoras del proyecto.
