@@ -14,9 +14,11 @@
 * [Hermoso Núñez, Roberto](https://github.com/RobertoHermoso)
 
 ## Enlaces de interes
-* Repositorio de código
+* [Repositorio de código](https://github.com/egc-articuno/decide/tree/articuno-postproc)
 * Sistema desplegado
 * Otros enlaces de interes...
+
+[Repositorio de código]:<https://github.com/egc-articuno/decide/tree/articuno-postproc>
 
 # Diario del equipo
 * Total de reuniones: TR
