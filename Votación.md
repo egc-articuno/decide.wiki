@@ -279,4 +279,37 @@ Puntos del día y acuerdos:
 - Acordar un día para realizar el segundo seguimiento del proyecto.
 
 
+**ACTA 07-01-2020**
+
+Asistentes:
+- de la flor Bonilla, Álvaro
+- Fernández Benjumea, Carmen
+- Salvat Pérez, Antonio Manuel
+- Sánchez Hipona, Antonio
+
+Hora: 10:30
+
+Lugar: Escuela Técnica Superior de Ingeniería Informática
+
+Puntos del día y acuerdos:
+- Examinar el estado en el que se encuentra el projecto.
+- Solventar dudas encontradas.
+
+**ACTA 11-01-2020**
+
+Asistentes:
+- de la flor Bonilla, Álvaro
+- Fernández Benjumea, Carmen
+- Salvat Pérez, Antonio Manuel
+- Sánchez Hipona, Antonio
+
+Hora: 16:30
+
+Lugar: No presencial - Discord
+
+Puntos del día y acuerdos:
+- Realizar reparto de la documentación.
+- Testear la rama develop después de la integración
+
+
 
