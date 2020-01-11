@@ -11,6 +11,10 @@
 * [Sánchez Hipona, Antonio (antsanhip)](https://github.com/antonihipona)
 * [Salvat Pérez, Antonio Manuel (antsalper4)](https://github.com/antoniosp7)
 
+# Enlaces de interés:
+* [Repositorio del código](https://github.com/egc-articuno/decide)
+* [sistema desplegado]()
+
 # Índice
 1. [Resumen ejecutivo](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#resumen-ejecutivo)
 2. [Indicadores del proyecto](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#indicadores-del-proyecto)
