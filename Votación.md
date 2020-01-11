@@ -201,6 +201,8 @@ Asistentes:
 - de la flor Bonilla, Álvaro
 
 Hora: 17:30
-Lugar: Escuela Técnica Superior de Ingeniería Informática 
+Lugar: Escuela Técnica Superior de Ingeniería Informática
+Puntos de día:
+Acuerdos:
 
 ## Actas de reunión del módulo de votación
