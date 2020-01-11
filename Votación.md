@@ -11,6 +11,10 @@
 * [Sánchez Hipona, Antonio (antsanhip)](https://github.com/antonihipona)
 * [Salvat Pérez, Antonio Manuel (antsalper4)](https://github.com/antoniosp7)
 
+# Actas de reunión
+## Actas de reunión de todos los módulos
+## Actas de reunión del módulo de votación
+
 # Documentación del proyecto
 ## Resumen ejecutivo
 
