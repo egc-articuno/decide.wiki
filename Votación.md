@@ -225,6 +225,25 @@ Lugar: Escuela Técnica Superior de Ingeniería Informática
 
 Puntos del día y acuerdos:
 - Decidir los roles de cada uno de los miembros de equipo.
-- Investigación conjunta del módulo.
+- Acordar como trabajaremos internamente en el equipo.
 - Comprobar que todos los miembros del equipo son capaces de desplegar decide.
 - Primeras propuestas de mejoras del proyecto.
+
+**ACTA 04-11-2019**
+
+Asistentes:
+- de la flor Bonilla, Álvaro
+- Fernández Benjumea, Carmen
+- Salvat Pérez, Antonio Manuel
+- Sánchez Hipona, Antonio
+
+Hora: 17:00
+
+Lugar: Escuela Técnica Superior de Ingeniería Informática
+
+Puntos del día y acuerdos:
+- Propuestas de mejoras del projecto definitivas.
+- Investigación conjunta del código fuente del módulo de votación.
+
+
+
