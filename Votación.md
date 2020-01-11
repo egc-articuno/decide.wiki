@@ -72,6 +72,8 @@ El usuario tendrá que elegir entre todos los candidatos electos que conforman u
 
 Cabe destacar que el proceso de la realización de la votación en sí es realizado en la vista desarrollada por el submódulo “_Cabina_” con el cual nos hemos integrado a través de un JSON acordado de forma conjunta, así como por el uso del atributo “Código Postal” como será indicado en un apartado posterior.
 
+De igual forma también ha sido desarrollado un JSON específicamente desarrollado para el submódulo "_Post-Procesado_" siguiendo los mismos estándares que en el anterior caso y repitiendo el atributo compartido "Código Postal".
+
 A su vez, la votación resultante realizada en la vista anteriormente descrita pasa al modulo “**_Almacenamiento_**” el cual, **al no ser escogido por ningún otro subgrupo ha sido modificado por nuestro equipo** en cierta manera para poder **posibilitar la consistencia de los datos generados**. Siendo así un **trabajo extra realizado por nuestra parte** a pesar de no ser requerido en los estatus del proyecto.
 
 Por otro lado han sido reformulado todos y cada uno de los test que formaban parte del proyecto tanto del submodulo “_Votación_”, por razones obvias, como del submódulo “_Almacenamiento_” (todo ello por parte exclusiva de nuestro grupo) para posibilitar así la integración continua mediante el uso de “_Travis_” a partir de la comprobación de tests.
