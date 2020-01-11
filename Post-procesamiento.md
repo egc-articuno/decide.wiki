@@ -372,6 +372,35 @@ Es un método bastante simple en el cual dependiendo del género del votante, se
 
         return Response(out)
 ```
+### Método de voter_weight_age
+El algoritmo voter_weight_age está encargado de recibir los votos del json en un rango de edad (18to27, 28to37, 38to47, 48to57, 58to67, 68to77, 78to87, 88to97) de modo que agrupa a los votantes entre distintos rangos de edad, y a cada rango le asigna un peso de modo que el resultado sea una ponderación de los votos con un peso de edad a partir del dato original.
+```python
+
+def voter_weight_age(self, options):
+        out = [] # JSON esperado en la salida
+        result = 0 # Acumulador donde se guardará el recuento de los votos tras la ponderación por edad
+        i = 1
+        for opt in options:
+            votesAges = opt['ageRange']
+            for a in votesAges:
+                if votesAges.get(a)<0 or len(votesAges)<8:
+                        print("An exception occurred in the expected data in the voter_weight_age method")
+                        out.append({'error': 'An exception occurred in the expected data in the voter_weight_age method'})
+                        return Response(out)
+                else:
+                    result += i * votesAges.get(a)
+                    i = i + 1
+            i = 1
+            out.append({**opt, 'postproc': result})
+            result = 0
+
+        return Response(out)
+
+
+
+
+```
+
 ### Método de Ley de Hondt
 Este método es un algoritmo aislado del proyecto de Decide. Dicho método aplica la Ley de Hondt que es un sistema electoral de cálculo proporcional que divide el número de votos emitidos para cada partido entre el número de cargos electos con los que cuenta cada circunscripción. El método es el siguiente:
 ```python
