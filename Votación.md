@@ -216,12 +216,58 @@ se explicarán los procesos, técnicas y herramientas para la gestión del códi
 * _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
 
 ### Gestión de la construcción e integración continua
-_**TODO: 1500 PALABRAS**_
+El proceso de construcción e integración continua ha sido realizado en dos repositorios diferentes, el propio de la aplicación junto al resto de módulos y el que se ha mencionado anteriormente del equipo en si.
 
-Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Proceso de integración continua que usa
-* Herramientas que está usando para dar soporte a ese proceso
-* Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto. 
+#### Pruebas
+Las pruebas que se realizan de forma automática se ejecutan en [Travis CI](https://travis-ci.org/images/logos/TravisCI-Mascot-1.png) <img src="https://travis-ci.org/images/logos/TravisCI-Mascot-1.png" width="20">. Travis se integra a la perfección con [GitHub](https://github.com/)<img src="https://github.com/favicon.ico" width="20"> y con [Codacy](https://www.codacy.com/)
+
+##### egc-articuno/decide
+En este caso se utiliza Travis.
+
+En este repositorio se ha aplicado la ejecución automática de pruebas pero no se ha realizado integración con Codacy en ramas distintas a master.
+
+Cuando un push falla se envia un correo advirtiendo al equipo responsable de dicho push.
+
+Los datos que se incluyen en la cabecera del archivo README.md no son representativos de nuestra rama, por lo que surgió la necesidad de configurar la construcción e integración de la aplicación en otro repositorio.
+
+##### egc-articuno-voting/decide
+En este caso se utilizan Travis y Codacy.
+
+Este repositorio se ha configurado para que cuando se realize un push a la rama master se ejecuten las pruebas en Travis y actualize en el archivo README.md el estado de la build, la calidad del código y la cobertura de código de la aplicación. 
+
+El repositorio hace uso de Codacy para revisar distintas métricas sobre la aplicación, que nos dan la información necesaria para ver si se están consiguiendo los objetivos de calidad de la aplicación.
+
+##### Indicadores de calidad
+La comprobación de los indicadores de calidad se hace con la ayuda de Codacy. Este es otro de los motivos por los que decidimos realizar otro repositorio.
+
+Las distintas métricas se pueden comprobar en [nuestro panel de codacy](https://app.codacy.com/gh/egc-articuno-voting/decide/dashboard).
+
+###### Cobertura de tests mayor al 65%
+La cobertura del proyecto original era del 86%. 
+
+Decidimos entre todos los módulos que la cobertura final del proyecto debía ser mayor al 65%. Aunque este valor puede parecer bajo, se eligió basándonos en la falta de experiencia de los integrantes ya que nunca habíamos trabajado de forma conjunta con otros módulos.
+
+Aun así, se puede comprobar que la cobertura ha sido mucho mayor en [nuestro repositorio](https://github.com/egc-articuno-voting/decide).
+
+###### Complejidad ciclomática menor al 8%
+El porcentaje de complejidad de los archivos original era del 1%.
+
+Esta valor se estableció en un 8% debido a que nunca habíamos trabajado en un proyecto heredando código y no sabíamos con certeza si podíamos entenderlo y hacer uso de sus métodos y funciones.
+
+Este porcentaje a aumentado un poco, pero no mucho, y se mantiene dentro de lo establecido.
+
+###### Código duplicado menor al 15%
+El porcentaje original de código duplicado era 7%.
+
+Establecimos un 15% por motivos de integración. Este porcentaje ha aumentado un poco con respecto al original, pero se mantiene por debajo de lo establecido.
+
+###### Código no usado menor al 5%
+El porcentaje de código no usado original era un 0%.
+
+Pensamos que este porcentaje aumentaría debido principalmente a la integración de los distintos módulos, pero al parecer se ha mantenido igual.
+
+###### 100% de las pruebas pasadas
+Este requisito es indispensable, ya que es el que nos dice si la aplicación funciona como se espera o no.
 
 ### Gestión de liberaciones, despliegue y entregas
 _**TODO: 1500 PALABRAS**_
