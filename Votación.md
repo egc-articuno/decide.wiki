@@ -198,16 +198,16 @@ se enunciarán algunas conclusiones y se presentará un apartado sobre las mejor
 **ACTA 14-10-2019**
 
 Asistentes:
-- de la flor Bonilla, Álvaro (Votación)
+- de la flor Bonilla, Álvaro (Coordinador-Votación)
 - Salvat Pérez, Antonio Manuel (Votación)
+- 
 
 Hora: 17:30
 
 Lugar: Escuela Técnica Superior de Ingeniería Informática
 
-Puntos de día:
+Puntos de día y acuerdos:
 - Días de integración
 - Formato de los commits
-
 
 ## Actas de reunión del módulo de votación
