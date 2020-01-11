@@ -374,7 +374,7 @@ Es un método bastante simple en el cual dependiendo del género del votante, se
 
         return Response(out)
 ```
-### Método de voter_weight_age
+### Método de Voter Weight age
 El algoritmo voter_weight_age está encargado de recibir los votos del json en un rango de edad (18to27, 28to37, 38to47, 48to57, 58to67, 68to77, 78to87, 88to97) de modo que agrupa a los votantes entre distintos rangos de edad, y a cada rango le asigna un peso de modo que el resultado sea una ponderación de los votos con un peso de edad a partir del dato original.
 ```python
 
