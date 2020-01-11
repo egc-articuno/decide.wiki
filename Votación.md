@@ -147,7 +147,10 @@ Esto se explica con mayor detalle en el [README](https://github.com/egc-articuno
 
 En la rama principal de nuestro módulo, denominada [voting](https://github.com/egc-articuno/decide/commits/voting) se pueden ver más ejemplos de como se ha seguido el formato de los commits.
 
+En cuando a la gestión de código a nivel del proyecto general se decidió hacer uso de git-flow. Por ello se creo la rama develop, donde se realizarían todas las integraciones con cada uno de los módulos del proyecto antes de pasarse a la rama master. En esta rama solo podrá haber código que este listo para estar en producción.
+
 =====================
+
 se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
 * _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
