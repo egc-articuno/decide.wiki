@@ -130,8 +130,7 @@ En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que
 ### Gestión del código fuente
 La gestión del código fuente de este proyecto, se divide en dos. Pues hay partes que han sido acordadas por todos los módulos que aceptaron integrarse y partes que se dejaron a elección de cada módulo para que ellos se organizaran internamente su trabajo.
 
-Uno de los acuerdos que se aceptaron para todos los módulos fue hacer uso de git-flow. Por ello se tuvo que crear la rama develop, donde se debía realizar todas las integraciones con cada uno de los módulos del proyecto antes de pasar el código a la rama master. En esta rama solo pode haber código que esté listo para estar en producción por lo que se decidió bloquearla para que solo los coordinadores de cada módulo pudieran modificarla. Por otro lado, los encargados de realizar la integración de cada módulo en la rama develop son los coordinadores de cada grupo.
-Por otro lado, también se estipulo un formato a seguir para realizar los commits:
+Uno de los acuerdos que se aceptaron para todos los módulos fue hacer uso de git-flow. Por ello se tuvo que crear la rama develop, donde se debía realizar todas las integraciones con cada uno de los módulos del proyecto antes de pasar el código a la rama master. En esta rama solo pode haber código que esté listo para estar en producción por lo que se decidió bloquearla para que solo los coordinadores de cada módulo pudieran modificarla. Los encargados de realizar la integración de cada módulo en la rama develop son los coordinadores de cada grupo. Por otro lado, también se estipulo un formato a seguir para realizar los commits:
 
     <type>(<module>): <subject>
     
