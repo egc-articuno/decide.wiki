@@ -454,6 +454,21 @@ se enunciarán algunas conclusiones y se presentará un apartado sobre las mejor
   - Días de integración
   - Formato de los commits
 
+**ACTA 2019-02**
+
+- Asistentes:
+  - Fernández Benjumea, Carmen (Votación)
+
+
+
+- Hora: 17:30
+
+- Lugar: Escuela Técnica Superior de Ingeniería Informática
+
+- Puntos del día y acuerdos:
+  - Días de integración
+  - Formato de los commits
+
 ## Actas de reunión del módulo de votación
 **ACTA 2019-03**
 
@@ -468,10 +483,10 @@ se enunciarán algunas conclusiones y se presentará un apartado sobre las mejor
 - Lugar: Escuela Técnica Superior de Ingeniería Informática
 
 - Puntos del día y acuerdos:
-  - Decidir los roles de cada uno de los miembros de equipo.
-  - Acordar como trabajaremos internamente en el equipo.
   - Comprobar que todos los miembros del equipo son capaces de desplegar decide.
-  - Primeras propuestas de mejoras del proyecto.
+  - Acuerdo 2019-10-18: Roles de cada uno de los miembros de equipo.
+  - Acuerdo 2019-10-18: Como trabajaremos internamente en el equipo.
+  - Acuerdo 2019-10-18: Primeras propuestas de mejoras del proyecto.
 
 **ACTA 2019-04**
 
@@ -486,8 +501,8 @@ se enunciarán algunas conclusiones y se presentará un apartado sobre las mejor
 - Lugar: Escuela Técnica Superior de Ingeniería Informática
 
 - Puntos del día y acuerdos:
-  - Propuestas de mejoras del projecto definitivas.
   - Investigación conjunta del código fuente del módulo de votación.
+  - Acuerdo 2019-11-04: Propuestas de mejoras del projecto definitivas.
 
 **ACTA 2019-05**
 
@@ -502,10 +517,10 @@ se enunciarán algunas conclusiones y se presentará un apartado sobre las mejor
 - Lugar: Escuela Técnica Superior de Ingeniería Informática
 
 - Puntos del día y acuerdos:
-  - Reparto de issues.
-  - Acordar un día para realizar un seguimiento del proyecto.
+  - Acuerdo 2019-11-26: Reparto de issues.
+  - Acuerdo 2019-11-26: Día para realizar un seguimiento del proyecto.
 
-**ACTA 2019-06**
+**ACTA 2020-06**
 
 - Asistentes:
   - de la flor Bonilla, Álvaro
@@ -520,10 +535,9 @@ se enunciarán algunas conclusiones y se presentará un apartado sobre las mejor
 - Puntos del día y acuerdos:
   - Solventar dudas encontradas.
   - Examinar el estado en el que se encuentra el projecto.
-  - Acordar un día para realizar el segundo seguimiento del proyecto.
+  - Acuerdo 2019-12-21: Día para realizar el segundo seguimiento del proyecto.
 
-
-**ACTA 2019-07**
+**ACTA 2020-07**
 
 - Asistentes:
   - de la flor Bonilla, Álvaro
@@ -539,7 +553,7 @@ se enunciarán algunas conclusiones y se presentará un apartado sobre las mejor
   - Examinar el estado en el que se encuentra el projecto.
   - Solventar dudas encontradas.
 
-**ACTA 2019-08**
+**ACTA 2020-08**
 
 - Asistentes:
   - de la flor Bonilla, Álvaro
@@ -552,7 +566,7 @@ se enunciarán algunas conclusiones y se presentará un apartado sobre las mejor
 - Lugar: No presencial - Discord
 
 - Puntos del día y acuerdos:
-  - Realizar reparto de la documentación.
+  - Acuerdo 2020-01-08: Reparto de la documentación.
   - Testear la rama develop después de la integración
 
 
