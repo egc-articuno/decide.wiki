@@ -259,7 +259,7 @@ Lugar: Escuela Técnica Superior de Ingeniería Informática
 
 Puntos del día y acuerdos:
 - Reparto de issues.
-- Acordar día para realizar un seguimiento del proyecto.
+- Acordar un día para realizar un seguimiento del proyecto.
 
 **ACTA 28-12-2019**
 
@@ -274,8 +274,9 @@ Hora: 12:00
 Lugar: No presencial - Discord
 
 Puntos del día y acuerdos:
-- Seguimiento del projecto.
 - Solventar dudas encontradas.
+- Examinar el estado en el que se encuentra el projecto.
+- Acordar un día para realizar el segundo seguimiento del proyecto.
 
 
 
