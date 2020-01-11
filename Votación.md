@@ -145,7 +145,7 @@ Esto se explica con mayor detalle en el [README](https://github.com/egc-articuno
 
     Close #92
 
-En la rama principal de nuestro módulo, denominada [voting](https://github.com/egc-articuno/decide/commits/voting)se pueden ver más ejemplos de como se ha seguido el formato de los commits.
+En la rama principal de nuestro módulo, denominada [voting](https://github.com/egc-articuno/decide/commits/voting) se pueden ver más ejemplos de como se ha seguido el formato de los commits.
 
 =====================
 se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
