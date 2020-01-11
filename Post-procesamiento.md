@@ -605,12 +605,11 @@ Una vez que nuestra base de datos esté funcionando, procedemos a crear la base 
 - psql -c "create user decide with password 'decide'" 
 - psql -c "create database decide owner decide" 
 Para comprobar que todo el entorno ha sido instalado correctamente es recomendable seguir los pasos propuestos en el siguiente enlace: https://github.com/wadobo/decide/wiki/Como-funciona-Decide
-Nuestro entorno de desarrollo se ha dividido en el uso de PyCharm por parte de Ordoño Caro Martín, Pan Collantes Rubén, Hernández Domínguez Jesús y de Visual Studio por parte de Negrón Fernández  Daniel, González González José Miguel y Hermoso Núñez Roberto.
-PyCharm se puede obtener en este enlace: https://www.jetbrains.com/es-es/pycharm/
-Y Visual Studio en el siguiente enlace: https://visualstudio.microsoft.com/es/
-Nuestro entorno de desarrollo también ha contado con el uso de git. 
-El primer paso es clonar el repositorio de github haciendo git clone <enlace del repositorio en github>, en el workspace escogido en nuestra máquina. 
-El segundo paso es abrir la consola e instalar el archivo llamado requirements.txt ejecutando el siguiente comando: pip3 install -r requirements.txt (Este comando es necesario ejecutarlo desde la primera carpeta de decide)
+- Nuestro entorno de desarrollo se ha dividido en el uso de PyCharm por parte de Ordoño Caro Martín, Pan Collantes Rubén, Hernández Domínguez Jesús y de Visual Studio por parte de Negrón Fernández  Daniel, González González José Miguel y Hermoso Núñez Roberto.
+-PyCharm se puede obtener en este enlace: https://www.jetbrains.com/es-es/pycharm/
+-Y Visual Studio en el siguiente enlace: https://visualstudio.microsoft.com/es/
+-Nuestro entorno de desarrollo también ha contado con el uso de git. El primer paso es clonar el repositorio de github haciendo git clone <enlace del repositorio en github>, en el workspace escogido en nuestra máquina. 
+-El segundo paso es abrir la consola e instalar el archivo llamado requirements.txt ejecutando el siguiente comando: pip3 install -r requirements.txt (Este comando es necesario ejecutarlo desde la primera carpeta de decide)
 Django 2.0 da error al ser instalado mediante el archivo que hemos mencionado anteriormente, pero ejecutando pip3 install Django==2.0 ese error es solucionado.
 
 
