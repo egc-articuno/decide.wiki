@@ -209,15 +209,21 @@
 
 | Miembros del Equipo | Horas  |Commits | LoC | Test | Issues | Incremento
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
-| Ordoño Caro, Martín    | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
-| Negrón Fernández, Daniel    | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
-| Hernández Domínguez, Jesús     | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
-| Pan Collantes, Rubén     | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
-| González González, José Miguel     | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
-| Hermoso Núñez, Roberto      | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
+| [Ordoño Caro, Martín]    | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
+| [Negrón Fernández, Daniel]    | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
+| [Hernández Domínguez, Jesús]     | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
+| [Pan Collantes, Rubén]     | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
+| [González González, José Miguel]     | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
+| [Hermoso Núñez, Roberto]      | Contenido | Contenido | Contenido |Contenido | Contenido | Contenido |
 | Total | horas | Contenido | Contenido |Contenido | Contenido | Contenido |
 
 
+[Ordoño Caro, Martín]:<https://github.com/MartinOrdonoCaro>
+[Negrón Fernández, Daniel]:<https://github.com/daniarcaa>
+[Hernández Domínguez, Jesus]:<https://github.com/jesushd103>
+[Pan Collantes, Rubén]:<https://github.com/rubendpan>
+[Gonzalez Gonzalez, Jose Miguel]:<https://github.com/josgongon9>
+[Hermoso Núñez, Roberto]:<https://github.com/RobertoHermoso>
 
 ### Integración con otros equipos<a name="id5"></a>
 Se ha realizado un [acuerdo de integración](#anexo-i-acuerdo-de-integración) con los equipos de Censo, Votación y Cabina. Se ha decidido usar el código postal del candidato como elemento común a integrar por todos los equipos. En el acuerdo se recogen todos los detalles técnicos sobre la integración.
