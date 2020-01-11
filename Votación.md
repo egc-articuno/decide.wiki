@@ -189,9 +189,74 @@ Una vez envíados los Json a los módulos especificados se comenzarón a añadir
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
 ### Visión global del proceso de desarrollo
-_**TODO: 1500 PALABRAS**_
 
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
+En primer lugar, hay que destacar que los módulos que han mostrado una fuerte cohesión durante todo el desarrollo han estado conformados por Votación, Cabina, Post-Procesado y Censo. 
+
+En el caso de Autentificación han mostrado menor interés en lo referente a la integración conjunto entre la multitud de submódulos.
+
+En el caso de los submódulos tanto de Mixnet como de Almacenamiento, carecían de grupos de desarrollo lo cual, desde un primer momento ha dificultado en gran medida el desarrollo de los equipos tanto de Votación como de Post-Procesado debido a la fuerte interrelación que mostraban con los módulos nombrados.
+
+En cuanto al desarrollo del proyecto en sí tenemos que diferenciar dos fases, el desarrollo y la organización que ha desarrollado el equipo internamente y el desarrollo en conjunto con el resto de equipo del proyecto al completo (es decir, todos los submódulos de la organización “Articuno”).
+
+Comenzaremos comentando la estructura que se consensuado en cuanto al grupo en general. 
+
+En primer lugar se ha utilizado GitHub ya que ha sido un factor de estudio en la asignatura y se nos sugiere que sea utilizado para la gestión de código. 
+
+Como posteriormente será detallado en el apartado de [Gestión del Código](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#gesti%C3%B3n-del-c%C3%B3digo-fuente), se ha usado una estrategía ramas aprobada por unanimidad entre todos los miembros de la organización. Sin embargo, cada subgrupo era libre de utilizar la metodología deseada para su gestión interna.
+
+Además de GitHub, se acordó el uso de tres herramientas más de uso obligatorio, así como de obligada revisión por cada módulo de su correcto funcionamiento. Estas tres técnologías son:
+
+1. [Heroku](https://www.heroku.com)
+2. [Travis](https://travis-ci.org/)
+3. [Codacy](https://www.codacy.com/)
+
+En el caso de Heroku todo el equipo comparte un proyecto único y el servicio es desplegado sobre la rama máster, en la que se encontrará todo el desarrollo conjunto de los diferentes submódulos.
+
+En el caso de *Travis* será utilizado tanto internamente por cada submódulo como de forma conjunta en la organización. Por cada *push* lanzdo de forma individual se lanzará el conjunto de pruebas que indicará si pasa el test de despliegue final o no. En un posterior punto se detallará con mayor densidad todo lo referente al apartado de integración continua en el desarrollo.
+
+Por último también será utilizado *Codacy* como elemento para el estudio de la calidad de código que es desarrollado.
+
+A nivel global de la organización se fijaron diversas jornadas de integración entre los diferentes módulos. Cada subgrupo disponía de un día en específico cada dos semanas para permitir la subida tanto en la rama Master mediante *Pull Request* como en Develop de todo el desarrollo generado internamente, siempre y cuando todo su código hubise pasado tanto las pruebas de integración como las de calidad de Codacy.
+
+Para toda esta comunicación entre los diferentes módulos y consensuación de acuerdos entre los mismos ha sido utilizada la aplicación Telegram. 
+
+Fue creado un grupo en el que todos los miembros de la organización eran participes, pudiendo así mostrar tanto dudas como posibles problemas de programación y, llegado al caso, posibles errores al relacionar desarrollo de distintos módulos.
+
+Por otro lado existió también otro grupo en el que sólo los coordinadores de los diferentes submódulos eran participes con el objetivos de consensuar reuniones presenciales para llegar a acuerdos firmados de los asuntos más importantes del desarrollo, como por ejemplo, el acuerdo de formato de commit o el integración conjunta.
+
+A continuación, a modo resumen, será mostrado a modo ejemplo como sería el protocolo de actuación para llevar a cabo un cambio desde su formulación ideal hasta su puestra en producción en la rama master y por tanto su despliege en Heroku.
+
+Póngase el caso de que se quiere añadir la opción voto en blanco en la votación.
+
+En primer lugar se deberá crear una Issue con la propuesta en sí, asignarle el encargado de realizarla, el módulo al que afecta y el millestone al que pertenece.
+
+Véase el siguiente ejemplo:
+
+![Ejemplo de Issue](https://i.imgur.com/tFzKQHZ.png)
+
+En la anterior imagen se muestra una [Issue](https://github.com/egc-articuno/decide/issues/14) creada por el desarrollador [Antonio S. Hipona](https://github.com/antonihipona). En ella se enuncia la funcionalidad a crear y se nombra al submódulo factible se ser afectado en la realización de este cambio. 
+
+Durante los sucesivos commits que implementen la funcionalidad deberá hacer referencia a esta Issue así como cerrarla cuando la funcionalidad esté lista.
+
+![Commit](https://i.imgur.com/BIv6eBP.png)
+
+En la imagen anterior se ve reflejado como en el commit realizado se ha hecho referencia a la Issue en sí que se ve afectada por este.
+
+Todo este desarrollo tiene que ser realizado en al rama personal del desarrollador (en este caso *voting-antonihipona*), hasta que sea comprobado que la funcionalidad esté realizando la implementación que fue enunciada.
+
+Una vez testeada la funcionalidad habría que pasar toda esta funcionalidad a la rama principal del submódulo (en este caso *voting*) y comprobar que no se produce ningún error con alguna funcionalidad que esté en desarrollo por parte de otro compañero.
+
+En caso de que se produzca algún error al unir diversas partes en desarrollo se deberá repetir todo el proceso descrito anteriormente (creación de Issue - asignación - desarrollo).
+
+Cuando se garantice la consistencia de del desarrollo se procederá a cerrar la Issue en cuestión, entendiendo así que el desarrollo solicitado ha sido cumplido y testeado.
+
+El siguiente paso consiste en realizar un merge de toda la funcionalidad realizada en la rama principal del submódulo con la rama develop. Esta *merge* sólo puede ser realizado en los días asignados por cada grupo para su integración con el resto de módulos. Si toda este desarrollo realiza toda su funcionalidad correctamente (recordemos que en esta unión posiblemente, y casi asegurado, existan más de una función perteneciente a otro desarrollador).
+
+Si todo el sistema funciona correctamente y no se ha machacado la funcionalidad de otro subsistema se procederá a realizar una "*Pull Request*" hacia la rama master. Esta deberá ser revisada por al menos dos coordinadores de otro submódulo perteneciente a la organización.
+
+Finalmente se comprobará que todo funciona, tanto localmente como de forma desplegada y que ha pasado todos los test de integración.
+
+En cuanto a los test de calidad de código debería ser revisado desde su ejecución y *pusheo* en la diversas ramas principales de los distintos submódulos.
 
 ### Entorno de desarrollo
 _**TODO: 800 PALABRAS**_
