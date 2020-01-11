@@ -118,6 +118,18 @@ Los cambios implementados en el desarrollo del proyecto son:
 
 El primer cambio que tuvimos que realizar en el proyecto fue modificar por completo el modelo del módulo de votación como bien se ha explicado anteriormente. Una vez modificado se creo una issue mencionando al módulo afectado, en este caso [post-procesado](https://github.com/orgs/egc-articuno/teams/postprocesado) y [cabina](https://github.com/orgs/egc-articuno/teams/booth). En estos enlaces se podrá acceder a dichas issues y ver el Json propuesto respectivamente, [issue post-procesado](https://github.com/egc-articuno/decide/issues/22) y [issue cabina](https://github.com/egc-articuno/decide/issues/21).
 
+Una vez envíados los Json a los módulos especificados se comenzarón a añadir las validaciones y/o restricciones indicadas en el listado anterior al modelo.
+
+## Método para validar el código postal.
+En este método comprobamos que el código postal insertando para un candidato sea válido, es decir, que exista.
+
+      def valid(self):
+        postal_code_2 = int(self[0:2])
+        if not 1 <= postal_code_2 <= 51:
+            raise ValidationError(('Invalid postal code'))
+
+    postal_code = models.CharField(max_length=5, validators=[RegexValidator(r'^[0-9]{5}$'),valid])
+
 =============================
 
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
