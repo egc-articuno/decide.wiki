@@ -137,7 +137,7 @@ Algunos de los posibles valores de type son:
 
 En el valor module se deberá incluir todos los módulos a los que afecte directamente ese commit separados por comas (auth, census, voting, booth, store, mixnet, postproc, visual). En el body se deberá realizar una breve descripción de lo realizado y, por último, en el footer se deberá referenciar a la issue creada en los tableros de github con la que esté relacionada el commit. Por otro lado, además de cumplir este formato se deberán redactar estos commits en inglés.
 
-Esto se explica con mayor detalle en el README que se encuentra en la rama develop. Un ejemplo de formato de commit para una feature del módulo de votación podría ser el siguiente.
+Esto se explica con mayor detalle en el [README](https://github.com/egc-articuno/decide/blob/develop/README.md) que se encuentra en la rama develop. Un ejemplo de formato de commit para una feature del módulo de votación podría ser el siguiente.
 
     <fear>(voting): Check the blanck voting operation.
     
@@ -145,7 +145,7 @@ Esto se explica con mayor detalle en el README que se encuentra en la rama devel
 
     Close #92
 
-En la rama principal de nuestro módulo, denominada voting se pueden ver más ejemplos de como se ha seguido el formato de los commits.
+En la rama principal de nuestro módulo, denominada [voting](https://github.com/egc-articuno/decide/commits/voting)se pueden ver más ejemplos de como se ha seguido el formato de los commits.
 
 =====================
 se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
