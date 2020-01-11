@@ -211,7 +211,7 @@ En nuestro caso, hemos realizado un incremento de seis funcionalidades, una por 
 
 Nuestro grupo es diferenciado del resto por el nombre “Articuno” y nuestro subgrupo se corresponde con el submódulo de post-procesamiento y los seis incrementos, mencionados anteriormente, son los siguientes:
 
-1.	Parity: Este método ordena los resultados teniendo en cuenta una proporción de al menos 60/40% en cuanto a candidatos hombres y mujeres siempre que sea posible
+1.	Parity: Este método ordena los resultados teniendo en cuenta una proporción de al menos 60/40% en cuanto a candidatos hombres y mujeres siempre que sea posible.
 
 2.	 Weigth per gender: El método dará un peso u otro a los votos de hombres y mujeres dependiendo del género, y finalmente sumará ambos para realizar el conteo final para cada candidato.
 
@@ -223,7 +223,8 @@ Nuestro grupo es diferenciado del resto por el nombre “Articuno” y nuestro s
 
 6.	Equality Province: Este método calcula el resultado de la votación según la comunidad autónoma del candidato, dando más puntuación a los que pertenecen a una comunidad con menos población. Esta funcionalidad también cuenta con un submétodo llamado get map, el cual se encarga de extraer el top de las provincias más pobladas.
 
-Se ha implementado también una vista, llamada postProcHtml.html en la cual a través del método postProcHtml en views.py, podemos probar el correcto funcionamiento de las funcionalidades implementadas, utilizando los datos de nuestro mock.json
+Se ha implementado también una vista, llamada postProcHtml.html en la cual a través del método postProcHtml en views.py, podemos probar el correcto funcionamiento de las funcionalidades implementadas, utilizando los datos de nuestro mock.json.
+
 En relación a los tests, hay una totalidad de 23 tests que prueban de maneras distintas y con los suficientes casos de prueba la validez y el correcto funcionamiento de las seis funcionalidades implementadas, a través de comprobar que la entrada que recibimos a partir de un json, proporcione la salida esperada de los datos. Estos tests son ejecutados automaticamente en travis al hacer push en el repositorio remoto, y el 100% de los tests implementados son superados con éxito. 
 
 
