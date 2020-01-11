@@ -191,7 +191,7 @@ Una vez envíados los Json a los módulos especificados se comenzarón a añadir
 
 Además de estas restricciones, se elimino la opción se insertar manualmente el número del candidato al crear un partido político, pues si se le asignaba a dos candidatos el mismo número creaba conflicto a la hora de votar. Cada canditato insertado en el partido político debe tener un número diferente para evitar este error del proyecto inicial.
 
-Como bien se a especifico antes al modificar el modelo de este módulo hemos tenido que modificar también el de almacenamiento debido a que ningun grupo se había echo cargo de él. Por un lado, modificamos el modelo para que dejase seleccionar varias opciones al votar, pues el modelo anterior solo dejaba marcar una y por otro lado, modificamos los archivos views.py y serializers.py para que dejase guardar y/o modificar un voto.
+Como bien se a especifico antes al modificar el modelo de este módulo hemos tenido que modificar también el de almacenamiento debido a que ningun grupo se había echo cargo de él. Por un lado, modificamos el modelo para que dejase seleccionar varias opciones al votar, pues el modelo anterior solo dejaba marcar una y por otro lado, modificamos los archivos “views.py” y “serializers.py” para que dejase guardar y/o modificar un voto. Al tener que modificar ambos módulos (votación y almacenamiento) se han tenido que rehacer los test de ambos para posibilitar así la integración continua mediante el uso de “Travis” a partir de la comprobación de tests.
 
 =============================
 
