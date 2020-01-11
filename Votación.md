@@ -169,7 +169,7 @@ Al abrir uno de estos aparece una guía con algunas recomendaciones a la hora de
 Como bien se indicó al principio de este apartado, se decidió que la gestión del código fuente de cada módulo fuera decisión interna del equipo. En nuestro caso, en el módulo de votación optamos por crear una rama denominada voting para que actuase como rama develop y ser ahí donde se irá uniendo todo el código realizado por los miembros de este módulo antes de integrarnos con develop. Por otro lado, cada miembro del equipo se creó una rama con el siguiente formato: voting-uvus. Cada miembro trabajaría en su rama correspondiente y una vez acabada una funcionalidad completa se debe integrar dicha funcionalidad a la rama principal, voting. Antes de realizar esta acción se debe de informar al resto de integrantes del equipo, para que después de realizar la integración se trajeran la rama principal a su rama individual y así evitar conflictos futuros. Por otro lado, antes de subir su funcionalidad en la rama voting deberá comprobar que la funcionalidad añadida y el resto de las funcionalidades ya integradas no hayan sido modificadas y funcionen correctamente.
 
 
-### Organización interna
+#### Organización interna
 Además de la integración realizada con el resto de módulos de esta organización llamada [egc-articuno-voting](https://github.com/egc-articuno-voting). La organización tiene un repositorio llamado [decide](https://github.com/egc-articuno-voting/decide).
 
 #### Motivación
