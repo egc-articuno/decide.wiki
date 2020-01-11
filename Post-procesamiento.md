@@ -564,7 +564,13 @@ En la anterior imagen podemos observar nuestra rama principal obtenida de Travis
 Todos los integrantes de la organización tiene acceso al panel de travis de las distintas Builds. Como lo comentado anteriormente, podemos consultar todas las ramas de nuestro repositorio y navegar por las distintas Builds consultando los logs de ellas.
 
 5. Automatizar los despliegues en la plataforma Heroku. Cuando una build esta ``Passed`` se automatiza el despliegue en Heroku para la rama Develop. De forma aislada, hemos configurado nuestro proyecto para que cuando la build esta ``Passed`` dentro de la rama postproc-deployment se despliega nuestra app Heroku de forma aislada.[ver a continuación despliegues paralelos]
-6. Automatizar el análisis del código en la plataforma Codacy para obtener indicadores de calidad de las builds. 
+6. Automatizar el análisis del código en la plataforma Codacy para obtener indicadores de calidad de las builds. Se han establecido una serie de indicadores para comprobar la calidad de los builds. Estos indicadores nos lo arroja Codacy y, consideraremos que una build no tiene la calidad aceptable cuando NO se cumplan todos los casos siguientes:
+ *Cobertura de los test mayor que el 65%
+ *Complejidad ciclomática menor estricto que 8%
+ *Código duplicado menor estricto que el 15%
+ *Código no usado menor estricto que el 5%
+ *100% test pasados
+ *Build pasada en travis
 
 Tras que una build haya logrado el estado de ``Passed`` se automatiza el proceso de despliegue en la plataforma Heroku.
 
