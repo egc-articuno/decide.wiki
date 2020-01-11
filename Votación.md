@@ -188,6 +188,11 @@ Una vez envíados los Json a los módulos especificados se comenzarón a añadir
             if not valid_genre_balance:
                 msg = 'The number of women candidates and the number of men candidates must be at least a 40% of the total candidates. Women: {}%, Men:{}%'.format(women_balance*100, men_balance*100)
                 self.message_user(request, msg, messages.WARNING)
+
+Además de estas restricciones, se elimino la opción se insertar manualmente el número del candidato al crear un partido político, pues si se le asignaba a dos candidatos el mismo número creaba conflicto a la hora de votar. Cada canditato insertado en el partido político debe tener un número diferente para evitar este error del proyecto inicial.
+
+Como bien se a especifico antes al modificar el modelo de este módulo hemos tenido que modificar también el de almacenamiento debido a que ningun grupo se había echo cargo de él. Por un lado, modificamos el modelo para que dejase seleccionar varias opciones al votar, pues el modelo anterior solo dejaba marcar una y por otro lado, modificamos los archivos views.py y serializers.py para que dejase guardar y/o modificar un voto.
+
 =============================
 
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
