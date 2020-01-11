@@ -20,7 +20,12 @@
 
 [Repositorio de código]:<https://github.com/egc-articuno/decide/tree/articuno-postproc>
 
-# Diario del equipo
+**Índice**   
+1. [Diario del equipo](#id1)
+2. [Segundo apartado](#id2)
+
+
+# Diario del equipo<a name="id1"></a>
 * Total de reuniones: TR
 * Total de reuniones presenciales: TRP
 * Total de reuniones virtuales: TRV
