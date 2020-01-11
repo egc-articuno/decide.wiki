@@ -20,9 +20,18 @@
 
 [Repositorio de código]:<https://github.com/egc-articuno/decide/tree/articuno-postproc>
 
-**Índice**   
+## Índice   
 1. [Diario del equipo](#id1)
-2. [Segundo apartado](#id2)
+2. [Actas de reuniones importantes](#id2)
+3. [Resumen ejecutivo](#id3)
+4. [Indicadores del proyecto](#id4)
+5. [Integración con otros equipos](#id5)
+6. [Descripción del sistema](#id6)
+7. [](#id7)
+7. [](#id7)
+7. [](#id7)
+7. [](#id7)
+7. [](#id7)
 
 
 # Diario del equipo<a name="id1"></a>
@@ -32,7 +41,7 @@
 * Total de tiempo empleado en reuniones presenciales: TTRP
 * Total de tiempo empleado en reuniones virtuales: TTRP
 
-## Actas de reuniones importantes
+## Actas de reuniones importantes<a name="id2"></a>
 ### ACTA 2019-01
 * Asistentes:
   * Ordoño Caro, Martín
@@ -188,8 +197,8 @@
   * Acuerdo 2020-09-01: elección de licencia software GPLv3
 
 # Documento del proyecto
-## Resumen ejecutivo
-### Indicadores del proyecto
+## Resumen ejecutivo<a name="id3"></a>
+### Indicadores del proyecto<a name="id4"></a>
 
 | Miembros del Equipo | Horas  |Commits | LoC | Test | Issues | Incremento
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
@@ -203,7 +212,7 @@
 
 
 
-### Integración con otros equipos
+### Integración con otros equipos<a name="id5"></a>
 Se ha realizado un [acuerdo de integración](#anexo-i-acuerdo-de-integración) con los equipos de Censo, Votación y Cabina. Se ha decidido usar el código postal del candidato como elemento común a integrar por todos los equipos. En el acuerdo se recogen todos los detalles técnicos sobre la integración.
 * Articuno-Booth: Grupo 5.
 * Articuno-Voting: Grupo 6.
@@ -211,7 +220,7 @@ Se ha realizado un [acuerdo de integración](#anexo-i-acuerdo-de-integración) c
 
 Se ha acordado la misma integración con estos grupos.
 
-## Descripción del sistema
+## Descripción del sistema<a name="id6"></a>
 Lo primero que se ha realizado es un estudio previo de los datos que recibimos. En concreto se hace la llamada al post procesamiento en la clase [models.py](https://github.com/egc-articuno/decide/blob/master/decide/voting/models.py) del modulo de Voting, en un primer momento recibimos unos datos que siguen la siguen la siguiente estructura:
 
 ```json
@@ -423,7 +432,7 @@ El código del método es el siguiente:
             out.append(a)
         return Response(out)
 ```
-## Visión global del proceso de desarrollo
+## Visión global del proceso de desarrollo<a name="id7"></a>
 
 Lo primero y lo mas importante es analizar si es posible integrarlo con el resto de los módulos y si además se puede integrar la propuesta sin necesidad de modificar Mixnet, ya que no hay nadie a cargo de ese módulo. Por ejemplo, para el método de County, que hace un recuento de los votos según el código postal de los votantes, fue de hecho la primera opción para integrarnos como grupo, pero finalmente tuvimos que seleccionar otro método para integrarnos debido a que para hacer dicho post procesamiento sería necesario modificar el módulo de Mixnet, y no hay nadie en ese módulo, pero igualmente se implementó.
 
@@ -513,11 +522,11 @@ En el caso de se detecten bugs será conveniente arreglarlo cuanto antes, por lo
 Para finalizar es importante documentar en el apartado de **Descripción del sistema** como funciona el método, para tener un código bien documentado y fácil de depurar en el caso de que sea necesario que otro usuario ajeno tenga que modificar dicho código por alguna razón en un futuro, o incluso otro miembro del equipo.
 
 
-## Entorno de desarrollo
+## Entorno de desarrollo<a name="id8"></a>
 
-## Gestión de incidencias
+## Gestión de incidencias<a name="id9"></a>
 
-## Gestión del código fuente
+## Gestión del código fuente<a name="id10"></a>
 A la hora de gestionar el código fuente, hay partes que han sido acordadas por el grupo completo, entre todos los módulos que se van a integrar, como el formato de los commits, partes acordadas por nuestro módulo, y otra serie de cuestiones, como el cliente de Git a usar, que han sido decisión personal de cada miembro. 
 
 La subida del código a la rama 'develop' se realiza en las fechas acordadas por los cordinadores de cada módulo, subiendo cada uno un día de la semana distinto. También se decidió un formato a seguir para todos los commits:
@@ -545,7 +554,7 @@ En cuanto a las herramientas usadas para la subida del código han variado segú
 
 
 
-### Gestión de la construcción e integración continua 
+### Gestión de la construcción e integración continua<a name="id11"></a> 
 
 Herramientas usadas para la construcción e integración continua:
 	
@@ -624,7 +633,7 @@ secure: XXXXX (OCULTO) XXX
  [Codacy Site]: <https://app.codacy.com/>
  [Heroku Site]: <https://www.heroku.com/>
 
-## Gestión de liberaciones, despliegue y entregas
+## Gestión de liberaciones, despliegue y entregas<a name="id12"></a>
 
 En este apartado trataremos la gestión de los procesos de despliegue y entrega realizados, además de las pautas seguidas a la hora de nombrar cada entregable y cómo y por qué hemos escogido una licencia u otra de distribución del software.
 
@@ -638,11 +647,11 @@ En relación con el tipo de licencia elegido para nuestro proyecto hemos tenido 
 
 Por último, en lo referente a la gestión de los procesos de entrega y al nombramiento de las mismas, sólo se realizará una entrega del producto final la cuál se encontrará en la rama [master](https://github.com/egc-articuno/decide/tree/master). Ésto se debe a que al usar GitFLow, a la hora de integrarnos, se ha decidido entres todos los módulos que esa rama será la rama de distribución del software donde el producto final estará siempre 100% funcional. Por otra parte, en cuanto al versionado e identificación de los entregables, vamos a seguir la misma política que seguía el proyecto con los desarrolladores anteriores, el cual es: vX.Y.Z-AAAA, siendo X un cambio sustancial en la funcionalidad del producto software, Y cambios menores en la funcionalidad y Z cambios menores, es decir, la funcionalidad no cambia por lo que hablamos de pequeños arreglos o mejoras en el sistema. Por último, AAAA se refiere al año en el que se realiza la distribución del software. Tras explicar esto, nuestra primera liberación del producto tendrá una identificación del tipo v1.0.0-2020.
 
-## Ejercicio de propuesta de cambio
+## Ejercicio de propuesta de cambio<a name="id13"></a>
 
-## Conclusiones y trabajo futuro
+## Conclusiones y trabajo futuro<a name="id14"></a>
 
-# ANEXO I Acuerdo de integración
+# ANEXO I Acuerdo de integración<a name="id15"></a>
 
 Fecha: 26 de Noviembre de 2019
 
