@@ -97,7 +97,26 @@ Se ha realizado un acuerdo de integración con los equipos de Post-Procesado, Ca
 Se ha acordado la misma integración con estos grupos.
 
 ### Descripción del sistema
-_**TODO: 1500 PALABRAS**_
+Como bien se ha especificado en el apartado anterior nuestro grupo ha sido el encargado de realizar toda la funcionalidad referente a el módulo de votación, aunque también hemos tocado el módulo de almacenamiento el cual no fue escogido por ningún otro grupo.
+
+Los cambios implementados en el desarrollo del proyecto son:
+- Modificar el modelo del módulo de votación.
+   - Modificar la entidad "Question" por "Voting"
+   - Modificar la entidad "QuestionOption" por "PoliticalParty".
+   - Añadir las entidades “PartyPresidentCandidate” y “PartyCongressCandidate”.
+   - Añadir obpción de voto en blanco.
+    - Modificar el método get_Votes() para mantener la consistencia de los nuevos datos.
+- Incrementar automáticamente el número de candidato en lugar de insertarlo manualmente. 
+- Validar el código postal
+- En un patido político debe haber como mínimo dos candidatos y como máximo 350 candidatos.
+- Debe haber un 40% de mujeres candidatas y un 40% de hombres candidatos para poder crear un partido político.
+- Modificar todos los test del módulo de votación.
+- Modificar el modelo del almacenamiento para poder almacenar varias opciones al votar.
+- Modificar el módulo de almacenamiento para poder guardar y/o modificar una votación.
+- Modificar todos los test del módulo de almacenamiento.
+- Realizar test con selenium
+
+=============================
 
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
