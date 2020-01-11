@@ -245,7 +245,7 @@ Puntos del día y acuerdos:
 - Propuestas de mejoras del projecto definitivas.
 - Investigación conjunta del código fuente del módulo de votación.
 
-**ACTA 10-12-2019**
+**ACTA 02-12-2019**
 
 Asistentes:
 - de la flor Bonilla, Álvaro
@@ -260,6 +260,22 @@ Lugar: Escuela Técnica Superior de Ingeniería Informática
 Puntos del día y acuerdos:
 - Reparto de issues.
 - Acordar día para realizar un seguimiento del proyecto.
+
+**ACTA 28-12-2019**
+
+Asistentes:
+- de la flor Bonilla, Álvaro
+- Fernández Benjumea, Carmen
+- Salvat Pérez, Antonio Manuel
+- Sánchez Hipona, Antonio
+
+Hora: 12:00
+
+Lugar: No presencial - Discord
+
+Puntos del día y acuerdos:
+- Seguimiento del projecto.
+- Solventar dudas encontradas.
 
 
 
