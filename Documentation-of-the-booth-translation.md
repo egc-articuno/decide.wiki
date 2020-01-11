@@ -75,3 +75,32 @@ Finally, the .po files have to be compiled into .mo files which is where Django 
 ```
 python manage.py compilemessages
 ```
+
+### Manual language selection
+
+Django displays the booth in the language requested by the browser as part of the HHTP header. This language is normally the one the user set his operating system or browser to use. If no lagnuage is requested, the default one (Spanish) is selected.
+
+In some cases users will want to use a different language than the one they have configured in their operating system. In order to allow them to select their prefered language, we added a dropdown menu to the booth interface:
+
+```
+<b-navbar-nav class="ml-auto">
+                  <form action="{% url 'set_language' %}" method="post">{% csrf_token %}
+                    <input name="next" type="hidden" value="{{ redirect_to }}" />
+					<div  style="float: left">
+					<div class="input-field">
+                    <select name="language" class="dropdown-content">
+                      {% get_current_language as LANGUAGE_CODE %}
+                      {% get_available_languages as LANGUAGES %}
+                      {% get_language_info_list for LANGUAGES as languages %}
+                      {% for language in languages %}
+                      <option value="{{ language.code }}"{% if language.code == LANGUAGE_CODE %} selected{% endif %}>{{ language.name_translated }} ({{ language.code }})</option>
+                      {% endfor %}
+                    </select>
+					</div>
+					</div>
+                    <input type="submit" value="{% trans "Change" %}" style="float: right"/>
+                  </form>
+                </b-navbar-nav>
+```
+
+This form displays a html select which lists all available languages. When the user select his preference and clicks on 'Change', the form is sent via POST to `/booth/i18n/setlang/`. The functionality of changing the users preference is already implemented by python, which expects the POST message at the specified URL and handles everything else.
