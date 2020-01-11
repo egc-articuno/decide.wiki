@@ -615,8 +615,9 @@ Django 2.0 da error al ser instalado mediante el archivo que hemos mencionado an
 
 
 Para instalar heroku y travis:
-curl https://cli-assets.heroku.com/install.sh | sh
-- sudo apt install ruby-dev (Si da algunos fallos, hacer luego: sudo apt update)
+- curl https://cli-assets.heroku.com/install.sh | sh
+- sudo apt install ruby-dev 
+- sudo apt update
 - sudo gem install travis -v 1.8.10 --no-rdoc --no-ri
 
 
