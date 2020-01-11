@@ -476,33 +476,36 @@ se enunciarán algunas conclusiones y se presentará un apartado sobre las mejor
 ## Actas de reunión de todos los módulos
 **ACTA 2019-01**
 
-- Asistentes:
-  - de la flor Bonilla, Álvaro (Votación)
-  - Salvat Pérez, Antonio Manuel (Votación)
-
+- Asistentes :
+  - Un representante como mínimo de cada módulo:
+    - Cabina  <img src="https://www.konfest.com/wp-content/uploads/2019/05/Konfest-PNG-JPG-Image-Pic-Photo-Free-Download-Royalty-Unlimited-clip-art-sticker-Check-Mark-Symbol-Right-Tick-Yes-Black-1.png" width="15">
+    - Censo  <img src="https://www.konfest.com/wp-content/uploads/2019/05/Konfest-PNG-JPG-Image-Pic-Photo-Free-Download-Royalty-Unlimited-clip-art-sticker-Check-Mark-Symbol-Right-Tick-Yes-Black-1.png" width="15">  
+    - Post-procesado  <img src="https://www.konfest.com/wp-content/uploads/2019/05/Konfest-PNG-JPG-Image-Pic-Photo-Free-Download-Royalty-Unlimited-clip-art-sticker-Check-Mark-Symbol-Right-Tick-Yes-Black-1.png" width="15">
+    - Votación  <img src="https://www.konfest.com/wp-content/uploads/2019/05/Konfest-PNG-JPG-Image-Pic-Photo-Free-Download-Royalty-Unlimited-clip-art-sticker-Check-Mark-Symbol-Right-Tick-Yes-Black-1.png" width="15">
 
 - Hora: 17:30
 
 - Lugar: Escuela Técnica Superior de Ingeniería Informática
 
 - Puntos del día y acuerdos:
-  - Días de integración
-  - Formato de los commits
+  - Acuerdo 2019-10-14: Días de integración
+  - Acuerdo 2019-10-14: Formato de los commits
 
 **ACTA 2019-02**
 
-- Asistentes:
-  - Fernández Benjumea, Carmen (Votación)
-
-
+  - Un representante como mínimo de cada módulo:
+    - Cabina  <img src="https://www.konfest.com/wp-content/uploads/2019/05/Konfest-PNG-JPG-Image-Pic-Photo-Free-Download-Royalty-Unlimited-clip-art-sticker-Check-Mark-Symbol-Right-Tick-Yes-Black-1.png" width="15">
+    - Censo  <img src="https://www.konfest.com/wp-content/uploads/2019/05/Konfest-PNG-JPG-Image-Pic-Photo-Free-Download-Royalty-Unlimited-clip-art-sticker-Check-Mark-Symbol-Right-Tick-Yes-Black-1.png" width="15">
+    - Post-procesado  <img src="https://www.konfest.com/wp-content/uploads/2019/05/Konfest-PNG-JPG-Image-Pic-Photo-Free-Download-Royalty-Unlimited-clip-art-sticker-Check-Mark-Symbol-Right-Tick-Yes-Black-1.png" width="15">
+    - Votación  <img src="https://www.konfest.com/wp-content/uploads/2019/05/Konfest-PNG-JPG-Image-Pic-Photo-Free-Download-Royalty-Unlimited-clip-art-sticker-Check-Mark-Symbol-Right-Tick-Yes-Black-1.png" width="15">
 
 - Hora: 17:30
 
 - Lugar: Escuela Técnica Superior de Ingeniería Informática
 
 - Puntos del día y acuerdos:
-  - Días de integración
-  - Formato de los commits
+  - Acuerdo 2019-10-20: Elemento con el cual nos vamos a integrar, código postal.
+  - Acuerdo 2019-10-20: Uso del módulo pgcode de Python para obtener información geográfica a partir del código postal. 
 
 ## Actas de reunión del módulo de votación
 **ACTA 2019-03**
