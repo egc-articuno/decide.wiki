@@ -121,7 +121,6 @@ El primer cambio que tuvimos que realizar en el proyecto fue modificar por compl
 Una vez envíados los Json a los módulos especificados se comenzarón a añadir las validaciones y/o restricciones indicadas en el listado anterior al modelo.
 
 #### Método para validar el código postal.
-En este método comprobamos que el código postal insertando para un candidato sea válido, es decir, que exista.
 
       def valid(self):
         postal_code_2 = int(self[0:2])
@@ -130,6 +129,61 @@ En este método comprobamos que el código postal insertando para un candidato s
 
     postal_code = models.CharField(max_length=5, validators=[RegexValidator(r'^[0-9]{5}$'),valid])
 
+### Método para validar el número de candidatos.
+
+            number_candidates = 0
+            if all_valid(formsets):
+                for formset in formsets:
+                    for f in formset: 
+                        cd = f.cleaned_data
+                        candidate = cd.get('president_candidate') or cd.get('congress_candidate')
+                        delete = cd.get('DELETE')
+                        if candidate:
+                            number_candidates += 1
+                        if delete:
+                            number_candidates -= 1
+
+            valid_number_candidates_congress = True
+            if number_candidates > 350 or number_candidates <= 0:
+                valid_number_candidates_congress = False
+            # Message users
+            if not valid_number_candidates_congress:
+                msg = 'The number of candidates must be 350 or less as well as having at least one candidate. There are now {} candidates.'.format(number_candidates)
+                self.message_user(request, msg, messages.WARNING)
+
+### Método para comprobar el porcentaje de mujeres y de hombres de un partido.
+
+            women_number = 0
+            men_number = 0
+            if all_valid(formsets):
+                for formset in formsets:
+                    for f in formset: 
+                        cd = f.cleaned_data
+                        genre = cd.get('gender')
+                        delete = cd.get('DELETE')
+                        if genre == 'H':
+                            men_number += 1
+                        elif genre == 'M':
+                            women_number += 1
+                        if delete:
+                            if genre == 'H':
+                                men_number -= 1
+                            elif genre == 'M':
+                                women_number -= 1
+
+            valid_genre_balance = True
+            if women_number+men_number == 0:
+                women_balance = 0
+                men_balance = 0
+            else:
+                women_balance = (women_number/(women_number+men_number))
+                men_balance = (men_number/(women_number+men_number))
+            if women_balance < 0.4 or men_balance < 0.4 :
+                valid_genre_balance = False
+            # Message users
+            if not valid_genre_balance:
+                msg = 'The number of women candidates and the number of men candidates must be at least a 40% of the total candidates. Women: {}%, Men:{}%'.format(women_balance*100, men_balance*100)
+                self.message_user(request, msg, messages.WARNING)
 =============================
 
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
