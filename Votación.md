@@ -129,7 +129,7 @@ Una vez envíados los Json a los módulos especificados se comenzarón a añadir
 
     postal_code = models.CharField(max_length=5, validators=[RegexValidator(r'^[0-9]{5}$'),valid])
 
-### Método para validar el número de candidatos.
+#### Método para validar el número de candidatos.
 
             number_candidates = 0
             if all_valid(formsets):
@@ -151,7 +151,7 @@ Una vez envíados los Json a los módulos especificados se comenzarón a añadir
                 msg = 'The number of candidates must be 350 or less as well as having at least one candidate. There are now {} candidates.'.format(number_candidates)
                 self.message_user(request, msg, messages.WARNING)
 
-### Método para comprobar el porcentaje de mujeres y de hombres de un partido.
+#### Método para comprobar el porcentaje de mujeres y de hombres de un partido.
 
             women_number = 0
             men_number = 0
@@ -326,13 +326,6 @@ Además de la integración realizada con el resto de módulos de esta organizaci
 
 #### Motivación
 Esta organización propia del equipo se ha creado para configurar la automatización de pruebas de la aplicación en el repositorio de forma independiente al resto de módulos, con motivo informativo y no formal, ya que la intención es mantener en este repositorio una versión estable de la aplicación.
-
-
-=====================
-
-se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
-* _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
 
 ### Gestión de la construcción e integración continua
 El proceso de construcción e integración continua ha sido realizado en dos repositorios diferentes, el propio de la aplicación junto al resto de módulos y el que se ha mencionado anteriormente del equipo en si.
