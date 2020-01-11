@@ -219,9 +219,7 @@ Nuestro grupo es diferenciado del resto por el nombre “Articuno” y nuestro s
 
 4.	County: Este método calcula el resultado en proporcion al numero de votantes por CP de manera que cada provincia que ha votado tiene el mismo poder electoral. (Como este cálculo es en porcentaje, lo máximo que puede aportar una provincia a una option es 100).
 
-5.	Hondt: Metodo de promedio mayor para asignar escaños en sistemas de representación proporcional por listas electorales. Por tanto, en dicho método trabajaremos con listas de partidos politicos y con un número de escaños que será pasado como parámetro.
-
-Este método dispone de un submétodo llamado giveASeat, el cual es necesario para su funcionamiento. Give a seat se encarga en cada iteración de calcular los cocientes para cada partido y se asigna un escaño al partido con cociente mayor. Para la siguiente iteración se recalcula el cociente del partido que acaba de recibir un escaño. Los demás partidos mantienen su cociente ya que no reciben escaño y se repite el proceso.
+5.	Hondt: Metodo de promedio mayor para asignar escaños en sistemas de representación proporcional por listas electorales. Por tanto, en dicho método trabajaremos con listas de partidos politicos y con un número de escaños que será pasado como parámetro. Este método dispone de un submétodo llamado giveASeat, el cual es necesario para su funcionamiento. Give a seat se encarga en cada iteración de calcular los cocientes para cada partido y se asigna un escaño al partido con cociente mayor. Para la siguiente iteración se recalcula el cociente del partido que acaba de recibir un escaño. Los demás partidos mantienen su cociente ya que no reciben escaño y se repite el proceso.
 
 6.	Equality Province: Este método calcula el resultado de la votación según la comunidad autónoma del candidato, dando más puntuación a los que pertenecen a una comunidad con menos población. Esta funcionalidad también cuenta con un submétodo llamado get map, el cual se encarga de extraer el top de las provincias más pobladas.
 
