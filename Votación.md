@@ -159,9 +159,16 @@ Lo anterior se explica con mayor detalle en el [readme](https://github.com/egc-a
 
 En la rama principal de nuestro módulo, [voting](https://github.com/egc-articuno/decide/commits/voting) se pueden ver más ejemplos de cómo se ha seguido el formato de los commits.
 
+Además de establecer un formato de commit, se estableció una plantilla básica para crear issues. Se fijaron tres tipos: 
+- bug report: Reportar algún error encontrado en código fuente.
+- feature request: Especificar un cambio a realizar en el proyecto.
+- pull request template: Especificar una pull request.
+
+Al abrir uno de estos aparece una guía con algunas recomendaciones a la hora de crear la issues dependiendo el tipo escogido.
+
 Como bien se indicó al principio de este apartado, se decidió que la gestión del código fuente de cada módulo fuera decisión interna del equipo. En nuestro caso, en el módulo de votación optamos por crear una rama denominada voting para que actuase como rama develop y ser ahí donde se irá uniendo todo el código realizado por los miembros de este módulo antes de integrarnos con develop. Por otro lado, cada miembro del equipo se creó una rama con el siguiente formato: voting-uvus. Cada miembro trabajaría en su rama correspondiente y una vez acabada una funcionalidad completa se debe integrar dicha funcionalidad a la rama principal, voting. Antes de realizar esta acción se debe de informar al resto de integrantes del equipo, para que después de realizar la integración se trajeran la rama principal a su rama individual y así evitar conflictos futuros. Por otro lado, antes de subir su funcionalidad en la rama voting deberá comprobar que la funcionalidad añadida y el resto de las funcionalidades ya integradas no hayan sido modificadas y funcionen correctamente.
 
-Además de integrarnos con el resto de los módulos, se ha creado un [orgianización](https://github.com/egc-articuno-voting/decide) aparte (ANTONIO SANCHEZ)...
+Además de integrarnos con el resto de los módulos, se ha creado un [organización](https://github.com/egc-articuno-voting/decide) aparte (ANTONIO SANCHEZ)...
 
 
 =====================
