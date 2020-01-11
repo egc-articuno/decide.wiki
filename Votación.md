@@ -131,9 +131,12 @@ Para gestionar el código fuente de nuestro proyecto, se llegó a un acuerdo ent
 
 Algunos de los posibles valores de type son:
 - feat (new feature).
+- fix (bug fix).
 - docs (changes to documentation).
 - style (formatting, missing semi colons, etc; no code change).
 - refactor (refactoring production code).
+- test (adding missing tests, refactoring tests; no production -code change).
+- chore (updating grunt tasks etc; no production code change).
 
 En el valor module se deberá incluir todos los módulos a los que afecte directamente ese commit separados por comas (auth, census, voting, booth, store, mixnet, postproc, visual). En el body se deberá realizar una breve descripción de lo realizado y, por último, en el footer se deberá referenciar a la issue creada en los tableros de github con la que esté relacionada el commit. Por otro lado, además de cumplir este formato se deberán redactar estos commits en inglés.
 
@@ -151,6 +154,7 @@ En cuando a la gestión de código a nivel del proyecto general se decidió hace
 
 Respecto a la gestión del código a nivel de modulo optamos por que cada módulo se organizará internamente como viese necesario. En nuestro caso, en el módulo de votación optamos por crear una rama denominada voting para que actuase como rama develop y ser ahí donde se irán uniendo todo el código realizado por los miembros de este módulo antes de integrarnos con develop. Para ello, cada miembro del equipo se creo una rama con el siguiente formato: voting-uvus. Una vez acabada una funcionalidad completa se deberá integrar dicha funcionalidad a la rama principal. Antes de realizarla se debía informar al resto de integrantes del equipo para que después de realizar la integración se trajeran la rama principal a su rama individual y así evitar conflictos futuros. Por otro lado, antes de subir la integración se deberá comprobar que la funcionalidad añadida y el resto de las funcionalidades ya integradas no hayan sido modificadas y funcionen correctamente. 
 
+Además de integrarnos con el resto de los módulos, se ha creado un [orgianización](https://github.com/egc-articuno-voting/decide) aparte (ANTONIO SANCHEZ)...
 
 
 =====================
