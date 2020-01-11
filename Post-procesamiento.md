@@ -205,6 +205,31 @@
 
 # Documento del proyecto
 ## Resumen ejecutivo<a name="id3"></a>
+Decide ha sido el proyecto en el cual hemos trabajado durante todo el cuatrimestre, sobre el mismo hemos aplicado conocimientos aprendidos durante las clases de teoría, y durante los laboratorios.
+
+En nuestro caso, hemos realizado un incremento de seis funcionalidades, una por cada miembro del equipo, sobre el Proyecto decide heredado de Wadobo. Para el Desarrollo de este sistema se ha optado por la siguiente distribución de subgrupos para el trabajo: autentificación, cabina, censo, post-procesado y votación. 5 submódulos encargados, cada uno, de realizar incrementos en la funcionalidad del Proyecto Decide.
+
+Nuestro grupo es diferenciado del resto por el nombre “Articuno” y nuestro subgrupo se corresponde con el submódulo de post-procesamiento y los seis incrementos, mencionados anteriormente, son los siguientes:
+
+1.	Parity: Este método ordena los resultados teniendo en cuenta una proporción de al menos 60/40% en cuanto a candidatos hombres y mujeres siempre que sea posible
+
+2.	 Weigth per gender: El método dará un peso u otro a los votos de hombres y mujeres dependiendo del género, y finalmente sumará ambos para realizar el conteo final para cada candidato.
+
+3.	Voter Weight age: Este método lo que hace es agrupar a los votantes entre distintos rangos de edad, y a cada rango asignarle un peso de modo que el resultado sea una ponderación de los votos con un peso de edad a partir del dato original.
+
+4.	County: Este método calcula el resultado en proporcion al numero de votantes por CP de manera que cada provincia que ha votado tiene el mismo poder electoral. (Como este cálculo es en porcentaje, lo máximo que puede aportar una provincia a una option es 100).
+
+5.	Hondt: Metodo de promedio mayor para asignar escaños en sistemas de representación proporcional por listas electorales. Por tanto, en dicho método trabajaremos con listas de partidos politicos y con un número de escaños que será pasado como parámetro.
+
+Este método dispone de un submétodo llamado giveASeat, el cual es necesario para su funcionamiento. Give a seat se encarga en cada iteración de calcular los cocientes para cada partido y se asigna un escaño al partido con cociente mayor. Para la siguiente iteración se recalcula el cociente del partido que acaba de recibir un escaño. Los demás partidos mantienen su cociente ya que no reciben escaño y se repite el proceso.
+
+6.	Equality Province: Este método calcula el resultado de la votación según la comunidad autónoma del candidato, dando más puntuación a los que pertenecen a una comunidad con menos población. Esta funcionalidad también cuenta con un submétodo llamado get map, el cual se encarga de extraer el top de las provincias más pobladas.
+
+Se ha implementado también una vista, llamada postProcHtml.html en la cual a través del método postProcHtml en views.py, podemos probar el correcto funcionamiento de las funcionalidades implementadas, utilizando los datos de nuestro mock.json
+En relación a los tests, hay una totalidad de 23 tests que prueban de maneras distintas y con los suficientes casos de prueba la validez y el correcto funcionamiento de las seis funcionalidades implementadas, a través de comprobar que la entrada que recibimos a partir de un json, proporcione la salida esperada de los datos. Estos tests son ejecutados automaticamente en travis al hacer push en el repositorio remoto, y el 100% de los tests implementados son superados con éxito. 
+
+
+
 ### Indicadores del proyecto<a name="id4"></a>
 
 | Miembros del Equipo | Horas  |Commits | LoC | Test | Issues | Incremento
