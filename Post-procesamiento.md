@@ -16,7 +16,7 @@
 ## Enlaces de interes
 * [Repositorio de código]
 * Sistema desplegado: [Articuno] [Articuno-PostProc]
-* Otros enlaces de interes...
+* Enlaces de Interés: [Acta Fundacional Decide-Articuno-PostProcesamiento](https://drive.google.com/file/d/15jArvXY8gTgs9BS-IBrrob3y1mHetHQ5/view?usp=sharing)
 
 [Repositorio de código]:<https://github.com/egc-articuno/decide/tree/articuno-postproc>
 [Articuno]:<https://decide-articuno.herokuapp.com/ >
