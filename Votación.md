@@ -90,10 +90,15 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 ### Integración con otros equipos
+Se ha realizado un acuerdo de integración con los equipos de Censo, Votación y Cabina. Se ha decidido usar el código postal del candidato como elemento común a integrar por todos los equipos. En el acuerdo se recogen todos los detalles técnicos sobre la integración.
+
 * [Postprocesado](https://github.com/orgs/egc-articuno/teams/postprocesado): **breve descripción de la integración** 
 
 * [Cabina](https://github.com/orgs/egc-articuno/teams/booth):  **breve descripción de la integración** 
 ### Descripción del sistema
+
+Se ha acordado la misma integración con estos grupos.
+
 _**TODO: 1500 PALABRAS**_
 
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
