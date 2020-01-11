@@ -591,6 +591,14 @@ Para finalizar es importante documentar en el apartado de **Descripción del sis
 
 
 ## Entorno de desarrollo<a name="id8"></a>
+Nuestro entorno de desarrollo se ha dividido en el uso  de PyCharm por parte de Ordoño Caro Martín, Pan Collantes Rubén, Hernández Domínguez Jesús y de Visual Studio por parte de Negrón Fernández  Daniel, González González José Miguel y Hermoso Núñez Roberto.
+PyCharm se puede obtener en este enlace: https://www.jetbrains.com/es-es/pycharm/
+Y Visual Studio en el siguiente enlace: https://visualstudio.microsoft.com/es/
+Nuestro entorno de desarrollo también ha contado con el uso de git. 
+El primer paso es clonar el repositorio de github haciendo git clone <enlace del repositorio en github>, en el workspace escogido en nuestra máquina. 
+El segundo paso es abrir la consola e instalar el archivo llamado requirements.txt ejecutando el siguiente comando: pip3 install -r requirements.txt 
+Django 2.0 da error al ser instalado mediante el archivo que hemos mencionado anteriormente, pero ejecutando pip3 install Django==2.0 ese error es solucionado.
+
 
 ## Gestión de incidencias<a name="id9"></a>
 
