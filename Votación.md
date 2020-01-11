@@ -86,7 +86,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 ### Integración con otros equipos
-* [Postprocedo](https://github.com/orgs/egc-articuno/teams/postprocesado): **breve descripción de la integración** 
+* [Postprocesado](https://github.com/orgs/egc-articuno/teams/postprocesado): **breve descripción de la integración** 
 
 * [Cabina](https://github.com/orgs/egc-articuno/teams/booth):  **breve descripción de la integración** 
 ### Descripción del sistema
