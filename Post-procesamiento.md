@@ -27,11 +27,16 @@
 4. [Indicadores del proyecto](#id4)
 5. [Integración con otros equipos](#id5)
 6. [Descripción del sistema](#id6)
-7. [](#id7)
-7. [](#id7)
-7. [](#id7)
-7. [](#id7)
-7. [](#id7)
+7. [Visión global del proceso de desarrollo](#id7)
+8. [Entorno de desarrollo](#id8)
+9. [Gestión de incidencias](#id9)
+10. [Gestión del código fuente](#id10)
+11. [Gestión de la construcción e integración continua](#id11)
+12. [Gestión de liberaciones, despliegue y entregas](#id12)
+13. [Ejercicio de propuesta de cambio](#id13)
+14. [Conclusiones y trabajo futuro](#id14)
+15. [ANEXO I Acuerdo de integración](#id15)
+
 
 
 # Diario del equipo<a name="id1"></a>
