@@ -128,7 +128,10 @@ Céntrese en los aspectos particulares de su proyecto en concreto:
 En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla. 
 
 ### Gestión del código fuente
-Para gestionar el código fuente de nuestro proyecto, se llegó a un acuerdo entre todos los módulos que aceptaron integrarse. Por ejemplo, se estipulo un posible formato a la hora de hacer los commits:
+La gestión del código fuente de este proyecto, se divide en dos. Pues hay partes que han sido acordadas por todos los módulos que aceptaron integrarse y partes que se dejaron a elección de cada módulo para que ellos se organizaran internamente su trabajo.
+
+Uno de los acuerdos que se aceptaron para todos los módulos fue hacer uso de git-flow. Por ello se tuvo que crear la rama develop, donde se debía realizar todas las integraciones con cada uno de los módulos del proyecto antes de pasar el código a la rama master. En esta rama solo pode haber código que esté listo para estar en producción por lo que se decidió bloquearla para que solo los coordinadores de cada módulo pudieran modificarla. Por otro lado, los encargados de realizar la integración de cada módulo en la rama develop son los coordinadores de cada grupo.
+Por otro lado, también se estipulo un formato a seguir para realizar los commits:
 
     <type>(<module>): <subject>
     
@@ -145,9 +148,9 @@ Algunos de los posibles valores de type son:
 - test (adding missing tests, refactoring tests; no production -code change).
 - chore (updating grunt tasks etc; no production code change).
 
-En el valor module se deberá incluir todos los módulos a los que afecte directamente ese commit separados por comas (auth, census, voting, booth, store, mixnet, postproc, visual). En el subject se deberá escribir breve título, en el body se deberá realizar una breve descripción de lo realizado y, por último, en el footer se deberá referenciar a la issue creada en los tableros de github con la que esté relacionada el commit. Por otro lado, además de cumplir este formato se deberán redactar estos commits en inglés.
+En el valor module se deberá incluir todos los módulos a los que afecte directamente ese commit y se deberán separar por comas (auth, census, voting, booth, store, mixnet, postproc, visual). En el valor subject se escribirá un breve título informativo del commit, en el body se deberá realizar una pequeña descripción de lo realizado y, por último, en el footer se tendrá que referenciar a la issue creada en los tableros de github con la que esté relacionada el commit. Por otro lado, además de cumplir este formato se deberán redactar estos commits en inglés.
 
-Esto se explica con mayor detalle en el [README](https://github.com/egc-articuno/decide/blob/develop/README.md) que se encuentra en la rama develop. Un ejemplo de formato de commit para una feature del módulo de votación podría ser el siguiente.
+Lo anterior se explica con mayor detalle en el [readme](https://github.com/egc-articuno/decide/blob/develop/README.md) que se encuentra en la rama develop. Un ejemplo de formato de commit para una feature del módulo de votación podría ser el siguiente.
 
     <fear>(voting): Check the blanck voting operation.
     
@@ -155,11 +158,9 @@ Esto se explica con mayor detalle en el [README](https://github.com/egc-articuno
 
     Close #92
 
-En la rama principal de nuestro módulo, denominada [voting](https://github.com/egc-articuno/decide/commits/voting) se pueden ver más ejemplos de como se ha seguido el formato de los commits.
+En la rama principal de nuestro módulo, [voting](https://github.com/egc-articuno/decide/commits/voting) se pueden ver más ejemplos de cómo se ha seguido el formato de los commits.
 
-En cuanto a la gestión de código a nivel del proyecto general se decidió hacer uso de git-flow. Por ello se creó la rama develop, donde se realizarían todas las integraciones con cada uno de los módulos del proyecto antes de pasarse a la rama master. En esta rama solo podrá haber código que esté listo para estar en producción por lo que se decidió bloquearla para que solo los coordinadores de cada módulo pudieran modificarla. Por otro lado, los encargados de realizar la integración en la rama develop serán los coordinadores de cada módulo.
-
-Respecto a la gestión del código a nivel de modulo optamos por que cada módulo se organizará internamente como viese necesario. En nuestro caso, en el módulo de votación optamos por crear una rama denominada voting para que actuase como rama develop y ser ahí donde se irá uniendo todo el código realizado por los miembros de este módulo antes de integrarnos con develop. Cada miembro del equipo se creo una rama con el siguiente formato: voting-uvus. Una vez acabada una funcionalidad completa se deberá integrar dicha funcionalidad a la rama principal. Antes de realizar esta acción se debía informar al resto de integrantes del equipo, para que después de realizar la integración se trajeran la rama principal a su rama individual y así evitar conflictos futuros. Por otro lado, antes de subir la integración se deberá comprobar que la funcionalidad añadida y el resto de las funcionalidades ya integradas no hayan sido modificadas y funcionen correctamente. 
+Como bien se indicó al principio de este apartado, se decidió que la gestión del código fuente de cada módulo fuera decisión interna del equipo. En nuestro caso, en el módulo de votación optamos por crear una rama denominada voting para que actuase como rama develop y ser ahí donde se irá uniendo todo el código realizado por los miembros de este módulo antes de integrarnos con develop. Por otro lado, cada miembro del equipo se creó una rama con el siguiente formato: voting-uvus. Cada miembro trabajaría en su rama correspondiente y una vez acabada una funcionalidad completa se debe integrar dicha funcionalidad a la rama principal, voting. Antes de realizar esta acción se debe de informar al resto de integrantes del equipo, para que después de realizar la integración se trajeran la rama principal a su rama individual y así evitar conflictos futuros. Por otro lado, antes de subir su funcionalidad en la rama voting deberá comprobar que la funcionalidad añadida y el resto de las funcionalidades ya integradas no hayan sido modificadas y funcionen correctamente.
 
 Además de integrarnos con el resto de los módulos, se ha creado un [orgianización](https://github.com/egc-articuno-voting/decide) aparte (ANTONIO SANCHEZ)...
 
