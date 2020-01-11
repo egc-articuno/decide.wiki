@@ -116,7 +116,7 @@ Los cambios implementados en el desarrollo del proyecto son:
 - Modificar todos los test del módulo de almacenamiento.
 - Realizar test con selenium
 
-El primer cambio que tuvimos que realizar en el proyecto fue modificar por completo el modelo del módulo de votación como bien se ha explicado anteriormente. Una vez modificado se creo una issue mencionando al módulo afectado, en este caso [post-procesado](https://github.com/orgs/egc-articuno/teams/postprocesado). En este [enlace](https://github.com/egc-articuno/decide/issues/22) se podrá acceder a dicha issue y ver el Json propuesto.
+El primer cambio que tuvimos que realizar en el proyecto fue modificar por completo el modelo del módulo de votación como bien se ha explicado anteriormente. Una vez modificado se creo una issue mencionando al módulo afectado, en este caso [post-procesado](https://github.com/orgs/egc-articuno/teams/postprocesado) y [cabina](https://github.com/orgs/egc-articuno/teams/booth). En estos enlaces se podrá acceder a dichas issues y ver el Json propuesto respectivamente, [issue post-procesado](https://github.com/egc-articuno/decide/issues/22) y [issue cabina](https://github.com/egc-articuno/decide/issues/21).
 
 =============================
 
