@@ -622,6 +622,171 @@ Para instalar heroku y travis:
 
 
 ## Gestión de incidencias<a name="id9"></a>
+La incidencias son gestionadas a través de las issues de GitHub, todos los miembros de la organización han de tener una cuenta para ello.
+#### Incidencias Internas
+A nivel interno, las incidencias (issues) son creadas por el Project Manager (PM) del equipo. Estas issues son creadas dentro del [proyecto de nuestro módulo](https://github.com/egc-articuno/decide/projects/1). El PM también asigna un responsable a cada issue y le añade las etiquetas que crea correspondiente dentro de las siguientes opciones:
+- ```Bug```: Algo no funciona correctamente.
+- ```Documentation```: Tarea relacionada con documentación.
+- ```Enhancement```: Nueva característica a implementar.
+- ```Integration```: Tarea relacionada con la integración entre los equipos.
+- ```Test```: Tarea relacionada con test.
+- ```Wontfix```: No se va a trabajar mas en esta incidencia.
+
+Además de estas etiquetas, hay etiquetas de prioridad y de módulo:
+- ```Priority: high```: Prioridad alta
+- ```Priority: low```: Prioridad baja
+- ```Priority: medium```: Prioridad media
+
+- ```Auth```: Autenticación
+- ```Booth```: Cabina
+- ```Census```: Censo
+- ```Postproc```: Post-procesamiento
+- ```Voting```: Votación
+
+Cuando la persona responsable de una issue o cualquier otro miembro del equipo realiza un commit relacionado con una incidencia, se señala la incidencia en el ```<footer>``` del commit, como se indica en la plantilla de los commits. También se puede señalar de forma inversa, es decir, especificar el id del commit en la descripción de la incidencia.
+
+#### Incidencias Externas
+Las incidencias externas son gestionadas de manera similar a las internas. Para las incidencias que afectan a varios módulos o son generales del proyecto, se ha creado otro proyecto donde alojarlas y que todos los equipos tengan igual acceso y tengan una visibilidad apropiada. Las issues creadas bajo estas condiciones siguen teniendo que ser asignadas a, como mínimo, un responsable y tener sus etiquetas correspondientes. Cualquier miembro de la organización puede aportar información a estas incidencias y añadirse como responsable para señalar que está trabajando en ella o va a trabajar en un futuro.
+
+#### Plantillas
+Se han usado las mismas plantillas a nivel interno y externo. Se han especificado tres plantillas distintas según el tipo de incidencia que se quiera registrar:
+- __Bug__: Se creará una incidencia cuando un miembro del equipo encuentre algún error o se encuentre con un problema que no sabe solucionar, pudiendo así pedir ayuda mediante este procedimiento o asignándole la tarea a quien tenga asignada ya esa competencia.
+- **Característica (Feature)**: Este tipo de incidencias están dedicadas a soluciones o implementaciones de características nuevas en el sistema.
+- **Pull Request**: Únicamente se crearán cuando se vaya a realizar un pull request y se quiera documentar correctamente.
+
+##### Plantilla para Bugs
+```
+---
+name: Bug report
+about: Create a report to help us improve
+title: "[BUG]"
+labels: bug
+assignees: ''
+
+---
+
+## Expected Behavior
+<!--- Tell us what should happen -->
+
+## Current Behavior
+<!--- Tell us what happens instead of the expected behavior -->
+
+## Possible Solution
+<!--- Not obligatory, but suggest a fix/reason for the bug, -->
+
+## Steps to Reproduce
+<!--- Provide a link to a live example, or an unambiguous set of steps to -->
+<!--- reproduce this bug. Include code to reproduce, if relevant -->
+1.
+2.
+3.
+4.
+
+## Context (Environment)
+<!--- How has this issue affected you? What are you trying to accomplish? -->
+<!--- Providing context helps us come up with a solution that is most useful in the real world -->
+
+<!--- Provide a general summary of the issue in the Title above -->
+
+## Detailed Description
+<!--- Provide a detailed description of the change or addition you are proposing -->
+
+## Possible Implementation
+<!--- Not obligatory, but suggest an idea for implementing addition or change -->
+```
+
+Esta plantilla se usa para crear incidencias sobre problemas o fallos del sistema. Es muy importante que se use de manera adecuada y se rellenen sus campos correctamente debido a que la información aportada suele ser muy relevante a la hora de resolver el problema a tratar. 
+La plantilla consta de los siguientes campos:
+- **Tabla resumen**: Tabla en la que se pone la información básica de la incidencia.
+-  **Expected Behavior** (Comportamiento esperado): En este apartado se ha de explicar como debería funcionar el sistema de forma normal, como si no hubiera ningún problema.
+- **Current Behavior** (Comportamiento actual): Comportamiento actual del sistema, es decir, error o problema que ha ocurrido y que ha llevado a crear esta issue.
+- **Possible solution** (Posible solución): Posible solucion al bug.
+- **Steps to reproduce** (Pasos para reproducir): Pasos que ha de seguir un miembro del equipo para reproducir y observar el bug, es importante explayarse lo máximo posible en este apartado, ya que si no se consigue reproducir el error es probable que no se llegue a solucionar.
+
+
+
+##### Plantilla para nuevas características
+```
+---
+name: Feature request
+about: Suggest an idea for this project
+title: "[FEATURE]"
+labels: enhancement
+assignees: ''
+
+---
+
+NOTE: ISSUES ARE NOT FOR CODE HELP - Ask for Help at https://stackoverflow.com
+
+**In what module are you working on? Specify**
+Booth, Mixnet, Voting....
+
+**What is about your new feature? Please describe.**
+A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
+
+**Describe the solution you'd like**
+A clear and concise description of what you want to happen.
+
+**Describe alternatives you've considered**
+A clear and concise description of any alternative solutions or features you've considered.
+
+**Additional context**
+```
+---
+
+Esta plantilla se usa para crear incidencias sobre nuevas características a implementar en el sistema. Es importante que se asigne al responsable de la implementación y que este continué documentando la issue cuando sea necesario. 
+La plantilla consta de los siguientes campos:
+- **Tabla resumen**: Tabla en la que se pone la información básica de la incidencia.
+- **Modulo**: En este campo se especifica el módulo donde ocurre el problema o es necesaria la implementación.
+- **Descripción**: Una descripción clara y concisa del problema o característica a implementar.
+- **Solución**: Una descripción breve y lo más precisa posible de lo que se quiere conseguir.
+- **Alternativas**: Alternativas a lo expuesto anteriormente
+- **Información adicional**: En este campo se puede añadir información adicional o capturas de pantalla relevantes.
+
+##### Plantilla para Pull Request
+```
+---
+name: Pull request template
+about: New fuatures and bug fixing allowed
+title: "[Pull request]"
+labels: integration
+assignees: ''
+
+---
+
+## Description
+<!--- Describe your changes in detail -->
+
+## Related Issue
+<!--- This project only accepts pull requests related to open issues -->
+<!--- If suggesting a new feature or change, please discuss it in an issue first -->
+<!--- If fixing a bug, there should be an issue describing it with steps to reproduce -->
+<!--- Please link to the issue here: -->
+
+## Motivation and Context
+<!--- Why is this change required? What problem does it solve? -->
+<!--- If it fixes an open issue, please link to the issue here. -->
+
+## How Has This Been Tested?
+<!--- Please describe in detail how you tested your changes. -->
+<!--- Include details of your testing environment, and the tests you ran to -->
+<!--- see how your change affects other areas of the code, etc. -->
+
+## Screenshots (if appropriate):
+```
+Esta plantilla se usa para las solicitudes de Pull Request de Git. Según la organización de los equipos, para modificar la rama master ha de hacerse un Pull Requests, y este debe aceptarse por dos coordinadores, además de pasar los test.
+La plantilla consta de los siguientes campos:
+- **Tabla resumen**: Tabla en la que se pone la información básica de la incidencia.
+- **Descripción**: Una descripción detallada de los cambios.
+- **Incidencia/s relacionada/s**: Se han de especificar las issues correspondientes al los cambios.
+- **Motivación y contexto**: Alternativas a lo expuesto anteriormente
+- **¿Como ha sido testado?**: En este campo se especifica en detalle como se han testado los cambios, incluyendo detalles del entorno de testeo, los test que se han hecho y cualquier información que se considere relevante.
+- **Imágenes**: Se pueden incluir capturas de pantalla en caso de que se considere necesario.
+
+#### Ejemplos reales
+[Issue creada para el método de post procesamieno que usa el código postal de los votantes](https://github.com/egc-articuno/decide/issues/37).
+
+[Issue creada por un Bug relacionado con el módulo usado para extraer información de los códigos postales](https://github.com/egc-articuno/decide/issues/33).
 
 ## Gestión del código fuente<a name="id10"></a>
 A la hora de gestionar el código fuente, hay partes que han sido acordadas por el grupo completo, entre todos los módulos que se van a integrar, como el formato de los commits, partes acordadas por nuestro módulo, y otra serie de cuestiones, como el cliente de Git a usar, que han sido decisión personal de cada miembro. 
