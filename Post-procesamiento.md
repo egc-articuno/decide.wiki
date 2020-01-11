@@ -223,6 +223,8 @@ Nuestro grupo es diferenciado del resto por el nombre “Articuno” y nuestro s
 
 6.	Equality Province: Este método calcula el resultado de la votación según la comunidad autónoma del candidato, dando más puntuación a los que pertenecen a una comunidad con menos población. Esta funcionalidad también cuenta con un submétodo llamado get map, el cual se encarga de extraer el top de las provincias más pobladas.
 
+Todos estas funcionalidades se pueden encontrar definidas en el apartado de "Descripción del Sistema" con mayor detalle y con el método implementado correspondiente.
+
 Se ha implementado también una vista, llamada postProcHtml.html en la cual a través del método postProcHtml en views.py, podemos probar el correcto funcionamiento de las funcionalidades implementadas, utilizando los datos de nuestro mock.json.
 
 En relación a los tests, hay una totalidad de 23 tests que prueban de maneras distintas y con los suficientes casos de prueba la validez y el correcto funcionamiento de las seis funcionalidades implementadas, a través de comprobar que la entrada que recibimos a partir de un json, proporcione la salida esperada de los datos. Estos tests son ejecutados automaticamente en travis al hacer push en el repositorio remoto, y el 100% de los tests implementados son superados con éxito. 
