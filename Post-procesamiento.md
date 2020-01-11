@@ -571,6 +571,8 @@ Todos los integrantes de la organización tiene acceso al panel de travis de las
  * Código no usado menor estricto que el 5%
  * 100% test pasados
  * Build pasada en travis
+![Codacy Articuno](https://i.ibb.co/ZhBJQVD/3.png)
+En la foto anterior se muestra una captura de las métricas arrojadas por Codacy. En ella podemos ver algunas de los indicadores de calidad para nuestra build y ser puede comprobar como, para ese caso, la build cumple los indicadores.
 
 Tras que una build haya logrado el estado de ``Passed`` se automatiza el proceso de despliegue en la plataforma Heroku.
 
@@ -582,7 +584,8 @@ De forma paralela tenemos dos despliegues:
 
 Todo esto está configurado en el archivo ``.travis.yml`` donde indicada todas las acciones a realizar para poder lograr todo lo comentado anteriormente.
 
-``` dist: xenial
+```yml
+ dist: xenial
 services:
 - postgresql
 addons:
