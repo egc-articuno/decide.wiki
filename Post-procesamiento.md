@@ -590,15 +590,15 @@ En la anterior imagen podemos observar nuestra rama principal obtenida de Travis
 4. Todo el mundo puede ver lo que está pasando.
 
 ![Travis Builds dashboard](https://i.ibb.co/cDLcjJz/2.png)
-Todos los integrantes de la organización tiene acceso al panel de travis de las distintas Builds. Como lo comentado anteriormente, podemos consultar todas las ramas de nuestro repositorio y navegar por las distintas Builds consultando los logs de ellas.
+Todos los integrantes de la organización tiene acceso al panel de travis de las distintas builds. Como lo comentado anteriormente, podemos consultar todas las ramas de nuestro repositorio y navegar por las distintas builds consultando los logs de ellas.
 
 5. Automatizar los despliegues en la plataforma Heroku. Cuando una build esta ``Passed`` se automatiza el despliegue en Heroku para la rama Develop. De forma aislada, hemos configurado nuestro proyecto para que cuando la build esta ``Passed`` dentro de la rama postproc-deployment se despliega nuestra app Heroku de forma aislada.[ver a continuación despliegues paralelos]
-6. Automatizar el análisis del código en la plataforma Codacy para obtener indicadores de calidad de las builds. Se han establecido una serie de indicadores para comprobar la calidad de los builds. Estos indicadores nos lo arroja Codacy y, consideraremos que una build no tiene la calidad aceptable cuando NO se cumplan todos los casos siguientes:
- * Cobertura de los test mayor que el 65%
- * Complejidad ciclomática menor estricto que 8%
- * Código duplicado menor estricto que el 15%
- * Código no usado menor estricto que el 5%
- * 100% test pasados
+6. Automatizar el análisis del código en la plataforma Codacy para obtener indicadores de calidad de las builds. Se han establecido una serie de indicadores para comprobar la calidad de las builds. Estos indicadores nos lo arroja Codacy y, consideraremos que, una build no tiene la calidad aceptable cuando algunos de los indicadores siguientes NO se cumpplen:
+  * Cobertura de los test mayor que el 65%
+  * Complejidad ciclomática menor estricto que 8%
+  * Código duplicado menor estricto que el 15%
+  * Código no usado menor estricto que el 5%
+  * 100% test pasados
  * Build pasada en travis
 ![Codacy Articuno](https://i.ibb.co/ZhBJQVD/3.png)
 En la foto anterior se muestra una captura de las métricas arrojadas por Codacy. En ella podemos ver algunas de los indicadores de calidad para nuestra build y ser puede comprobar como, para ese caso, la build cumple los indicadores.
