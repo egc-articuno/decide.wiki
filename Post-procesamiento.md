@@ -591,13 +591,34 @@ Para finalizar es importante documentar en el apartado de **Descripción del sis
 
 
 ## Entorno de desarrollo<a name="id8"></a>
-Nuestro entorno de desarrollo se ha dividido en el uso  de PyCharm por parte de Ordoño Caro Martín, Pan Collantes Rubén, Hernández Domínguez Jesús y de Visual Studio por parte de Negrón Fernández  Daniel, González González José Miguel y Hermoso Núñez Roberto.
+
+Antes que nada cabe hablar que el lenguaje de programación seleccionado para el desarrollo de Decide es Python. Para poder programar con este lenguaje en tu dispositivo conviene aclarar que programas necesitas para poder empezar a desarrollar con Python:
+Python, el propio lenguaje(La versión utilizada es la 3.6) . El cual puede ser descargado a través del siguiente enlace: https://www.python.org/downloads/
+Una base de datos, la cual en nuestro caso ha sido PostgreSQL (la versión utilizada es 9.4).
+Se necesita instalar Psycopg2 en el ordenador para poder utilizar PostgreSQL con Python. Para ello ejecutamos el comando: pip install psycopg2
+Para instalar PostgreSQL ejecutamos: sudo apt-get install postgresql 
+Como ayuda en el proceso de instalación, si nos surge alguna duda sobre qué tenemos instalado y qué no, podemos ejecutar pip3 freeze, y devolverá una lista por consola de todo lo instalado hasta el momento
+Antes de crear la base de datos y su respectivo usuario es necesario arrancar PostgreSQL ejecutando el siguiente comando:
+sudo service postgresql start 
+Una vez que nuestra base de datos esté funcionando, procedemos a crear la base de datos y el usuario ejecutando:
+- sudo su – postgres 
+- psql -c "create user decide with password 'decide'" 
+- psql -c "create database decide owner decide" 
+Para comprobar que todo el entorno ha sido instalado correctamente es recomendable seguir los pasos propuestos en el siguiente enlace: https://github.com/wadobo/decide/wiki/Como-funciona-Decide
+Nuestro entorno de desarrollo se ha dividido en el uso de PyCharm por parte de Ordoño Caro Martín, Pan Collantes Rubén, Hernández Domínguez Jesús y de Visual Studio por parte de Negrón Fernández  Daniel, González González José Miguel y Hermoso Núñez Roberto.
 PyCharm se puede obtener en este enlace: https://www.jetbrains.com/es-es/pycharm/
 Y Visual Studio en el siguiente enlace: https://visualstudio.microsoft.com/es/
 Nuestro entorno de desarrollo también ha contado con el uso de git. 
 El primer paso es clonar el repositorio de github haciendo git clone <enlace del repositorio en github>, en el workspace escogido en nuestra máquina. 
-El segundo paso es abrir la consola e instalar el archivo llamado requirements.txt ejecutando el siguiente comando: pip3 install -r requirements.txt 
+El segundo paso es abrir la consola e instalar el archivo llamado requirements.txt ejecutando el siguiente comando: pip3 install -r requirements.txt (Este comando es necesario ejecutarlo desde la primera carpeta de decide)
 Django 2.0 da error al ser instalado mediante el archivo que hemos mencionado anteriormente, pero ejecutando pip3 install Django==2.0 ese error es solucionado.
+
+
+Para instalar heroku y travis:
+curl https://cli-assets.heroku.com/install.sh | sh
+- sudo apt install ruby-dev (Si da algunos fallos, hacer luego: sudo apt update)
+- sudo gem install travis -v 1.8.10 --no-rdoc --no-ri
+
 
 
 ## Gestión de incidencias<a name="id9"></a>
