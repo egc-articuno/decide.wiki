@@ -432,122 +432,128 @@ se presentará un ejercicio con una propuesta concreta de cambio en la que a par
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
 
 # Actas de reunión
+- Total de reuniones: TR
+- Total de reuniones presenciales: TRP
+- Total de reuniones virtuales: TRV
+- Total de tiempo empleado en reuniones presenciales: TTRP
+- Total de tiempo empleado en reuniones virtuales: TTRP
+
 ## Actas de reunión de todos los módulos
-**ACTA 14-10-2019**
+**ACTA 2019-01**
 
-Asistentes:
-- de la flor Bonilla, Álvaro (Votación)
-- Salvat Pérez, Antonio Manuel (Votación)
-- 
+- Asistentes:
+  - de la flor Bonilla, Álvaro (Votación)
+  - Salvat Pérez, Antonio Manuel (Votación)
 
-Hora: 17:30
 
-Lugar: Escuela Técnica Superior de Ingeniería Informática
+- Hora: 17:30
 
-Puntos del día y acuerdos:
-- Días de integración
-- Formato de los commits
+- Lugar: Escuela Técnica Superior de Ingeniería Informática
+
+- Puntos del día y acuerdos:
+  - Días de integración
+  - Formato de los commits
 
 ## Actas de reunión del módulo de votación
-**ACTA 18-10-2019**
+**ACTA 2019-03**
 
-Asistentes:
-- de la flor Bonilla, Álvaro
-- Fernández Benjumea, Carmen
-- Salvat Pérez, Antonio Manuel
-- Sánchez Hipona, Antonio
+- Asistentes:
+  - de la flor Bonilla, Álvaro
+  - Fernández Benjumea, Carmen
+  - Salvat Pérez, Antonio Manuel
+  - Sánchez Hipona, Antonio
 
-Hora: 11:30
+- Hora: 11:30
 
-Lugar: Escuela Técnica Superior de Ingeniería Informática
+- Lugar: Escuela Técnica Superior de Ingeniería Informática
 
-Puntos del día y acuerdos:
-- Decidir los roles de cada uno de los miembros de equipo.
-- Acordar como trabajaremos internamente en el equipo.
-- Comprobar que todos los miembros del equipo son capaces de desplegar decide.
-- Primeras propuestas de mejoras del proyecto.
+- Puntos del día y acuerdos:
+  - Decidir los roles de cada uno de los miembros de equipo.
+  - Acordar como trabajaremos internamente en el equipo.
+  - Comprobar que todos los miembros del equipo son capaces de desplegar decide.
+  - Primeras propuestas de mejoras del proyecto.
 
-**ACTA 22-11-2019**
+**ACTA 2019-04**
 
-Asistentes:
-- de la flor Bonilla, Álvaro
-- Fernández Benjumea, Carmen
-- Salvat Pérez, Antonio Manuel
-- Sánchez Hipona, Antonio
+- Asistentes:
+  - de la flor Bonilla, Álvaro
+  - Fernández Benjumea, Carmen
+  - Salvat Pérez, Antonio Manuel
+  - Sánchez Hipona, Antonio
 
-Hora: 17:00
+- Hora: 17:00
 
-Lugar: Escuela Técnica Superior de Ingeniería Informática
+- Lugar: Escuela Técnica Superior de Ingeniería Informática
 
-Puntos del día y acuerdos:
-- Propuestas de mejoras del projecto definitivas.
-- Investigación conjunta del código fuente del módulo de votación.
+- Puntos del día y acuerdos:
+  - Propuestas de mejoras del projecto definitivas.
+  - Investigación conjunta del código fuente del módulo de votación.
 
-**ACTA 02-12-2019**
+**ACTA 2019-05**
 
-Asistentes:
-- de la flor Bonilla, Álvaro
-- Fernández Benjumea, Carmen
-- Salvat Pérez, Antonio Manuel
-- Sánchez Hipona, Antonio
+- Asistentes:
+  - de la flor Bonilla, Álvaro
+  - Fernández Benjumea, Carmen
+  - Salvat Pérez, Antonio Manuel
+  - Sánchez Hipona, Antonio
 
-Hora: 18:00
+- Hora: 18:00
 
-Lugar: Escuela Técnica Superior de Ingeniería Informática
+- Lugar: Escuela Técnica Superior de Ingeniería Informática
 
-Puntos del día y acuerdos:
-- Reparto de issues.
-- Acordar un día para realizar un seguimiento del proyecto.
+- Puntos del día y acuerdos:
+  - Reparto de issues.
+  - Acordar un día para realizar un seguimiento del proyecto.
 
-**ACTA 28-12-2019**
+**ACTA 2019-06**
 
-Asistentes:
-- de la flor Bonilla, Álvaro
-- Fernández Benjumea, Carmen
-- Salvat Pérez, Antonio Manuel
-- Sánchez Hipona, Antonio
+- Asistentes:
+  - de la flor Bonilla, Álvaro
+  - Fernández Benjumea, Carmen
+  - Salvat Pérez, Antonio Manuel
+  - Sánchez Hipona, Antonio
 
-Hora: 12:00
+- Hora: 12:00
 
-Lugar: No presencial - Discord
+- Lugar: No presencial - Discord
 
-Puntos del día y acuerdos:
-- Solventar dudas encontradas.
-- Examinar el estado en el que se encuentra el projecto.
-- Acordar un día para realizar el segundo seguimiento del proyecto.
+- Puntos del día y acuerdos:
+  - Solventar dudas encontradas.
+  - Examinar el estado en el que se encuentra el projecto.
+  - Acordar un día para realizar el segundo seguimiento del proyecto.
 
 
-**ACTA 07-01-2020**
+**ACTA 2019-07**
 
-Asistentes:
-- de la flor Bonilla, Álvaro
-- Fernández Benjumea, Carmen
-- Salvat Pérez, Antonio Manuel
-- Sánchez Hipona, Antonio
+- Asistentes:
+  - de la flor Bonilla, Álvaro
+  - Fernández Benjumea, Carmen
+  - Salvat Pérez, Antonio Manuel
+  - Sánchez Hipona, Antonio
 
-Hora: 10:30
+- Hora: 10:30
 
-Lugar: Escuela Técnica Superior de Ingeniería Informática
+- Lugar: Escuela Técnica Superior de Ingeniería Informática
 
-Puntos del día y acuerdos:
-- Examinar el estado en el que se encuentra el projecto.
-- Solventar dudas encontradas.
+- Puntos del día y acuerdos:
+  - Examinar el estado en el que se encuentra el projecto.
+  - Solventar dudas encontradas.
 
-**ACTA 11-01-2020**
+**ACTA 2019-08**
 
-Asistentes:
-- de la flor Bonilla, Álvaro
-- Fernández Benjumea, Carmen
-- Salvat Pérez, Antonio Manuel
-- Sánchez Hipona, Antonio
+- Asistentes:
+  - de la flor Bonilla, Álvaro
+  - Fernández Benjumea, Carmen
+  - Salvat Pérez, Antonio Manuel
+  - Sánchez Hipona, Antonio
 
-Hora: 16:30
+- Hora: 16:30
 
-Lugar: No presencial - Discord
+- Lugar: No presencial - Discord
 
-Puntos del día y acuerdos:
-- Realizar reparto de la documentación.
-- Testear la rama develop después de la integración
+- Puntos del día y acuerdos:
+  - Realizar reparto de la documentación.
+  - Testear la rama develop después de la integración
 
 
 
