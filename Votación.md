@@ -111,8 +111,7 @@ Miembro del equipo  | Horas | Commits | Merge| LoC | Test | Issues | Incremento 
 [Salvat Pérez, Antonio Manuel](https://github.com/antoniosp7) | 66 | 9 | 3 | 1408 | 6 | 8 | Implementación de votaciones para el congreso y la presidencia
 **TOTAL** | 266 | 40 | 15| 8428 | 22 | 41 | 
 
-Han sido computados los test de selenium para el computo de líneas.
-
+Han sido computados los test de selenium para el computo de líneas. Para este recuento ha sido usada la función git fame.
 ![lines](https://cdn.discordapp.com/attachments/635485178629718046/665997912467308544/unknown.png)
 
 ### Integración con otros equipos
