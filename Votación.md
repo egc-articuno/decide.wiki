@@ -1013,15 +1013,33 @@ Y por último modificamos el archivo serializers.py.
 ![serializers](https://i.imgur.com/VpiGDyB.png)
 
 Para comprobar que todo lo anterior funciona correctamente:
-1. Debemos activar nuestro entorno virtual: source nombredelentorno/bin/activate
-2. Entramos en la segunda carpeta de decide: cd decide 
+1. Debemos activar nuestro entorno virtual: 
+
+   source nombredelentorno/bin/activate
+
+2. Entramos en la segunda carpeta de decide: 
+
+   cd decide 
+
 3. Borramos la base de datos para que no cree conflicto por haber modificado el modelo.
+
    sudo su - postgres
+
    psql -c "drop database decide"
+
    psql -c "create database decide"
-4. Migramos la base de datos: python manage.py migrate --run -syncdb
-5. Creamos un usuario: python manage.py createsuperuser
-6. Lanzamos la aplicación: python manage.py runserver
+
+4. Migramos la base de datos: 
+
+   python manage.py migrate --run -syncdb
+
+5. Creamos un usuario: 
+
+   python manage.py createsuperuser
+
+6. Lanzamos la aplicación: 
+
+   python manage.py runserver
 
 ![comandos_1](https://i.imgur.com/RkO5qwm.png)
 
