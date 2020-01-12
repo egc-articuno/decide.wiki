@@ -17,3 +17,4 @@
 ## Documentation
 
 * [Translation of the booth](https://github.com/egc-articuno/decide/wiki/Documentation-of-the-booth-translation)
+* [Angular](https://github.com/egc-articuno/decide/wiki/Documentation-of-the-booth-translation)
