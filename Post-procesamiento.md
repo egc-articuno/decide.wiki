@@ -517,6 +517,40 @@ El código del método es el siguiente:
             out.append(a)
         return Response(out)
 ```
+
+### Método de County Equality
+Este método se pensó para aprovechar el uso del módulo de extracción de datos de geolocalización pgeocode. El objetivo de usar este método es dar el mismo poder electoral a todas las provincias que participan en la votación, usando el código postal de los votantes.
+Para asegurar que todas las provincias tienen el mismo poder electoral, se realiza un calculo en porcentaje de los votos que aporta cada provincia, y se usa ese porcentaje como el resultado de la votación, por lo que el máximo poder de elección que tiene una provincia, numéricamente, es 100. Para obtener el resultado, lo primero que se realiza es un conteo de los votos por CP. Después, se calcula el porcentaje que aporta cada provincia a cada opción posible, usando el conteo anterior, y se suman, obteniendo así el resultado para cada opción.
+```
+def county(self, options):  
+    out = []  
+    county_votes = {}  
+    nomi = pgeocode.Nominatim('ES')  
+  
+    for opt in options:  
+        for cp, votes in opt['votes'].items():  
+            county = nomi.query_postal_code(cp)['county_name']  
+  
+            if county in county_votes:  
+                county_votes[county] = county_votes[county] + opt['votes'][cp]  
+            else:  
+                county_votes[county] = opt['votes'][cp]  
+  
+    for opt in options:  
+        result = 0  
+  for cp, votes in opt['votes'].items():  
+            county = nomi.query_postal_code(cp)['county_name']  
+            county_percent = round(votes / county_votes[county] * 100)  
+            result += county_percent  
+        out.append({  
+            **opt,  
+  'postproc': result,  
+  });  
+  
+    out.sort(key=lambda x: -x['postproc'])  
+    return Response(out)
+```
+
 ## Visión global del proceso de desarrollo<a name="id7"></a>
 
 Lo primero y lo mas importante es analizar si es posible integrarlo con el resto de los módulos y si además se puede integrar la propuesta sin necesidad de modificar Mixnet, ya que no hay nadie a cargo de ese módulo. Por ejemplo, para el método de County, que hace un recuento de los votos según el código postal de los votantes, fue de hecho la primera opción para integrarnos como grupo, pero finalmente tuvimos que seleccionar otro método para integrarnos debido a que para hacer dicho post procesamiento sería necesario modificar el módulo de Mixnet, y no hay nadie en ese módulo, pero igualmente se implementó.
