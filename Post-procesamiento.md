@@ -252,11 +252,11 @@ En relación a los tests, hay una totalidad de 23 tests que prueban de maneras d
 
 | Miembros del Equipo | Horas  |Commits | LoC | Test | Issues | Incremento
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
-| [Ordoño Caro, Martín]    | Contenido | Contenido | Contenido |Contenido | Contenido | County |
-| [Negrón Fernández, Daniel]    | Contenido | Contenido | Contenido |Contenido | Contenido | Weight per gender |
-| [Hernández Domínguez, Jesús]     | Contenido | Contenido | Contenido |Contenido | Contenido | Voter Weight age |
-| [Pan Collantes, Rubén]     | 50 | 16 | 254 |4 | 2 | Parity |
-| [González González, José Miguel]     | 45| 22| 190|3| 4| Hondt |
+| [Ordoño Caro, Martín]    | Contenido | 13 | 202 |Contenido | Contenido | County |
+| [Negrón Fernández, Daniel]    | 17 | 303 | Contenido |Contenido | Contenido | Weight per gender |
+| [Hernández Domínguez, Jesús]     | Contenido | 6 | 199 |Contenido | Contenido | Voter Weight age |
+| [Pan Collantes, Rubén]     | 50 | 15 | 254 |4 | 2 | Parity |
+| [González González, José Miguel]     | 45| 16 | 192 |3| 4| Hondt |
 | [Hermoso Núñez, Roberto]      | 45 | 17 | 543 | 9 | 2 | Equality Province |
 | Total | horas | Contenido | Contenido |Contenido | Contenido | Contenido |
 
