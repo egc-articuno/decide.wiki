@@ -1031,7 +1031,7 @@ Con la aplicación ya desplegada podremos comprobar que dicha modificación func
 
 ![f_3](https://i.imgur.com/ZEyCbI4.png)
 
-Por último, hay que subir los cambios realizados siguiendo el formato de commits. Dicho commit lo hemos realizado en un [organización externa](https://github.com/egc-articuno-voting/decide/tree/master/decide).
+Por último, hay que subir los cambios realizados siguiendo el formato de commits. Dicho commit lo hemos realizado en una [organización externa](https://github.com/egc-articuno-voting/decide/tree/master/decide).
 
 ![comandos_3](https://i.imgur.com/EuAHFql.png)
 
@@ -1046,6 +1046,17 @@ En esta ocasión, como no es un fallo en sí, sino la no modificación de los te
 
 ![Image](https://i.imgur.com/Tnf2Wee.png)
 
+Al dar un error al ejecutarse los test, pudimos darnos cueenta que había un error en el modelo cambiado antes. Habíamos utilizado la variable c cuando la variable correcta era p.
+
+![Image](https://i.imgur.com/g0OdqAN.png)
+
+Por otro lado, también se teniene que modificar el método de los test para crear candidatos en un partido político ya que hemos añadido un nuevo atributo.
+
+![Image](https://i.imgur.com/rgtzywh.png)
+
+Una vez corregido el test, hay que subir los cambios realizados siguiendo el formato de commits. Dicho commit lo hemos realizado en una [organización externa](https://github.com/egc-articuno-voting/decide/tree/master/decide).
+
+![Image](https://i.imgur.com/7LShdA8.png)
 
 ### Conclusiones y trabajo futuro
 #### Conclusiones
