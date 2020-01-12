@@ -727,6 +727,18 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
 ### Conclusiones y trabajo futuro
+#### Conclusiones
+##### Automatización de pruebas
+La automatización de pruebas con travis ha sido clave para conocer el estado del proyecto en todo momento.
+
+##### Formato de los commits
+Preestablecer un formato para los mensajes de los commits ha sido muy útil, sobre todo a la hora de integrarnos con el resto de módulos, ya que en todo momento queda claro qué añade cada commit y quién es el responsable.
+
+##### Formato de las issues
+Al igual que con los commits, ha sido de gran ayuda preestablecer un formato de issues en el repositorio de la organización. Cabe destacar que también se añadieron las etiquetas correspondientes para detectar rápidamente de qué trata el contenido de cada issue.
+
+### Trabajo futuro
+
 En lo referente a trabajo futuro, como equipo hemos pensado que, como más útil las funciones más necesarias para una futura implementación podrían dividirse en dos bloques:
 
 1. Muestra de la localidad del candidato
@@ -738,16 +750,6 @@ Utilizar el atributo del código postal en la vista de votación para que aparez
 Actualmente no se restringe en la votación (papeleta del votante) tal y como queda establecido en los requisitos del sistema ([pliege de restricciones](https://1984.lsi.us.es/wiki-egc/index.php/Pliego_de_condiciones_del_proyecto_19-20)) ya que sería una funcionalidad de implentación dada bajo el módulo de Almacenado.
 
 Para un futuro desarrollo recomendamos como prácticamente necesario que estén presentes tantos los módulos Almacenamiento como de Mixnet, ya que con el equipo actual, se han visto mermadas muchas de las implementaciones planteadas por estas restricciones.
-
-#### Conclusiones
-##### Automatización de pruebas
-La automatización de pruebas con travis ha sido clave para conocer el estado del proyecto en todo momento.
-
-##### Formato de los commits
-Preestablecer un formato para los mensajes de los commits ha sido muy útil, sobre todo a la hora de integrarnos con el resto de módulos, ya que en todo momento queda claro qué añade cada commit y quién es el responsable.
-
-##### Formato de las issues
-Al igual que con los commits, ha sido de gran ayuda preestablecer un formato de issues en el repositorio de la organización. Cabe destacar que también se añadieron las etiquetas correspondientes para detectar rápidamente de qué trata el contenido de cada issue.
 
 ##### Actas de reunión
 Es importante formalizar las actas de reunión y dejarlas accesibles, sobre todo las que afectan a la organización en su conjunto, porque de esta forma es más fácil recuperar la información de lo discutido en las mismas.
