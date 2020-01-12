@@ -1031,9 +1031,6 @@ Con la aplicación ya desplegada podremos comprobar que dicha modificación func
 
 ![f_3](https://i.imgur.com/ZEyCbI4.png)
 
-==============================
-se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
-
 ### Conclusiones y trabajo futuro
 #### Conclusiones
 ##### Automatización de pruebas
