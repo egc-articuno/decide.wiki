@@ -1035,6 +1035,18 @@ Por último, hay que subir los cambios realizados siguiendo el formato de commit
 
 ![comandos_3](https://i.imgur.com/EuAHFql.png)
 
+Tras todo lo anterior pude llegar el caso de que algo se ha halla hecho mal, como en este caso. En esta ocasión el fallo ha sido que no se han modificado los test para la nueva funcionalidad.
+
+El modo de actuación será el siguiente:
+
+1. Identificar el error.
+2. Crear la Issue correspondiente asignando tanto el módulo como la persona encargada de realizarla.
+
+En esta ocasión, como no es un fallo en sí, sino la no modificación de los test se ha creado una Issue con la etiqueta test. Si hubiese sido un fallo de desarrollo la etiqueta usada debería haber sido *bug* .
+
+![Image](https://i.imgur.com/Tnf2Wee.png)
+
+
 ### Conclusiones y trabajo futuro
 #### Conclusiones
 ##### Automatización de pruebas
