@@ -940,7 +940,22 @@ Por último, en lo referente a la gestión de los procesos de entrega y al nombr
 ## Ejercicio de propuesta de cambio<a name="id13"></a>
 
 ## Conclusiones y trabajo futuro<a name="id14"></a>
+### Algunas de las conclusiones que hemos obtenido tras finalizar el proyecto han sido:
+* Participar en un proyecto de unas dimensiones mayores a las que estamos normalmente acostumbrados, usando herramientas y tecnología nueva para la mayoría de los miembros del grupo. Las labores de codificación pasaron a un segundo plano invirtiendo más tiempo en gestionar los equipos, las herramientas, las formas de comunicación, etc. En definitiva, todo lo que se propone en la asignatura.
+* El trabajo con un solo repositorio nos ha proporcionado ventajas e inconvenientes. 
 
+	**Ventajas**
+	* Llegar a un nivel de integración más alto con el grupo Articuno.
+	* Mayor comodidad al trabajar con ramas.
+	* Evitar problemas a la hora de integrarnos al usar un solo repositorio en lugar de Forks.
+	
+	**Desventajas**
+	* Al existir medidas de seguridad para el repositorio y las ramas limitaba un poco a los usuarios para poder experimentar con otro tipo de herramientas que requirieran permisos por parte de GitHub.
+	* Las herramientas de integración continua estaban muy limitadas a todos los usuarios, puesto que, el acceso a la administración de esas herramientas solo estaba disponible para los propietarios del repositorio.
+* Se requiere de una parte bastante elevada de tiempo en entender el Software heredado, no solo por la tecnología, también por las funcionalidades implementadas.
+
+### Mejoras para posteriores cursos para el submodulo de Post-Procesamiento:
+* Implementación de un método que permita elegir entre los diferentes de tratamiento de datos que se usa. Esto conllevaría una integración con el resto de submódulo dependiendo de como se quiera realizar esa elección del post-procesado de los datos.
 # ANEXO I Acuerdo de integración<a name="id15"></a>
 
 Fecha: 26 de Noviembre de 2019
