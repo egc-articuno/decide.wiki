@@ -726,13 +726,34 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 ### Ejercicio de propuesta de cambio
 El cambio propuesto para nuestro módulo es añadir tanto para los candidatos a presidente como para los candidatos al congreso el atributo dni y validar el formato de este.
 
-![model_president](https://drive.google.com/open?id=1g_FRkIqfGVPyN4wxyT-U2ZwAbE5kZV6z)
-
 Lo primero que debemos realizar para esta modificación es cambiar el modelo del módulo de votación como podemos ver en la imágen inferior. Por otro lado, aquí ya estamos validando el formato de este nuevo atributo comprobando que cumple el regex indicado.
+
+![model_president](https://i.imgur.com/ggwJ9IL.pngL)
+
+![model_congress](https://i.imgur.com/EnIVpun.png)
 
 A continuación, modificamos el método denominado do_postproc() para pasar este nuevo atributo.
 
+![do_postproc](https://i.imgur.com/rKpCyTS.png)
+
 Y por último modificamos el archivo serializers.py.
+
+![serializers](https://i.imgur.com/VpiGDyB.png)
+
+Para comprobar que todo lo anterior funciona correctamente:
+1. Debemos activar nuestro entorno virtual: source nombredelentorno/bin/activate
+2. Entramos en la segunda carpeta de decide: cd decide 
+3. Borramos la base de datos para que no cree conflicto por haber modificado el modelo.
+   sudo su - postgres
+   psql -c "drop database decide"
+   psql -c "create database decide"
+4. Migramos la base de datos: python manage.py migrate --run -syncdb
+5. Creamos un usuario: python manage.py createsuperuser
+6. Lanzamos la aplicación: python manage.py runserver
+
+![comandos_1](https://i.imgur.com/RkO5qwm.png)
+
+![comandos_2](https://i.imgur.com/m6NeWzQ.png)
 
 ==============================
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
