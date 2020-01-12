@@ -699,6 +699,21 @@ Una vez que nuestra base de datos esté funcionando, procedemos a crear la base 
   sudo su – postgres 
   psql -c "create user decide with password 'decide'" 
   psql -c "create database decide owner decide"
+  psql -c "ALTER ROLE decide CREATEDB"
+  psql -c "ALTER USER decide CREATEDB"
+  exit
+``` 
+A continuación nos dirigimos a la segunda carpeta de decide (debido a que el archivo manage.py se encuentra alojado en esa ubicación) para realizar la primera migración para preparar la base de datos que utilizaremos, y crearemos el usuario de la misma.
+```python
+python3 ./manage.py migrate
+python3 ./manage.py createsuperuser
+``` 
+Por último, ya podremos ejecutar el módulos o módulos seleccionados en la configuración de la siguiente
+manera:
+```python
+
+./manage.py runserver
+
 ``` 
 
 -Nuestro entorno de desarrollo también ha contado con el uso de git. El primer paso es clonar el repositorio de github haciendo git clone <enlace del repositorio en github>, en el workspace escogido en nuestra máquina. 
