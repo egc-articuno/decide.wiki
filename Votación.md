@@ -990,7 +990,7 @@ Para mas información sobre la licencia pinchar [aquí](https://github.com/egc-a
 El proceso de entregas ha sido a través de los milestones, en los cuales teníamos fechas acordadas para la implementación de la aplicación, en este último milestone(Milestone 3) se ha entregado tanto el proyecto final como la documentación correspondiente a este proyecto.
 
 ### Ejercicio de propuesta de cambio
-El cambio propuesto para nuestro módulo es añadir tanto para los candidatos a presidente como para los candidatos al congreso el atributo dni y validar el formato de este.
+El cambio propuesto para nuestro módulo es añadir tanto para los candidatos a presidente como para los candidatos al congreso el atributo DNI y validar el formato de este.
 
 Lo primero que debemos realizar para esta modificación es cambiar el modelo del módulo de votación como podemos ver en la imágen inferior. Por otro lado, aquí ya estamos validando el formato de este nuevo atributo comprobando que cumple el regex indicado.
 
@@ -1021,7 +1021,7 @@ Para comprobar que todo lo anterior funciona correctamente:
 
 ![comandos_2](https://i.imgur.com/m6NeWzQ.png)
 
-Con la aplicación ya desplegada podremos comprobar que dicha modificación funcion correstamente. Por un lado podremos ver que aparece un campo nuevo el del dni y por otro valida el formato del atributo. Si cumple un formato válido de dni y cumple el resto de restricciones se podrá guardar el partido político.
+Con la aplicación ya desplegada podremos comprobar que dicha modificación funcion correstamente. Por un lado podremos ver que aparece un campo nuevo el del DNI y por otro valida el formato del atributo. Si cumple un formato válido de DNI y cumple el resto de restricciones se podrá guardar el partido político.
 
 ![f_1](https://i.imgur.com/C2tA97h.png)
 
