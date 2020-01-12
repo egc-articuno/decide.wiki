@@ -646,9 +646,33 @@ Para finalizar es importante documentar en el apartado de **Descripción del sis
 Antes que nada cabe hablar que el lenguaje de programación seleccionado para el desarrollo de Decide es Python. Para poder programar con este lenguaje en tu dispositivo conviene aclarar que programas necesitas para poder empezar a desarrollar con Python:
 Python, el propio lenguaje(La versión utilizada es la 3.6) . El cual puede ser descargado a través del siguiente enlace: https://www.python.org/downloads/
 Una base de datos, la cual en nuestro caso ha sido PostgreSQL (la versión utilizada es 9.4).
+
+Antes que nada, cabe remarcar que para poder instalar nuestro entorno de desarrollo antes debemos de instalar pip, ya que lo usaremos en un futuro para instalar archivos del sistema. Para instalar pip basta con ejecutar en la terminal:
+```python
+apt-install python3-pip
+```
 Se necesita instalar Psycopg2 en el ordenador para poder utilizar PostgreSQL con Python. Para ello ejecutamos el comando: pip install psycopg2
 Para instalar PostgreSQL ejecutamos: sudo apt-get install postgresql 
-Como ayuda en el proceso de instalación, si nos surge alguna duda sobre qué tenemos instalado y qué no, podemos ejecutar pip3 freeze, y devolverá una lista por consola de todo lo instalado hasta el momento
+Como ayuda en el proceso de instalación, si nos surge alguna duda sobre qué tenemos instalado y qué no, podemos ejecutar pip3 freeze, y devolverá una lista por consola de todo lo instalado hasta el momento.
+
+Una vez que tenemos Python correctamente instalado en nuestra máquina podemos crear, a partir de este lenguaje, el entorno virtual sobre el que trabajaremos. Para crearlo tendremos que ejecutar el siguiente comando dentro de la primera carpeta de decide.
+
+```python
+
+python3 -m decice-ws
+ 
+```
+
+decide-ws corresponde con el nombre del entorno virtual, aunque se le puede dar el que mejor parezca.
+
+Una vez hemos creado el entorno virtual, para activarlo solo tendremos que ejecutar dentro de la primera carpeta de decide:
+
+```python
+
+source  bin/activate
+
+```
+
 Antes de crear la base de datos y su respectivo usuario es necesario arrancar PostgreSQL ejecutando el siguiente comando:
 sudo service postgresql start 
 Una vez que nuestra base de datos esté funcionando, procedemos a crear la base de datos y el usuario ejecutando:
