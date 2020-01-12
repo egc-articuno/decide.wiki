@@ -758,11 +758,11 @@ Actualmente no se restringe en la votación (papeleta del votante) tal y como qu
 Para un futuro desarrollo recomendamos como prácticamente necesario que estén presentes tantos los módulos Almacenamiento como de Mixnet, ya que con el equipo actual, se han visto mermadas muchas de las implementaciones planteadas por estas restricciones.
 
 # Actas de reunión
-- Total de reuniones: TR
-- Total de reuniones presenciales: TRP
-- Total de reuniones virtuales: TRV
-- Total de tiempo empleado en reuniones presenciales: TTRP
-- Total de tiempo empleado en reuniones virtuales: TTRP
+- Total de reuniones: 9 reuniones
+- Total de reuniones presenciales: 6 reuniones
+- Total de reuniones virtuales: 3 reuniones
+- Total de tiempo empleado en reuniones presenciales: 8 horas y 30 min
+- Total de tiempo empleado en reuniones virtuales: 7 horas
 
 ## Actas de reunión de todos los módulos
 **ACTA 2019-01**
