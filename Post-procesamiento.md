@@ -963,7 +963,8 @@ Herramientas usadas para la construcción e integración continua:
 	
 * [Travis Site] - Servicio de integración continua alojado que se utiliza para construir y probar proyectos de software alojados en GitHub
 * [Heroku Site] - Plataforma como servicio de computación en la Nube que soporta distintos lenguajes de programación
-* [Codacy Site] - Herramienta de analisis de código y de obteción de métricas
+* [Codacy Site] - Herramienta de análisis de código y de obtención de métricas
+* [SonarCloud Site] - Herramienta de análisis de código y obtención de métricas
 
 Nuestro proceso de Integración continua de forma conjunta con el grupo Articuno ha sido:
 1. Mantener un único repositorio de código de GitHub. En dicho repositorio se han establecido una serie de privilegios y restricciones a los usuarios que componemos el grupo Articuno para controlar el correcto flujo de trabajo entre los distintos subgrupos. Cabe destacar, que al usar un solo repositorio, han surgido problemas a la hora de usar las herramientas anteriormente citadas de integración continua o de usar otras alternativas. Estos problemas se deben mayormente a permisos que se deben de conceder a las distintas aplicaciones que necesiten acceder al repositorio. Es por ello, que en la medida de lo posible, se ha intentado realizar los mismos procedimientos de integración continua de forma integrada con el resto de grupo y de forma aislada. Un ejemplo ha sido el hecho de no poder usar la aplicación SonarCloud de medición de calidad del código (similar a Codacy) puesto que carecíamos de permisos en la organización/repositorio y no podían ejecutarse los análisis en nuestra rama principal del submódulo de Post-Procesamiento.
@@ -992,6 +993,8 @@ Todos los integrantes de la organización tiene acceso al panel de travis. Como 
   * Build ``PASSED``en travis
 ![Codacy Articuno](https://i.ibb.co/ZhBJQVD/3.png)
 En la foto anterior se muestra una captura de las métricas arrojadas por Codacy. En ella podemos ver algunas de los indicadores de calidad para nuestra build y ser puede comprobar como, para ese caso, la build cumple los indicadores.
+
+Adicionalmente, se ha implementado SonarCloud para obtener un número de métricas tales como  ''Bad Smells'' o el porcentaje de código duplicado o no usado. 
 
 Tras que una build haya logrado el estado de ``Passed`` se automatiza el proceso de despliegue en la plataforma Heroku.
 
@@ -1046,7 +1049,8 @@ deploy:
  [Travis Site]: <https://travis-ci.org/](https://travis-ci.org/>
  [Codacy Site]: <https://app.codacy.com/>
  [Heroku Site]: <https://www.heroku.com/>
-
+ [SonarCloud Site]:<https://sonarcloud.io/>
+ 
 ## Gestión de liberaciones, despliegue y entregas<a name="id12"></a>
 
 En este apartado trataremos la gestión de los procesos de despliegue y entrega realizados, además de las pautas seguidas a la hora de nombrar cada entregable y cómo y por qué hemos escogido una licencia u otra de distribución del software.
