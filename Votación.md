@@ -419,20 +419,198 @@ Para ello nos bastó con instalarlo y una vez hecho instalar los plugins de pyth
 Como podemos ver las rutas de este archivo dependerían del equipo en el que se ejecutase por lo que habría que modificarlas.
  
 ### Gestión de incidencias
-_**TODO: 1500 PALABRAS**_
 
-se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
+- Gestión interna
 
-La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
+El procedimiento llevado a cabo para la gestión de incidencias dentro del módulo de votación sería a través de la creación de issues, estas issues son asignadas al proyecto creado dentro del repositorio para votación con nombre "articuno-votacion". Estas issues son creadas conforme van ocurriendo estos incidentes. 
 
-Cuando una incidencia esté relacionada con un _commit_, señalar el _commit_ dentro de la propia incidencia y viceversa. 
+No existe una restricción respecto a quien crea las issues dentro del equipo, cualquier miembro puede crearlas y asignarlas, esta decisión fue debido a que hace que todos los miembros tengan tareas de gestión y adquieran nuevas habilidades. Por supuesto si existe un reparto de issues respecto miembros se debatirá previamente quien realiza las tareas, no se le asignará a nadie una issue sin que lo sepa para saber con antelación la disposición que tiene dicho miembro.
 
-Céntrese en los aspectos particulares de su proyecto en concreto:
-* Guía de cómo y cuándo crear incidencias: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
-* Plantilla(s) que ha usado para la gestión de incidencias
-* Elementos de las incidencias: prioridad, estado, tipo, roles
+Para la creación de estas issues se usan unas plantillas consensuadas por el equipo de articuno entero para poder tener una mejor comprensión de todas las issues sean o no de tu módulo. Existirían tres plantillas para dichas issues las cuales se explicarán mas adelante
 
-En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla. 
+
+- Gestión externa
+  
+Para la creación de issues que correspondieran con el proyecto global(articuno) se realizó un project en el repositorio con el nombre decide-articuno, en este project se realizaron las issues que correspondieran con el funcionamiento de articuno de manera global.
+
+Las plantillas para issues son exactamente iguales para nivel interno como para nivel externo, para una mayor integración por parte del equipo de articuno. 
+
+A su vez se han realizado dos grupos de telegram por lo que los fallos se notificarán en una primera instancia por telegram para una mayor rapidez al dialogar debido a que es una herramienta que se usa mas a menudo.
+
+
+
+- Plantillas issues
+
+  - Bug report: Esta issue tiene el fin de que una vez conocido un error dentro de la aplicación se solvente para ello se detallará de la siguiente forma.
+  
+
+        ## Expected Behavior
+        <!--- Tell us what should happen -->
+
+        ## Current Behavior
+        <!--- Tell us what happens instead of the expected behavior -->
+
+        ## Possible Solution
+        <!--- Not obligatory, but suggest a fix/reason for the bug, -->
+
+        ## Steps to Reproduce
+        <!--- Provide a link to a live example, or an unambiguous set of steps to -->
+        <!--- reproduce this bug. Include code to reproduce, if relevant -->
+        1.
+        2.
+        3.
+        4.
+
+        ## Context (Environment)
+        <!--- How has this issue affected you? What are you trying to accomplish? -->
+        <!--- Providing context helps us come up with a solution that is most useful in the real world -->
+
+        <!--- Provide a general summary of the issue in the Title above -->
+
+        ## Detailed Description
+        <!--- Provide a detailed description of the change or addition you are proposing -->
+
+        ## Possible Implementation
+        <!--- Not obligatory, but suggest an idea for implementing addition or change -->
+
+    - Expected behavior: En este campo se cuenta que es lo que debería realizar la aplicación si el funcionamiento fuera el adecuado.
+   
+    - Current Behavior: Aquí detallamos como se comporta la aplicación realmente.
+   
+    - Possible Solution: En caso de saber una posible solución se detallará en este campo.
+   
+    - Steps to Reproduce: Aqui detallaremos que pasos hay que seguir para producir ese bug, esto es debido a que puede que sea un error específico para el cual tengan que cumplirse ciertos hechos.
+   
+    - Context (Environment):Aqui hablaríamos sobre el impacto que tiene este bug en nuestro trabajo, ya sea porque lo has visto por casualidad o porque te influye especialmente. En caso de que te influya habrá que explicar que es lo que intetabas realizar en la aplicación para tenerlo en cuenta a la hora de solventarlo.
+   
+    - Detailed Description: Aqui se hará una explicación detallada de que cambio propones, en caso de que sepas que posible cambio se podría realizar.
+   
+    - Possible Implementation: Y en caso de saber como, dar una idea de como podría implementarse.
+
+
+  -  Feature request: Esta issue tiene como finalidad documentar cualquier posible añadido para el proyecto
+
+                NOTE: ISSUES ARE NOT FOR CODE HELP - Ask for Help at https://stackoverflow.com
+
+                **In what module are you working on? Specify**
+                Booth, Mixnet, Voting....
+
+                **What is about your new feature? Please describe.**
+                A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
+
+                **Describe the solution you'd like**
+                A clear and concise description of what you want to happen.
+
+                **Describe alternatives you've considered**
+                A clear and concise description of any alternative solutions or features you've considered.
+
+                **Additional context**
+                Add any other context or screenshots about the feature request here.
+
+        - What module: Aquí se especificará en que módulo será el cambio
+        
+        - What is about your new feature?: Se hará una descripción de porque se quiere reealizar dicho cambio.
+        
+        - Describe the solution: Según la manera de pensar de quien creó la issue se detallará cual cree que es la mejor solución
+        
+        - Describe alternatives: A la vez que el apartado anterior en caso de conocer otras posibles soluciones se mostrarán aquí.
+        
+        - Additional context: Contenido adicional.
+
+  - Pull request template
+
+                ## Description
+                <!--- Describe your changes in detail -->
+
+                ## Related Issue
+                <!--- This project only accepts pull requests related to open issues -->
+                <!--- If suggesting a new feature or change, please discuss it in an issue first -->
+                <!--- If fixing a bug, there should be an issue describing it with steps to reproduce -->
+                <!--- Please link to the issue here: -->
+
+                ## Motivation and Context
+                <!--- Why is this change required? What problem does it solve? -->
+                <!--- If it fixes an open issue, please link to the issue here. -->
+
+                ## How Has This Been Tested?
+                <!--- Please describe in detail how you tested your changes. -->
+                <!--- Include details of your testing environment, and the tests you ran to -->
+                <!--- see how your change affects other areas of the code, etc. -->
+
+                ## Screenshots (if appropriate):
+        
+    -  Description: Describiremos cuales son los cambios realizados en dicha pull request.
+    
+    -  Related Issue: Como los cambios solo pueden hacerse si tienen una issue asignada habrá que relacionarlo con dichas issues, si se quisiera realizar un cambio distinto habrá que documentarlo en una issue.Si esta pull request corrigiera un fallo habrá que documentarlo. En este caso habrá que detallar como.
+    
+    -  Motivation and Context: Aquí explicaremos porque proponemos este cambio, si fuera por algún problema habrá que detallar dicho problema. Si ya existe una issue relacionada con esto se la mencionará.
+    
+    -  How Has This Been Tested?: Se procederá a documentar como hemos testeado que los cambios realizados funcionan correctamentes, tanto el proceso como los requisitos del entorno necesarios. Si este cambio afectará a muchas partes habrá que decir cuales y como lo hace.
+    
+    -  Screenshots: Capturas de pantalla si lo viera conveniente.
+
+  - Etiquetas
+
+Para una mayor comodidad a la hora de identificar las issues y a quien pertenece, a parte de crearlas en su correspondiente project se declaró una asignación de etiquetas las cuales serían estas:
+
+  - auth: relacionada con el módulo de autenticación.
+
+  - booth: relacionada con el módulo de cabina.
+
+  - census: relacionada con el módulo de censo.
+
+  - postproc: relacionada con el módulo de postprocesado.
+
+  - voting: relacionada con el módulo de votación.
+
+  - bug: se usa cuando esta relacionado con algo que no funciona correctamente.
+
+  - documentation: para lo relacionado con la documentación del proyecto.
+
+  - duplicate: esta relacionado con una issue ya abierta.
+
+  - Enhancement: se refiere a una nueva mejora.
+
+  - good first issue: issue para primerizos.
+
+  - help wanted: esta etiqueta pide ayuda para la realización de la issue.
+
+  - integration: se usa para los pull request.
+
+  - invalid: cuando se cree que algo no esta correctamente.
+
+  - priority: high
+
+  - priority: medium
+
+  - priority: low
+
+  - question: cuando se necesita mas información
+
+  - test: cuando esta relacionado con probar algo
+
+  - wontfix: cuando es algo que no se debe tocar
+
+La etiqueta por defecto para una feautere request será **enhancement**, para un bug report será **bug** y para una pull request **integration**.
+
+- Issues realizadas
+
+[Issue realizada para la integración con postprocesado](https://github.com/egc-articuno/decide/issues/22) En ella se referencia al módulo de postprocesado para que pueda ver el json pero no se añade la etiqueta ya que se realizó desde el módulo de votación.
+
+[Issue realizada para un cambio con postprocesado](https://github.com/egc-articuno/decide/issues/103) 
+
+[Issue realizada para la correción de un fallo en la aplicación](https://github.com/egc-articuno/decide/issues/64)
+
+[Issue para creación de documentación](https://github.com/egc-articuno/decide/issues/115)
+
+
+
+
+
+
+
+
+
 
 ### Gestión del código fuente
 La gestión del código fuente de este proyecto, se divide en dos. Pues hay partes que han sido acordadas por todos los módulos que aceptaron integrarse y partes que se dejaron a elección de cada módulo para que ellos se organizaran internamente su trabajo.
