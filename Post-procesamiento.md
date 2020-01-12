@@ -252,7 +252,7 @@ En relación a los tests, hay una totalidad de 23 tests que prueban de maneras d
 
 | Miembros del Equipo | Horas  |Commits | LoC | Test | Issues | Incremento
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
-| [Ordoño Caro, Martín]    | Contenido | 13 | 202 |Contenido | Contenido | County |
+| [Ordoño Caro, Martín]    | Contenido | 13 | 202 | 3 | 5 | County Equality |
 | [Negrón Fernández, Daniel]    | 55 | 17| 358 | 3 | 5 | Weight per gender |
 | [Hernández Domínguez, Jesús]     | Contenido | 6 | 199 |Contenido | Contenido | Voter Weight age |
 | [Pan Collantes, Rubén]     | 50 | 15 | 254 |4 | 2 | Parity |
@@ -275,6 +275,8 @@ Se ha realizado un [acuerdo de integración](#anexo-i-acuerdo-de-integración) c
 * Articuno-Census: Grupo 11.
 
 Se ha acordado la misma integración con estos grupos.
+
+A pesar de no haber tenido contacto con visualización debido a que estos no han aparecido en ningún momento, se ha contemplado la posibilidad de integrarse también con este equipo. Por lo tanto, se ha generado un [archivo formato JSON](#anexo-ii-formato-para-visualización) con los datos que les serían provistos desde post procesamiento.
 
 ## Descripción del sistema<a name="id6"></a>
 Lo primero que se ha realizado es un estudio previo de los datos que recibimos. En concreto se hace la llamada al post procesamiento en la clase [models.py](https://github.com/egc-articuno/decide/blob/master/decide/voting/models.py) del modulo de Voting, en un primer momento recibimos unos datos que siguen la siguen la siguiente estructura:
@@ -1381,3 +1383,107 @@ Cada grupo debe llegar a un acuerdo con sus niveles superiores y/o inferiores en
 `{ "postal_code": 41702, id": 1,"name": "Hola","desc": "Hola votación","question": {"desc": "¿Hola o adiós?","options": [{"number": 1,"option": "Hola"},{"number": 2,"option": "Adiós"}]},"start_date": "2019-11-15T11:52:23.939249Z","end_date": null }`
 
 En caso de no existir un grupo encargado de 'x' módulo o incumplimiento/desacuerdo con otro grupo de nivel superior/inferior , el grupo solicitante del formato puede establecerlo con criterio propio.
+
+# Anexo II formato para visualización
+```
+{
+    "type": "IDENTITY", 
+    "options": [
+        {
+            "option": "Presidente de pruebas 2",
+            "number": 3,
+            "votes": 0,
+            "gender":"M",
+            "postal_code": "12345",
+            "candidate_type": "president",
+            "party": "Partido de test 1",
+            "postproc": 2
+        },
+        {
+            "option": "Blank vote",
+            "number": 1,
+            "votes": 0
+        },
+        {
+            "option": "Presidente de pruebas",
+            "number": 2,
+            "votes": 1,
+            "gender": "H",
+            "postal_code": "41440",
+            "candidate_type": "president",
+            "party": "Partido de test 1",
+            "postproc": 2
+        },
+        {
+            "option": "Test Congress Candidate 3",
+            "number": 6,
+            "votes": 1,
+            "gender": "M",
+            "postal_code": "12345",
+            "candidate_type": "congress",
+            "party": "Partido de test 1",
+            "postproc": 2
+        },
+        {
+            "option": "Test Congress Candidate 2",
+            "number": 5,
+            "votes": 1,
+            "gender": "M",
+            "postal_code": "12345",
+            "candidate_type": "congress",
+            "party": "Partido de test 1",
+            "postproc": 2
+        }, 
+        {
+            "option": "Test Congress Candidate 1",
+            "number": 4, 
+            "votes": 2, 
+            "gender": "H", 
+            "postal_code": "12345", 
+            "candidate_type": "congress", 
+            "party": "Partido de test 1",
+            "postproc": 2
+        }, 
+        {
+            "option": "Manuel Jesús",
+            "number": 9,
+            "votes": 2, 
+            "gender": "H",
+            "postal_code": "12345",
+            "candidate_type": "president",
+            "party": "Partido de test 2",
+            "postproc": 2
+        },
+        {
+            "option": "Carmen",
+            "number": 8,
+            "votes": 0,
+            "gender": "M", 
+            "postal_code": "12345", 
+            "candidate_type": "president",
+            "party": "Partido de test 2",
+            "postproc": 2
+        },
+        {
+            "option": "Antonio",
+            "number": 7, 
+            "votes": 1, 
+            "gender": "H", 
+            "postal_code": "12345", 
+            "candidate_type": "president", 
+            "party": "Partido de test 2",
+            "postproc": 2
+        }, 
+        {
+            "option": "Álvaro", 
+            "number": 10, 
+            "votes": 2, 
+            "gender": "H", 
+            "postal_code": "12345", 
+            "candidate_type": "congress", 
+            "party": "Partido de test 2",
+            "postproc": 2
+        }
+    ]
+}
+```
