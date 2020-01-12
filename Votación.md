@@ -27,11 +27,13 @@
 8. [Gestión del código fuente](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#gesti%C3%B3n-del-c%C3%B3digo-fuente)
 9. [Gestión de la construcción e integración continua](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua)
 10. [Gestión de liberaciones, despliegue y entregas](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#gesti%C3%B3n-de-liberaciones-despliegue-y-entregas)
-11. [Actas de reunión](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#actas-de-reuni%C3%B3n)
+11. [Ejercicio de propuesta de cambio](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#ejercicio-de-propuesta-de-cambio)
+12. [Conclusiones y trabajo futuro](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#conclusiones-y-trabajo-futuro)
+13. [Actas de reunión](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#actas-de-reuni%C3%B3n)
 
-     11.1. [Actas de reunión de todos los módulos](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#actas-de-reuni%C3%B3n-de-todos-los-m%C3%B3dulos)
+     13.1. [Actas de reunión de todos los módulos](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#actas-de-reuni%C3%B3n-de-todos-los-m%C3%B3dulos)
 
-     11.2. [Actas de reunión del módulo de votación](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#actas-de-reuni%C3%B3n-del-m%C3%B3dulo-de-votaci%C3%B3n)
+     13.2. [Actas de reunión del módulo de votación](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#actas-de-reuni%C3%B3n-del-m%C3%B3dulo-de-votaci%C3%B3n)
 
 # Documentación del proyecto
 ## Resumen ejecutivo
