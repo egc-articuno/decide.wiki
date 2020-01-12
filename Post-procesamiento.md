@@ -648,21 +648,29 @@ Python, el propio lenguaje(La versión utilizada es la 3.6) . El cual puede ser 
 Una base de datos, la cual en nuestro caso ha sido PostgreSQL (la versión utilizada es 9.4).
 
 Antes que nada, cabe remarcar que para poder instalar nuestro entorno de desarrollo antes debemos de instalar pip, ya que lo usaremos en un futuro para instalar archivos del sistema. Para instalar pip basta con ejecutar en la terminal:
+
 ```python
+
 apt-install python3-pip
+
 ```
+
 Se necesita instalar Psycopg2 en el ordenador para poder utilizar PostgreSQL con Python. Para ello ejecutamos el comando:
+
 ```python
  
 pip install psycopg2
+
 ```
 
 Para instalar PostgreSQL ejecutamos: sudo apt-get install postgresql 
 Como ayuda en el proceso de instalación, si nos surge alguna duda sobre qué tenemos instalado y qué no, podemos ejecutar:
+
 ```python
 
  pip3 freeze
-```python
+
+```
 
 Y devolverá una lista por consola de todo lo instalado hasta el momento.
 
