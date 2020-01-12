@@ -651,9 +651,20 @@ Antes que nada, cabe remarcar que para poder instalar nuestro entorno de desarro
 ```python
 apt-install python3-pip
 ```
-Se necesita instalar Psycopg2 en el ordenador para poder utilizar PostgreSQL con Python. Para ello ejecutamos el comando: pip install psycopg2
+Se necesita instalar Psycopg2 en el ordenador para poder utilizar PostgreSQL con Python. Para ello ejecutamos el comando:
+```python
+ 
+pip install psycopg2
+```
+
 Para instalar PostgreSQL ejecutamos: sudo apt-get install postgresql 
-Como ayuda en el proceso de instalación, si nos surge alguna duda sobre qué tenemos instalado y qué no, podemos ejecutar pip3 freeze, y devolverá una lista por consola de todo lo instalado hasta el momento.
+Como ayuda en el proceso de instalación, si nos surge alguna duda sobre qué tenemos instalado y qué no, podemos ejecutar:
+```python
+
+ pip3 freeze
+```python
+
+Y devolverá una lista por consola de todo lo instalado hasta el momento.
 
 Una vez que tenemos Python correctamente instalado en nuestra máquina podemos crear, a partir de este lenguaje, el entorno virtual sobre el que trabajaremos. Para crearlo tendremos que ejecutar el siguiente comando dentro de la primera carpeta de decide.
 
@@ -683,11 +694,29 @@ Una vez que nuestra base de datos esté funcionando, procedemos a crear la base 
 ``` 
 Para comprobar que todo el entorno ha sido instalado correctamente es recomendable seguir los pasos propuestos en el siguiente enlace: https://github.com/wadobo/decide/wiki/Como-funciona-Decide
 - Nuestro entorno de desarrollo se ha dividido en el uso de PyCharm por parte de Ordoño Caro Martín, Pan Collantes Rubén, Hernández Domínguez Jesús y de Visual Studio por parte de Negrón Fernández  Daniel, González González José Miguel y Hermoso Núñez Roberto.
+
 -PyCharm se puede obtener en este enlace: https://www.jetbrains.com/es-es/pycharm/
+
 -Y Visual Studio en el siguiente enlace: https://visualstudio.microsoft.com/es/
+
 -Nuestro entorno de desarrollo también ha contado con el uso de git. El primer paso es clonar el repositorio de github haciendo git clone <enlace del repositorio en github>, en el workspace escogido en nuestra máquina. 
--El segundo paso es abrir la consola e instalar el archivo llamado requirements.txt ejecutando el siguiente comando: pip3 install -r requirements.txt (Este comando es necesario ejecutarlo desde la primera carpeta de decide)
-Django 2.0 da error al ser instalado mediante el archivo que hemos mencionado anteriormente, pero ejecutando pip3 install Django==2.0 ese error es solucionado.
+
+-El segundo paso es abrir la consola e instalar el archivo llamado requirements.txt ejecutando el siguiente comando:
+```python
+
+ pip3 install -r requirements.txt 
+
+```
+
+Este comando es necesario ejecutarlo desde la primera carpeta de decide.
+Django 2.0 da error al ser instalado mediante el archivo que hemos mencionado anteriormente, pero ejecutando 
+```python
+
+pip3 install Django==2.0 
+
+```
+
+ese error es solucionado.
 
 
 Para instalar heroku y travis:
