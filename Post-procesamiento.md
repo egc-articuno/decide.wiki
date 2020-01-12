@@ -6,11 +6,11 @@
 * Milestone en el que se entrega la documentación: M3
 
 ## Miembros del equipo
-* [Ordoño Caro, Martín](https://github.com/MartinOrdonoCaro)
-* [Negrón Fernández, Daniel](https://github.com/daniarcaa)
+* [Ordoño Caro, Martín](https://github.com/MartinOrdonoCaro) *Coordinador Integración*
+* [Negrón Fernández, Daniel](https://github.com/daniarcaa) *Jefe de Proyecto*
 * [Hernández Domínguez, Jesus](https://github.com/jesushd103)
 * [Pan Collantes, Rubén](https://github.com/rubendpan)
-* [González González, José Miguel](https://github.com/josgongon9)
+* [González González, José Miguel](https://github.com/josgongon9) *Secretario*
 * [Hermoso Núñez, Roberto](https://github.com/RobertoHermoso)
 
 ## Enlaces de interes
