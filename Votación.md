@@ -727,7 +727,23 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
 ### Conclusiones y trabajo futuro
-se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+A continuación se hablará sobre las conclusiones y lecciones aprendidas del trabajo en el proyecto.
+
+#### Conclusiones
+##### Automatización de pruebas
+La automatización de pruebas con travis ha sido clave para conocer el estado del proyecto en todo momento.
+
+##### Formato de los commits
+Preestablecer un formato para los mensajes de los commits ha sido muy útil, sobre todo a la hora de integrarnos con el resto de módulos, ya que en todo momento queda claro qué añade cada commit y quién es el responsable.
+
+##### Formato de las issues
+Al igual que con los commits, ha sido de gran ayuda preestablecer un formato de issues en el repositorio de la organización. Cabe destacar que también se añadieron las etiquetas correspondientes para detectar rápidamente de qué trata el contenido de cada issue.
+
+##### Actas de reunión
+Es importante formalizar las actas de reunión y dejarlas accesibles, sobre todo las que afectan a la organización en su conjunto, porque de esta forma es más fácil recuperar la información de lo discutido en las mismas.
+
+##### Documentación
+Nos hemos percatado de que es de gran importancia hacer más incapié en establecer un equilibrio entre el tiempo dedicado a hacer funcionalidad en la aplicación y a la documentación, ya que es más fácil escribir algo cuando se tiene reciente, que cuando ha pasado algo de tiempo desde que se hizo.
 
 # Actas de reunión
 - Total de reuniones: TR
