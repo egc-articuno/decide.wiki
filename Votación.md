@@ -737,7 +737,7 @@ Preestablecer un formato para los mensajes de los commits ha sido muy útil, sob
 ##### Formato de las issues
 Al igual que con los commits, ha sido de gran ayuda preestablecer un formato de issues en el repositorio de la organización. Cabe destacar que también se añadieron las etiquetas correspondientes para detectar rápidamente de qué trata el contenido de cada issue.
 
-### Trabajo futuro
+#### Trabajo futuro
 
 En lo referente a trabajo futuro, como equipo hemos pensado que, como más útil las funciones más necesarias para una futura implementación podrían dividirse en dos bloques:
 
