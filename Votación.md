@@ -899,5 +899,19 @@ Nos hemos percatado de que es de gran importancia hacer más incapié en estable
   - Acuerdo 2020-01-08: Reparto de la documentación.
   - Testear la rama develop después de la integración
 
+**ACTA 2020-09**
+
+- Asistentes:
+  - de la flor Bonilla, Álvaro
+  - Fernández Benjumea, Carmen
+  - Salvat Pérez, Antonio Manuel
+  - Sánchez Hipona, Antonio
+
+- Hora: 16:30
+
+- Lugar: No presencial - Discord
+
+- Puntos del día y acuerdos:
+  - Preparar defensa.
 
 
