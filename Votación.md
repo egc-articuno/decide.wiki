@@ -994,7 +994,11 @@ El proceso de entregas ha sido a través de los milestones, en los cuales tenía
 ### Ejercicio de propuesta de cambio
 El cambio propuesto para nuestro módulo es añadir tanto para los candidatos a presidente como para los candidatos al congreso el atributo DNI y validar el formato de este.
 
-Lo primero que debemos realizar para esta modificación es cambiar el modelo del módulo de votación como podemos ver en la imágen inferior. Por otro lado, aquí ya estamos validando el formato de este nuevo atributo comprobando que cumple el regex indicado.
+En primer lugar deberá crearse una Issue sobre la nueva feature a desarrollar y asignarla tanto a su desarrollador como al modulo encargado de realizarla, tal y como se ve en la siguiente imagen:
+
+![Issue](https://i.imgur.com/wJdl61E.png)
+
+Lo siguiente es realizar la modificación en sí. Para ello lo primero que debemos realizar para esta modificación es cambiar el modelo del módulo de votación como podemos ver en la imágen inferior. Por otro lado, aquí ya estamos validando el formato de este nuevo atributo comprobando que cumple el regex indicado.
 
 ![model_president](https://i.imgur.com/ggwJ9IL.pngL)
 
@@ -1046,7 +1050,7 @@ En esta ocasión, como no es un fallo en sí, sino la no modificación de los te
 
 ![Image](https://i.imgur.com/Tnf2Wee.png)
 
-Al dar un error al ejecutarse los test, pudimos darnos cueenta que había un error en el modelo cambiado antes. Habíamos utilizado la variable c cuando la variable correcta era p.
+Al dar un error al ejecutarse los test, pudimos darnos cuenta que había un error en el modelo cambiado antes. Habíamos utilizado la variable c cuando la variable correcta era p.
 
 ![Image](https://i.imgur.com/g0OdqAN.png)
 
