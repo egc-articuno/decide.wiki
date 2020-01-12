@@ -972,6 +972,17 @@ En relación con el tipo de licencia elegido para nuestro proyecto hemos tenido 
 Por último, en lo referente a la gestión de los procesos de entrega y al nombramiento de las mismas, sólo se realizará una entrega del producto final la cuál se encontrará en la rama [master](https://github.com/egc-articuno/decide/tree/master). Ésto se debe a que al usar GitFLow, a la hora de integrarnos, se ha decidido entres todos los módulos que esa rama será la rama de distribución del software donde el producto final estará siempre 100% funcional. Por otra parte, en cuanto al versionado e identificación de los entregables, vamos a seguir la misma política que seguía el proyecto con los desarrolladores anteriores, el cual es: vX.Y.Z-AAAA, siendo X un cambio sustancial en la funcionalidad del producto software, Y cambios menores en la funcionalidad y Z cambios menores, es decir, la funcionalidad no cambia por lo que hablamos de pequeños arreglos o mejoras en el sistema. Por último, AAAA se refiere al año en el que se realiza la distribución del software. Tras explicar esto, nuestra primera liberación del producto tendrá una identificación del tipo v1.0.0-2020.
 
 ## Ejercicio de propuesta de cambio<a name="id13"></a>
+Para realizar un cambio en uno de los módulos del sistema, partiendo desde cero, habrán de seguirse los siguientes pasos.
+
+- Lo primero será instalar un cliente de git y clonar el repositorio de forma local, para poder trabajar con él.
+- A continuación, lo siguiente será instalar un IDE de nuestra elección que soporte python, como Visual Studio o PyCharm, y crear un entorno virtual para python 3. Este paso puede verse con mas detalle en la [documentación de la segunda práctica](https://1984.lsi.us.es/wiki-egc/index.php/Archivo:02-Decide-Install_1920.pdf).
+- El siguiente paso, antes de empezar con el desarrollo, será crear una issue asociada al cambio requerido. Esto lo realizará el jefe de proyecto del equipo, siguiendo el proceso descrito en "Gestión de incidencias".
+- Una vez creada la issue, lo primero será crear una rama para trabajar, desde la rama principal de nuestro módulo.
+- Con nuestra rama creada, podremos empezar el proceso de desarrollo. Para ello se realizará una primera versión de la funcionalidad, que será probada con los tests correspondientes. Para correr los tests, desde la consola se introducirá el siguiente comando: 
+            
+        $ python3 ./manage.py test <'nombre_del_modulo'>
+- Una vez comprobado que la funcionalidad es correcta y que pasa los tests de forma exitosa, podremos subir estos cambios al repositorio remoto y cerrar la issue. Para ello, los subiremos primero a nuestra rama, en la que estábamos trabajando, y, si pasa los tests de Travis, para tener otra comprobación, haremos merge con la rama principal de nuestro módulo.
+
 
 ## Conclusiones y trabajo futuro<a name="id14"></a>
 ### Algunas de las conclusiones que hemos obtenido tras finalizar el proyecto han sido:
