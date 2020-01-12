@@ -256,7 +256,7 @@ En relación a los tests, hay una totalidad de 23 tests que prueban de maneras d
 | [Negrón Fernández, Daniel]    | Contenido | Contenido | Contenido |Contenido | Contenido | Weight per gender |
 | [Hernández Domínguez, Jesús]     | Contenido | Contenido | Contenido |Contenido | Contenido | Voter Weight age |
 | [Pan Collantes, Rubén]     | 50 | 16 | 254 |4 | 2 | Parity |
-| [González González, José Miguel]     | Contenido | Contenido | Contenido |Contenido | Contenido | Hondt |
+| [González González, José Miguel]     | 45| 22| 190|3| 4| Hondt |
 | [Hermoso Núñez, Roberto]      | 45 | 26 | 543 | 9 | 2 | Equality Province |
 | Total | horas | Contenido | Contenido |Contenido | Contenido | Contenido |
 
