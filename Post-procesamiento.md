@@ -42,11 +42,11 @@
 
 
 # Diario del equipo<a name="id1"></a>
-* Total de reuniones: TR
+* Total de reuniones: 10
 * Total de reuniones presenciales: 9
-* Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: 20
-* Total de tiempo empleado en reuniones virtuales: TTRP
+* Total de reuniones virtuales: 1
+* Total de tiempo empleado en reuniones presenciales: 20 Horas
+* Total de tiempo empleado en reuniones virtuales: 2 Horas
 
 ## Actas de reuniones importantes<a name="id2"></a>
 ### ACTA 2019-01
@@ -203,6 +203,23 @@
   * Acuerdo 2020-09-01: mostrado de datos en una vista simple logrado
   * Acuerdo 2020-09-01: elección de licencia software GPLv3
 
+### ACTA 2019-10
+* Asistentes:
+  * Ordoño Caro, Martín
+  * Negrón Fernández, Daniel
+  * Hernández Domínguez, Jesus
+  * Pan Collantes, Rubén
+  * Gonzalez Gonzalez, Jose Miguel
+  * Hermoso Núñez, Roberto
+* Fecha:12/01/2020 13:00 hasta las 15:00
+* Puntos del día:
+  * Dar por finalizado el proyecto
+  * Preparar release
+  * Preparar defensa del proyecto
+  
+* Acuerdos tomados:
+  * No procede
+
 # Documento del proyecto
 ## Resumen ejecutivo<a name="id3"></a>
 Decide ha sido el proyecto en el cual hemos trabajado durante todo el cuatrimestre, sobre el mismo hemos aplicado conocimientos aprendidos durante las clases de teoría, y durante los laboratorios.
@@ -219,7 +236,7 @@ Nuestro grupo es diferenciado del resto por el nombre “Articuno” y nuestro s
 
 4.	County: Este método calcula el resultado en proporcion al numero de votantes por CP de manera que cada provincia que ha votado tiene el mismo poder electoral. (Como este cálculo es en porcentaje, lo máximo que puede aportar una provincia a una option es 100).
 
-5.	Hondt: Metodo de promedio mayor para asignar escaños en sistemas de representación proporcional por listas electorales. Por tanto, en dicho método trabajaremos con listas de partidos politicos y con un número de escaños que será pasado como parámetro. Este método dispone de un submétodo llamado giveASeat, el cual es necesario para su funcionamiento. Give a seat se encarga en cada iteración de calcular los cocientes para cada partido y se asigna un escaño al partido con cociente mayor. Para la siguiente iteración se recalcula el cociente del partido que acaba de recibir un escaño. Los demás partidos mantienen su cociente ya que no reciben escaño y se repite el proceso.
+5.	Hondt: Metodo de promedio mayor para asignar escaños en sistemas de representación proporcional por listas electorales. Por tanto, en dicho método trabajaremos con listas de partidos políticos y con un número de escaños que será pasado como parámetro. Este método dispone de un submétodo llamado giveASeat, el cual es necesario para su funcionamiento. Give a seat se encarga en cada iteración de calcular los cocientes para cada partido y se asigna un escaño al partido con cociente mayor. Para la siguiente iteración se recalcula el cociente del partido que acaba de recibir un escaño. Los demás partidos mantienen su cociente ya que no reciben escaño y se repite el proceso.
 
 6.	Equality Province: Este método calcula el resultado de la votación según la comunidad autónoma del candidato, dando más puntuación a los que pertenecen a una comunidad con menos población. Esta funcionalidad también cuenta con un submétodo llamado get map, el cual se encarga de extraer el top de las provincias más pobladas.
 
