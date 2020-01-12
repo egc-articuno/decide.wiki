@@ -254,7 +254,7 @@ En relación a los tests, hay una totalidad de 23 tests que prueban de maneras d
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
 | [Ordoño Caro, Martín]    | Contenido | 13 | 202 | 3 | 5 | County Equality |
 | [Negrón Fernández, Daniel]    | 55 | 17| 358 | 3 | 5 | Weight per gender |
-| [Hernández Domínguez, Jesús]     | Contenido | 6 | 199 |Contenido | Contenido | Voter Weight age |
+| [Hernández Domínguez, Jesús]     | 50 | 6 | 199 | 4 | 5 | Voter Weight age |
 | [Pan Collantes, Rubén]     | 50 | 15 | 254 |4 | 2 | Parity |
 | [González González, José Miguel]     | 45| 16 | 192 |3| 4| Hondt |
 | [Hermoso Núñez, Roberto]      | 45 | 17 | 543 | 9 | 2 | Equality Province |
