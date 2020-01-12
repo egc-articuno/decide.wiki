@@ -674,48 +674,6 @@ Como ayuda en el proceso de instalación, si nos surge alguna duda sobre qué te
 
 Y devolverá una lista por consola de todo lo instalado hasta el momento.
 
-Una vez que tenemos Python correctamente instalado en nuestra máquina podemos crear, a partir de este lenguaje, el entorno virtual sobre el que trabajaremos. Para crearlo tendremos que ejecutar el siguiente comando dentro de la primera carpeta de decide.
-
-```python
-
-python3 -m decice-ws
- 
-```
-
-decide-ws corresponde con el nombre del entorno virtual, aunque se le puede dar el que mejor parezca.
-
-Una vez hemos creado el entorno virtual, para activarlo solo tendremos que ejecutar dentro de la primera carpeta de decide:
-
-```python
-
-source  bin/activate
-
-```
-
-Antes de crear la base de datos y su respectivo usuario es necesario arrancar PostgreSQL ejecutando el siguiente comando:
-sudo service postgresql start 
-Una vez que nuestra base de datos esté funcionando, procedemos a crear la base de datos y el usuario ejecutando:
-```python
-  sudo su – postgres 
-  psql -c "create user decide with password 'decide'" 
-  psql -c "create database decide owner decide"
-  psql -c "ALTER ROLE decide CREATEDB"
-  psql -c "ALTER USER decide CREATEDB"
-  exit
-``` 
-A continuación nos dirigimos a la segunda carpeta de decide (debido a que el archivo manage.py se encuentra alojado en esa ubicación) para realizar la primera migración para preparar la base de datos que utilizaremos, y crearemos el usuario de la misma.
-```python
-python3 ./manage.py migrate
-python3 ./manage.py createsuperuser
-``` 
-Por último, ya podremos ejecutar el módulos o módulos seleccionados en la configuración de la siguiente
-manera:
-```python
-
-./manage.py runserver
-
-``` 
-
 -Nuestro entorno de desarrollo también ha contado con el uso de git. El primer paso es clonar el repositorio de github haciendo git clone <enlace del repositorio en github>, en el workspace escogido en nuestra máquina. 
 
 -El segundo paso es abrir la consola e instalar el archivo llamado requirements.txt ejecutando el siguiente comando:
@@ -758,6 +716,47 @@ pip3 install Django==2.0
 
 ese error es solucionado.
 
+Una vez que tenemos Python correctamente instalado en nuestra máquina podemos crear, a partir de este lenguaje, el entorno virtual sobre el que trabajaremos. Para crearlo tendremos que ejecutar el siguiente comando dentro de la primera carpeta de decide.
+
+```python
+
+python3 -m decice-ws
+ 
+```
+
+decide-ws corresponde con el nombre del entorno virtual, aunque se le puede dar el que mejor parezca.
+
+Una vez hemos creado el entorno virtual, para activarlo solo tendremos que ejecutar dentro de la primera carpeta de decide:
+
+```python
+
+source  bin/activate
+
+```
+
+Antes de crear la base de datos y su respectivo usuario es necesario arrancar PostgreSQL ejecutando el siguiente comando:
+sudo service postgresql start 
+Una vez que nuestra base de datos esté funcionando, procedemos a crear la base de datos y el usuario ejecutando:
+```python
+  sudo su – postgres 
+  psql -c "create user decide with password 'decide'" 
+  psql -c "create database decide owner decide"
+  psql -c "ALTER ROLE decide CREATEDB"
+  psql -c "ALTER USER decide CREATEDB"
+  exit
+``` 
+A continuación nos dirigimos a la segunda carpeta de decide (debido a que el archivo manage.py se encuentra alojado en esa ubicación) para realizar la primera migración para preparar la base de datos que utilizaremos, y crearemos el usuario de la misma.
+```python
+python3 ./manage.py migrate
+python3 ./manage.py createsuperuser
+``` 
+Por último, ya podremos ejecutar el módulos o módulos seleccionados en la configuración de la siguiente
+manera:
+```python
+
+./manage.py runserver
+
+``` 
 
 Para instalar heroku y travis:
 ```python
