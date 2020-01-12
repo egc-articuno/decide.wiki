@@ -737,6 +737,12 @@ Preestablecer un formato para los mensajes de los commits ha sido muy útil, sob
 ##### Formato de las issues
 Al igual que con los commits, ha sido de gran ayuda preestablecer un formato de issues en el repositorio de la organización. Cabe destacar que también se añadieron las etiquetas correspondientes para detectar rápidamente de qué trata el contenido de cada issue.
 
+##### Actas de reunión
+Es importante formalizar las actas de reunión y dejarlas accesibles, sobre todo las que afectan a la organización en su conjunto, porque de esta forma es más fácil recuperar la información de lo discutido en las mismas.
+
+##### Documentación
+Nos hemos percatado de que es de gran importancia hacer más incapié en establecer un equilibrio entre el tiempo dedicado a hacer funcionalidad en la aplicación y a la documentación, ya que es más fácil escribir algo cuando se tiene reciente, que cuando ha pasado algo de tiempo desde que se hizo.
+
 #### Trabajo futuro
 
 En lo referente a trabajo futuro, como equipo hemos pensado que, como más útil las funciones más necesarias para una futura implementación podrían dividirse en dos bloques:
@@ -750,12 +756,6 @@ Utilizar el atributo del código postal en la vista de votación para que aparez
 Actualmente no se restringe en la votación (papeleta del votante) tal y como queda establecido en los requisitos del sistema ([pliege de restricciones](https://1984.lsi.us.es/wiki-egc/index.php/Pliego_de_condiciones_del_proyecto_19-20)) ya que sería una funcionalidad de implentación dada bajo el módulo de Almacenado.
 
 Para un futuro desarrollo recomendamos como prácticamente necesario que estén presentes tantos los módulos Almacenamiento como de Mixnet, ya que con el equipo actual, se han visto mermadas muchas de las implementaciones planteadas por estas restricciones.
-
-##### Actas de reunión
-Es importante formalizar las actas de reunión y dejarlas accesibles, sobre todo las que afectan a la organización en su conjunto, porque de esta forma es más fácil recuperar la información de lo discutido en las mismas.
-
-##### Documentación
-Nos hemos percatado de que es de gran importancia hacer más incapié en establecer un equilibrio entre el tiempo dedicado a hacer funcionalidad en la aplicación y a la documentación, ya que es más fácil escribir algo cuando se tiene reciente, que cuando ha pasado algo de tiempo desde que se hizo.
 
 # Actas de reunión
 - Total de reuniones: TR
