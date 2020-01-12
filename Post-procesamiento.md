@@ -252,13 +252,13 @@ En relación a los tests, hay una totalidad de 23 tests que prueban de maneras d
 
 | Miembros del Equipo | Horas  |Commits | LoC | Test | Issues | Incremento
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
-| [Ordoño Caro, Martín]    | Contenido | 13 | 202 | 3 | 5 | County Equality |
+| [Ordoño Caro, Martín]    | 55 | 13 | 202 | 3 | 5 | County Equality |
 | [Negrón Fernández, Daniel]    | 55 | 17| 358 | 3 | 5 | Weight per gender |
 | [Hernández Domínguez, Jesús]     | 50 | 6 | 199 | 4 | 5 | Voter Weight age |
 | [Pan Collantes, Rubén]     | 50 | 15 | 254 |4 | 2 | Parity |
 | [González González, José Miguel]     | 45| 16 | 192 |3| 4| Hondt |
 | [Hermoso Núñez, Roberto]      | 45 | 17 | 543 | 9 | 2 | Equality Province |
-| Total | horas | Contenido | Contenido |Contenido | Contenido | Contenido |
+| Total | 300 | 84 | 1748 | 26 | 23 | - |
 
 
 [Ordoño Caro, Martín]:<https://github.com/MartinOrdonoCaro>
