@@ -105,7 +105,7 @@ Por otro lado han sido reformulado todos y cada uno de los test que formaban par
 ### Indicadores del proyecto
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[de la Flor Bonilla, Álvaro](https://github.com/alvar017) | HH | XX | YY | ZZ | II | Descripción breve 
+[de la Flor Bonilla, Álvaro](https://github.com/alvar017) | HH | XX | YY | 10 | II | Descripción breve 
 [Fernández Benjumea, Carmen](https://github.com/carferben) | HH | XX | YY | ZZ | II | Descripción breve 
 [Sánchez Hipona, Antonio](https://github.com/antonihipona) | HH | XX | YY | ZZ | II | Descripción breve 
 [Salvat Pérez, Antonio Manuel](https://github.com/antoniosp7) | HH | XX | YY | ZZ | II | Descripción breve 
