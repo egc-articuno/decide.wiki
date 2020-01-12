@@ -991,6 +991,22 @@ Para mas información sobre la licencia pinchar [aquí](https://github.com/egc-a
 
 El proceso de entregas ha sido a través de los milestones, en los cuales teníamos fechas acordadas para la implementación de la aplicación, en este último milestone(Milestone 3) se ha entregado tanto el proyecto final como la documentación correspondiente a este proyecto.
 
+Para la política de nombrado de entregables se llegó también a un acuerdo con todo el equipo de articuno.
+Para ello se usará el siguiente formato:
+
+        vX.Y.W.ZZZZ
+
+        X -> Cambios relevantes en funcionalidad
+
+        Y -> Cambios sustanciales
+
+        Z -> Cambios no relevantes
+
+        ZZZZ -> Año de la versión
+
+        
+Por lo que el nombre de nuestra versión sería v1.0.0-2020.
+
 ### Ejercicio de propuesta de cambio
 El cambio propuesto para nuestro módulo es añadir tanto para los candidatos a presidente como para los candidatos al congreso el atributo DNI y validar el formato de este.
 
