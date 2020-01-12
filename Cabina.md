@@ -14,7 +14,8 @@
 * [De Motta Cabello, Javier](https://github.com/javdc)
 * [Martin Falcón, José María](https://github.com/Chemita)
 
-## Documentation
+## Documentación
 
 * [Translation of the booth](https://github.com/egc-articuno/decide/wiki/Documentation-of-the-booth-translation)
 * [Angular](https://github.com/egc-articuno/decide/wiki/Angular)
+* [Bot de Telegram](https://github.com/egc-articuno/decide/wiki/Bot-de-Telegram)
