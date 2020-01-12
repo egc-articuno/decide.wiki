@@ -105,11 +105,11 @@ Por otro lado han sido reformulado todos y cada uno de los test que formaban par
 ### Indicadores del proyecto
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[de la Flor Bonilla, Álvaro](https://github.com/alvar017) | HH | XX | YY | 10 | II | Descripción breve 
-[Fernández Benjumea, Carmen](https://github.com/carferben) | HH | XX | YY | ZZ | II | Descripción breve 
-[Sánchez Hipona, Antonio](https://github.com/antonihipona) | HH | XX | YY | ZZ | II | Descripción breve 
-[Salvat Pérez, Antonio Manuel](https://github.com/antoniosp7) | HH | XX | YY | ZZ | II | Descripción breve 
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+[de la Flor Bonilla, Álvaro](https://github.com/alvar017) | HH | XX | YY | 5 | 10 | Descripción breve 
+[Fernández Benjumea, Carmen](https://github.com/carferben) | HH | XX | YY | 6 | 12 | Descripción breve 
+[Sánchez Hipona, Antonio](https://github.com/antonihipona) | HH | 11 | YY | 4 | 11 | Descripción breve 
+[Salvat Pérez, Antonio Manuel](https://github.com/antoniosp7) | HH | XX | YY | 6 | 8 | Descripción breve 
+**TOTAL** | tHH  | tXX | tYY | 22 | 48 | Descripción breve 
 
 ### Integración con otros equipos
 Se ha realizado un acuerdo de integración con los equipos de Post-Procesado, Cabina y Censo. Se ha decidido usar el código postal del candidato como elemento común a integrar por todos los equipos. En el acuerdo se recogen todos los detalles técnicos sobre la integración.
