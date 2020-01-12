@@ -13,7 +13,8 @@
 
 # Enlaces de interés:
 * [Repositorio del código](https://github.com/egc-articuno/decide)
-* [Sistema desplegado]()
+* [Sistema desplegado por todos los módulos](https://egc-articuno.herokuapp.com/)
+* [Sistema desplegado por el módulo de votación](https://egc-articuno-voting.herokuapp.com/)
 * [Acta fundacional](https://drive.google.com/open?id=1WxwNiAYklgDFg7DKTMrmx8F79dymL1aZ)
 
 # Índice
