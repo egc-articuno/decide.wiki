@@ -1031,6 +1031,10 @@ Con la aplicación ya desplegada podremos comprobar que dicha modificación func
 
 ![f_3](https://i.imgur.com/ZEyCbI4.png)
 
+Por último, hay que subir los cambios realizados siguiendo el formato de commits. Dicho commit lo hemos realizado en un [organización externa](https://github.com/egc-articuno-voting/decide/tree/master/decide).
+
+![comandos_3](https://i.imgur.com/EuAHFql.png)
+
 ### Conclusiones y trabajo futuro
 #### Conclusiones
 ##### Automatización de pruebas
