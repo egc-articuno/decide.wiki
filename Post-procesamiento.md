@@ -946,13 +946,13 @@ Por último, en lo referente a la gestión de los procesos de entrega y al nombr
 
 	**Ventajas**
 	* Llegar a un nivel de integración más alto con el grupo Articuno.
-	* Mayor comodidad al trabajar con ramas.
+	* Mayor comodidad al trabajar con ramas, permitiendo mergear ramas fácilmente y arreglar los conflictos que puedan surgir de manera sencilla
 	* Evitar problemas a la hora de integrarnos al usar un solo repositorio en lugar de Forks.
 	
 	**Desventajas**
 	* Al existir medidas de seguridad para el repositorio y las ramas limitaba un poco a los usuarios para poder experimentar con otro tipo de herramientas que requirieran permisos por parte de GitHub.
 	* Las herramientas de integración continua estaban muy limitadas a todos los usuarios, puesto que, el acceso a la administración de esas herramientas solo estaba disponible para los propietarios del repositorio.
-* Se requiere de una parte bastante elevada de tiempo en entender el Software heredado, no solo por la tecnología, también por las funcionalidades implementadas.
+* Se requiere de una parte bastante elevada de tiempo en entender el Software heredado, no solo por la tecnología, también por las funcionalidades implementadas, requiriendo hacer un ejercicio de ingeniería inversa para poder entender como funciona
 
 ### Mejoras para posteriores cursos para el submodulo de Post-Procesamiento:
 * Implementación de un método que permita elegir entre los diferentes de tratamiento de datos que se usa. Esto conllevaría una integración con el resto de submódulo dependiendo de como se quiera realizar esa elección del post-procesado de los datos.
