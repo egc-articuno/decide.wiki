@@ -105,10 +105,10 @@ Por otro lado han sido reformulado todos y cada uno de los test que formaban par
 ### Indicadores del proyecto
 Miembro del equipo  | Horas | Commits | Merge| LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |  ------------- |  
-[de la Flor Bonilla, Álvaro](https://github.com/alvar017) | 65 | 9 | 3 | 3004 | 5 | 10 | Implementación de votaciones para el congreso y la presidencia 
-[Fernández Benjumea, Carmen](https://github.com/carferben) | 66 | 10 | 1 | 3607 | 6 | 12 | Implementación de votaciones para el congreso y la presidencia 
-[Sánchez Hipona, Antonio](https://github.com/antonihipona) | 69| 12 | 8 | 409 | 4 | 11 | Implementación de votaciones para el congreso y la presidencia
-[Salvat Pérez, Antonio Manuel](https://github.com/antoniosp7) | 66 | 9 | 3 | 1408 | 6 | 8 | Implementación de votaciones para el congreso y la presidencia
+[de la Flor Bonilla, Álvaro](https://github.com/alvar017) | 65 | 9 | 3 | 3004 | 5 | 10 | restricción en el número de candidatos en un partido político, modificar los test del módulo de votación, modificar el módulo de almacenamiento para poder almacenar varias opciones al votar y test con selenium. 
+[Fernández Benjumea, Carmen](https://github.com/carferben) | 66 | 10 | 1 | 3607 | 6 | 12 |  restricción en el porcentaje de hombres y mujeres candidatos, modificar los test del módulo de votación, modificar el módulo de almacenamiento para poder almacenar y/o modificar un voto y test con selenium.
+[Sánchez Hipona, Antonio](https://github.com/antonihipona) | 69| 12 | 8 | 409 | 4 | 11 | modificar el modelo de votación por completo, modificar el serializers de almacenamiento, modificar el html de cabina (para probar los cambios realizados en el módulo de almacenamiento), modificar los test del módulo de almacenamiento.
+[Salvat Pérez, Antonio Manuel](https://github.com/antoniosp7) | 66 | 9 | 3 | 1408 | 6 | 8 | validar el código postal, incrementar automáticamente el número de candidatos, modificar el método get_Votes(), test con selenium y test de loadtest.
 **TOTAL** | 266 | 40 | 15| 8428 | 22 | 41 | 
 
 Han sido computados los test de selenium para el computo de líneas. Para este recuento ha sido usada la función git fame.
