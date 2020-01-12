@@ -988,6 +988,8 @@ Por último, en lo referente a la gestión de los procesos de entrega y al nombr
 	* Las herramientas de integración continua estaban muy limitadas a todos los usuarios, puesto que, el acceso a la administración de esas herramientas solo estaba disponible para los propietarios del repositorio.
 * Se requiere de una parte bastante elevada de tiempo en entender el Software heredado, no solo por la tecnología, también por las funcionalidades implementadas, requiriendo hacer un ejercicio de ingeniería inversa para poder entender como funciona
 
+* Al tener intención de integrarnos con varios equipos, nos hemos dado cuenta que mantener una comunicación constante es importante para no perder la confianza en los demás y ver que se esta progresando en conjunto, además de lo que progresa cada equipo individualmente. Asimismo, además de la comunicación entre los coordinadores, todo el sistema de incidencias (issues) ha resultado ser bastante útil al trabajar tantas personas en el mismo proyecto, ya que todos somos capaces de ver los problemas que aparecen en el sistema y aportar según el caso.
+
 ### Mejoras para posteriores cursos para el submodulo de Post-Procesamiento:
 * Implementación de un método que permita elegir entre los diferentes de tratamiento de datos que se usa. Esto conllevaría una integración con el resto de submódulo dependiendo de como se quiera realizar esa elección del post-procesado de los datos.
 # ANEXO I Acuerdo de integración<a name="id15"></a>
