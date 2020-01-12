@@ -724,6 +724,17 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 * Política de nombrado e identificación de los entregables
 
 ### Ejercicio de propuesta de cambio
+El cambio propuesto para nuestro módulo es añadir tanto para los candidatos a presidente como para los candidatos al congreso el atributo dni y validar el formato de este.
+
+![model_president](https://drive.google.com/open?id=1g_FRkIqfGVPyN4wxyT-U2ZwAbE5kZV6z)
+
+Lo primero que debemos realizar para esta modificación es cambiar el modelo del módulo de votación como podemos ver en la imágen inferior. Por otro lado, aquí ya estamos validando el formato de este nuevo atributo comprobando que cumple el regex indicado.
+
+A continuación, modificamos el método denominado do_postproc() para pasar este nuevo atributo.
+
+Y por último modificamos el archivo serializers.py.
+
+==============================
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
 ### Conclusiones y trabajo futuro
