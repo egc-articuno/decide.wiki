@@ -676,9 +676,11 @@ source  bin/activate
 Antes de crear la base de datos y su respectivo usuario es necesario arrancar PostgreSQL ejecutando el siguiente comando:
 sudo service postgresql start 
 Una vez que nuestra base de datos esté funcionando, procedemos a crear la base de datos y el usuario ejecutando:
-- sudo su – postgres 
-- psql -c "create user decide with password 'decide'" 
-- psql -c "create database decide owner decide" 
+```python
+  sudo su – postgres 
+  psql -c "create user decide with password 'decide'" 
+  psql -c "create database decide owner decide"
+``` 
 Para comprobar que todo el entorno ha sido instalado correctamente es recomendable seguir los pasos propuestos en el siguiente enlace: https://github.com/wadobo/decide/wiki/Como-funciona-Decide
 - Nuestro entorno de desarrollo se ha dividido en el uso de PyCharm por parte de Ordoño Caro Martín, Pan Collantes Rubén, Hernández Domínguez Jesús y de Visual Studio por parte de Negrón Fernández  Daniel, González González José Miguel y Hermoso Núñez Roberto.
 -PyCharm se puede obtener en este enlace: https://www.jetbrains.com/es-es/pycharm/
@@ -689,11 +691,12 @@ Django 2.0 da error al ser instalado mediante el archivo que hemos mencionado an
 
 
 Para instalar heroku y travis:
-- curl https://cli-assets.heroku.com/install.sh | sh
-- sudo apt install ruby-dev 
-- sudo apt update
-- sudo gem install travis -v 1.8.10 --no-rdoc --no-ri
-
+```python
+  curl https://cli-assets.heroku.com/install.sh | sh
+  sudo apt install ruby-dev 
+  sudo apt update
+  sudo gem install travis -v 1.8.10 --no-rdoc --no-ri
+```
 
 
 ## Gestión de incidencias<a name="id9"></a>
