@@ -29,7 +29,7 @@
 10. [Gestión de liberaciones, despliegue y entregas](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#gesti%C3%B3n-de-liberaciones-despliegue-y-entregas)
 11. [Ejercicio de propuesta de cambio](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#ejercicio-de-propuesta-de-cambio)
 12. [Conclusiones y trabajo futuro](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#conclusiones-y-trabajo-futuro)
-13. [Diario de grupo](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#actas-de-reuni%C3%B3n)
+13. [Diario de grupo](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#diario-de-grupo)
 
      13.1. [Actas de reunión de todos los módulos](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#actas-de-reuni%C3%B3n-de-todos-los-m%C3%B3dulos)
 
