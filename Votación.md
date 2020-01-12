@@ -29,7 +29,7 @@
 10. [Gestión de liberaciones, despliegue y entregas](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#gesti%C3%B3n-de-liberaciones-despliegue-y-entregas)
 11. [Ejercicio de propuesta de cambio](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#ejercicio-de-propuesta-de-cambio)
 12. [Conclusiones y trabajo futuro](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#conclusiones-y-trabajo-futuro)
-13. [Actas de reunión](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#actas-de-reuni%C3%B3n)
+13. [Diario de grupo](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#actas-de-reuni%C3%B3n)
 
      13.1. [Actas de reunión de todos los módulos](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#actas-de-reuni%C3%B3n-de-todos-los-m%C3%B3dulos)
 
@@ -1130,7 +1130,7 @@ Actualmente no se restringe en la votación (papeleta del votante) tal y como qu
 
 Para un futuro desarrollo recomendamos como prácticamente necesario que estén presentes tantos los módulos Almacenamiento como de Mixnet, ya que con el equipo actual, se han visto mermadas muchas de las implementaciones planteadas por estas restricciones.
 
-# Actas de reunión
+# Diario de grupo
 - Total de reuniones: 9 reuniones
 - Total de reuniones presenciales: 6 reuniones
 - Total de reuniones virtuales: 3 reuniones
