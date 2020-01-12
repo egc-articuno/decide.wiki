@@ -14,7 +14,7 @@
 # Enlaces de interés:
 * [Repositorio del código](https://github.com/egc-articuno/decide)
 * [Sistema desplegado]()
-* [Acta funcional](https://drive.google.com/open?id=1WxwNiAYklgDFg7DKTMrmx8F79dymL1aZ)
+* [Acta fundacional](https://drive.google.com/open?id=1WxwNiAYklgDFg7DKTMrmx8F79dymL1aZ)
 
 # Índice
 1. [Resumen ejecutivo](https://github.com/egc-articuno/decide/wiki/Votaci%C3%B3n#resumen-ejecutivo)
@@ -610,7 +610,7 @@ se enunciarán algunas conclusiones y se presentará un apartado sobre las mejor
   - Acuerdo 2019-10-18: Roles de cada uno de los miembros de equipo.
   - Acuerdo 2019-10-18: Como trabajaremos internamente en el equipo.
   - Acuerdo 2019-10-18: Primeras propuestas de mejoras del proyecto.
-  - Acuerdo 2019-10-18: [Acta funcional](https://drive.google.com/open?id=1WxwNiAYklgDFg7DKTMrmx8F79dymL1aZ).
+  - Acuerdo 2019-10-18: [Acta fundacional](https://drive.google.com/open?id=1WxwNiAYklgDFg7DKTMrmx8F79dymL1aZ).
 
 **ACTA 2019-04**
 
