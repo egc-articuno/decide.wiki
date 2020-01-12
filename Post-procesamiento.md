@@ -1305,7 +1305,7 @@ Para realizar un cambio en uno de los módulos del sistema, partiendo desde cero
         
          elif t == 'PARITY':
             return self.parity(opts)
-- Para probar la funcionalidad que acabamos de añadir, realizaremos tests. Para ello, modificaremos el archivo [decide/decide/postproc/tests.py ](https://github.com/egc-articuno/decide/blob/articuno-postproc/decide/postproc/tests.py). Los tests consisten en un JSON de entrada y el JSON de salida esperado. Para correr los tests, desde la consola se introducirá el siguiente comando: 
+- Para probar la funcionalidad que acabamos de añadir, realizaremos tests. Para ello, modificaremos el archivo [decide/decide/postproc/tests.py ](https://github.com/egc-articuno/decide/blob/articuno-postproc/decide/postproc/tests.py). Para correr los test es necesario tener el entorno virtual de pyhton activado y la base de datos PostgreSQL arrancada(será necesario darles permiso el usuario con el comando ``ALTER USER decide CREATEDB`` , ya que se crea una base de datos para correr los test). Los tests consisten en un JSON de entrada y el JSON de salida esperado. Para correr los tests, desde la consola se introducirá el siguiente comando: 
             
         $ python3 ./manage.py test postproc
 - Una vez comprobado que la funcionalidad es correcta y que pasa los tests de forma exitosa, podremos subir estos cambios al repositorio remoto y cerrar la issue. Para ello, los subiremos primero a nuestra rama, en la que estábamos trabajando, y, si pasa los tests de Travis,haremos merge con la rama principal de nuestro módulo. Todo este proceso será automatizado por lo visto en el apartado [Gestión de la construcción e integración continua](#id11), incluyendo el despliegue en Heroku.
