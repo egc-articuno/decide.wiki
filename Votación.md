@@ -1021,6 +1021,14 @@ Para comprobar que todo lo anterior funciona correctamente:
 
 ![comandos_2](https://i.imgur.com/m6NeWzQ.png)
 
+Con la aplicación ya desplegada podremos comprobar que dicha modificación funcion correstamente. Por un lado podremos ver que aparece un campo nuevo el del dni y por otro valida el formato del atributo. Si cumple un formato válido de dni y cumple el resto de restricciones se podrá guardar el partido político.
+
+![f_1](https://i.imgur.com/C2tA97h.png)
+
+![f_2](https://i.imgur.com/aBOKbdU.png)
+
+![f_3](https://i.imgur.com/ZEyCbI4.png)
+
 ==============================
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
