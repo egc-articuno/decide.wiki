@@ -977,10 +977,14 @@ Para realizar un cambio en uno de los módulos del sistema, partiendo desde cero
 - Lo primero será instalar un cliente de git y clonar el repositorio de forma local, para poder trabajar con él.
 - A continuación, lo siguiente será instalar un IDE de nuestra elección que soporte python, como Visual Studio o PyCharm, y crear un entorno virtual para python 3. Este paso puede verse con mas detalle en la [documentación de la segunda práctica](https://1984.lsi.us.es/wiki-egc/index.php/Archivo:02-Decide-Install_1920.pdf).
 - El siguiente paso, antes de empezar con el desarrollo, será crear una issue asociada al cambio requerido. Esto lo realizará el jefe de proyecto del equipo, siguiendo el proceso descrito en "Gestión de incidencias".
-- Una vez creada la issue, lo primero será crear una rama para trabajar, desde la rama principal de nuestro módulo.
-- Con nuestra rama creada, podremos empezar el proceso de desarrollo. Para ello se realizará una primera versión de la funcionalidad, que será probada con los tests correspondientes. Para correr los tests, desde la consola se introducirá el siguiente comando: 
+- Una vez creada la issue, lo primero será crear una rama para trabajar, desde la rama principal de nuestro módulo, 'articuno-postproc'.
+- Con nuestra rama creada, podremos empezar el proceso de desarrollo. Para ello se realizará una primera versión de la funcionalidad, que será probada con los tests correspondientes. El archivo donde deberemos trabajar es el [decide/decide/postproc/views.py ](https://github.com/egc-articuno/decide/blob/articuno-postproc/decide/postproc/views.py), donde se encuentran el resto de métodos relativos a las distintas opciones de postprocesado. Para añadir una opcion nueva deberemos crear un método nuevo y añadir la opción al método post principal del archivo. Para el método del criterio de paridad, por ejemplo, quedaría asi:
+        
+         elif t == 'PARITY':
+            return self.parity(opts)
+- Para probar la funcionalidad que acabamos de añadir, realizaremos tests. Para ello, modificaremos el archivo [decide/decide/postproc/tests.py ](https://github.com/egc-articuno/decide/blob/articuno-postproc/decide/postproc/tests.py). Los tests consisten en un JSON de entrada y el JSON de salida esperado. Para correr los tests, desde la consola se introducirá el siguiente comando: 
             
-        $ python3 ./manage.py test <'nombre_del_modulo'>
+        $ python3 ./manage.py test postproc
 - Una vez comprobado que la funcionalidad es correcta y que pasa los tests de forma exitosa, podremos subir estos cambios al repositorio remoto y cerrar la issue. Para ello, los subiremos primero a nuestra rama, en la que estábamos trabajando, y, si pasa los tests de Travis, para tener otra comprobación, haremos merge con la rama principal de nuestro módulo.
 
 
