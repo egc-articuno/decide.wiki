@@ -105,11 +105,11 @@ Por otro lado han sido reformulado todos y cada uno de los test que formaban par
 ### Indicadores del proyecto
 Miembro del equipo  | Horas | Commits | Merge| LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |  ------------- |  
-[de la Flor Bonilla, Álvaro](https://github.com/alvar017) | 65 | 9 | 3 | YY | 5 | 10 | Descripción breve 
-[Fernández Benjumea, Carmen](https://github.com/carferben) | 66 | 10 | 1 | YY | 6 | 12 | Descripción breve 
-[Sánchez Hipona, Antonio](https://github.com/antonihipona) | 69| 12 | 8 | YY | 4 | 11 | Descripción breve 
-[Salvat Pérez, Antonio Manuel](https://github.com/antoniosp7) | 66 | 9 | 3 | YY | 6 | 8 | Descripción breve 
-**TOTAL** | 266 | 40 | 15| tYY | 22 | 41 | Descripción breve 
+[de la Flor Bonilla, Álvaro](https://github.com/alvar017) | 65 | 9 | 3 | YY | 5 | 10 | Implementación de votaciones para el congreso y la presidencia 
+[Fernández Benjumea, Carmen](https://github.com/carferben) | 66 | 10 | 1 | YY | 6 | 12 | Implementación de votaciones para el congreso y la presidencia 
+[Sánchez Hipona, Antonio](https://github.com/antonihipona) | 69| 12 | 8 | YY | 4 | 11 | Implementación de votaciones para el congreso y la presidencia
+[Salvat Pérez, Antonio Manuel](https://github.com/antoniosp7) | 66 | 9 | 3 | YY | 6 | 8 | Implementación de votaciones para el congreso y la presidencia
+**TOTAL** | 266 | 40 | 15| tYY | 22 | 41 |  
 
 ### Integración con otros equipos
 Se ha realizado un acuerdo de integración con los equipos de Post-Procesado, Cabina y Censo. Se ha decidido usar el código postal del candidato como elemento común a integrar por todos los equipos. En el acuerdo se recogen todos los detalles técnicos sobre la integración.
