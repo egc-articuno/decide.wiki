@@ -1330,6 +1330,9 @@ Para realizar un cambio en uno de los módulos del sistema, partiendo desde cero
 
 ### Mejoras para posteriores cursos para el submodulo de Post-Procesamiento:
 * Implementación de un método que permita elegir entre los diferentes de tratamiento de datos que se usa. Esto conllevaría una integración con el resto de submódulo dependiendo de como se quiera realizar esa elección del post-procesado de los datos.
+
+* Implementación de una infertaz con la que poner en práctica las nuevas seis funcionalidades desarrolladas por nuestro sub-modulo. 
+
 # ANEXO I Acuerdo de integración<a name="id15"></a>
 
 Fecha: 26 de Noviembre de 2019
