@@ -879,7 +879,7 @@ De forma paralela tenemos dos despliegues:
 
 Todo esto está configurado en el archivo ``.travis.yml`` donde indicada todas las acciones a realizar para poder lograr todo lo comentado anteriormente.
 
-```yml
+```yml 
  dist: xenial
 services:
 - postgresql
@@ -907,6 +907,17 @@ on: develop
 api_key:
 secure: XXXXX (OCULTO) XXX
  ```
+*Archivo travis.yml configurado para el despliegue integrado con el resto de grupos*
+
+``` yml
+deploy:
+  provider: heroku
+  app: articuno-postproc
+  strategy: git
+  on: postproc-deployment
+  api_key: XXXXX
+```
+*Modificación en la rama postproc-deploy del archivo travis.yml para automatizar el despliegue de forma aislada.*
 
  [Travis Site]: <https://travis-ci.org/](https://travis-ci.org/>
  [Codacy Site]: <https://app.codacy.com/>
