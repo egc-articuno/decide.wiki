@@ -727,7 +727,17 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
 ### Conclusiones y trabajo futuro
-A continuación se hablará sobre las conclusiones y lecciones aprendidas del trabajo en el proyecto.
+En lo referente a trabajo futuro, como equipo hemos pensado que, como más útil las funciones más necesarias para una futura implementación podrían dividirse en dos bloques:
+
+1. Muestra de la localidad del candidato
+   
+Utilizar el atributo del código postal en la vista de votación para que aparezca automáticamente la localidad del candidato electo.
+
+1. Comprobación de restricciones en la StoreView.
+
+Actualmente no se restringe en la votación (papeleta del votante) tal y como queda establecido en los requisitos del sistema ([pliege de restricciones](https://1984.lsi.us.es/wiki-egc/index.php/Pliego_de_condiciones_del_proyecto_19-20)) ya que sería una funcionalidad de implentación dada bajo el módulo de Almacenado.
+
+Para un futuro desarrollo recomendamos como prácticamente necesario que estén presentes tantos los módulos Almacenamiento como de Mixnet, ya que con el equipo actual, se han visto mermadas muchas de las implementaciones planteadas por estas restricciones.
 
 #### Conclusiones
 ##### Automatización de pruebas
