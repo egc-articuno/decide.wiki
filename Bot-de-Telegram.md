@@ -20,10 +20,11 @@ Tras esto, se debe crear una aplicación nueva en Heroku, y conectarla con la cu
 
 <img src="https://i.imgur.com/bmnyOnB.png">
 
-Por último, se debe configurar tres variables de entorno desde la pestaña Settings de la aplicación:
+Por último, se deben configurar estas variables de entorno desde la pestaña Settings de la aplicación:
 - **TG_TOKEN**, el token que nos ha proporcionado BotFather
 - **TG_HEROKU_APP_URL**, la URL de la app de Heroku que estemos usando para el bot
 - **TG_GATEWAY_URL**, que es la URL a la que el bot se va a conectar para contactar con la API de Decide. Sigue el formato https://xxxx.herokuapp.com/gateway/
+- **TG_KEYBITS**, para cambiar el número de bits con el que se encripta el voto antes de mandarlo. Debe coincidir con el número de bits de la app de Decide a la que esté conectada. El número por defecto es 256.
 
 <img src="https://i.imgur.com/pnD0us1.png">
 
@@ -39,6 +40,10 @@ El uso del bot es muy intuitivo. Primero hace un saludo y muestra el menú princ
 
 <img src="https://i.imgur.com/DC9Ud50.png" width="480">
 
-Tras elegir una votación, pregunta por el usuario y la contraseña, y tras iniciar sesión muestra las opciones como botones, al pulsar en uno se enviará el voto y se recibe una confirmación del voto (o un error en el caso de que no esté autorizado)
+Tras elegir una votación, pregunta por el usuario y la contraseña.
 
-<img src="https://i.imgur.com/sNcv2Z4.png" width="480">
+<img src="https://i.imgur.com/sJ3s92a.png" width="480">
+
+Una vez se haya iniciado sesión, el bot muestra cuáles son los candidatos a la presidencia y al congreso de los distintos partidos. Para votar a estos candidatos, tan solo hay que enviar el número de cada candidato separado por comas. Una vez enviado, se efectúa el voto y se recibe una confirmación (o un error en el caso de que no esté autorizado)
+
+<img src="https://i.imgur.com/CpkgLGZ.png" width="480">
